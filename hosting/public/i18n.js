@@ -218,9 +218,6 @@
   // Keep the English as it is written in the HTML, so that it can come back and so that
   // translated attributes can be given the same href, class or id as the English link.
   function snapshot() {
-    document.querySelectorAll('img[data-badge]').forEach((img) => {
-      img.dataset.defaultSrc = img.getAttribute('src');
-    });
     document.querySelectorAll('[data-i18n]').forEach((node) => {
       originalHtml.set(node, node.innerHTML);
       const template = document.createElement('template');
@@ -301,11 +298,20 @@
     'snap-store': ['ar', 'bg', 'de', 'es', 'fa', 'fr', 'it', 'pl', 'pt', 'ro', 'ru', 'sk', 'uk'],
   };
 
+  // The English badges. The src is always built from these fixed names and the language list,
+  // never from text read back out of the page.
+  const DEFAULT_BADGE = {
+    'app-store': '/app-store-badge.svg',
+    'mac-app-store': '/mac-app-store-badge.svg',
+    'snap-store': '/snap-store-badge.svg',
+  };
+
   function applyBadges(code) {
     document.querySelectorAll('img[data-badge]').forEach((img) => {
-      const store = img.getAttribute('data-badge');
-      const localized = (BADGE_LANGS[store] || []).includes(code);
-      img.setAttribute('src', localized ? `/badges/${store}/${code}.svg` : img.dataset.defaultSrc);
+      const store = Object.keys(DEFAULT_BADGE).find((name) => name === img.getAttribute('data-badge'));
+      if (!store) return;
+      const lang = BADGE_LANGS[store].find((name) => name === code);
+      img.setAttribute('src', lang ? `/badges/${store}/${lang}.svg` : DEFAULT_BADGE[store]);
     });
   }
 
