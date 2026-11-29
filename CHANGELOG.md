@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Website in 44 languages: the home, linktree, press, privacy and support pages, with a language picker (flags, browser language, remembered choice, right-to-left for Arabic, Persian, Pashto and Yiddish). The translations are machine-made and await native review.
+- Store badges in the visitor's language where the stores publish one: the App Store and Mac App Store badges from Apple, and the Snap Store badge. The Chrome Web Store badge stays English.
+- The home page lists every platform: iPhone, iPhone Duo, iPad, Apple Watch, macOS, Windows, Linux, Android and Chrome.
+- Dashed Line in the feature list, next to Line.
+- Black Friday badge from Friday 27 November 2026, switching to Cyber Monday from Monday 30 November 2026, hidden from Tuesday 1 December 2026 (Vienna time).
+- Event badges on the home page and the linktree, one at a time: a public holiday of the visitor's country on its day (27 countries, names in the country's language), otherwise Black Friday and Cyber Monday. Black Friday runs Friday 27 to Sunday 29 November, Cyber Monday only on Monday 30 November.
+- Season badges every year: Krampus (5 Dec, Austria), Nikolo (6 Dec, Central Europe), the four Advent Sundays, Christmas Eve, New Year's Eve and New Year, labelled in all 44 languages. They come after a promo and before a public holiday.
+
+### Changed
+
+- The feature icons on the home page are SVG drawings. Each draws once when its card scrolls into view, and its colour cycles slowly through neon tones. Reduced-motion settings turn the animation off.
+
+- The store badges moved from the hero to the footer, where they sit on one line on wide screens and wrap on phones.
+- The store badges glow in cycling neon colours, and each badge has a light sweep. Behind the footer badges a WebGL neon aurora is drawn. All of it is switched off with reduced-motion settings, and the aurora also when WebGL is not available.
+- Each feature icon has a WebGL neon halo with a slow rim light, drawn on one canvas for the whole grid. It shows only while the mouse is over its card, and it is off with reduced-motion settings and without WebGL.
+
+### Fixed
+
+- Pages are served with `Cache-Control: no-cache`, so visitors get a new deploy at once instead of a page that is up to an hour old.
+- The website's release manifest in the repository (`hosting/public/releases/latest.json`) was the 1.3.46 copy. It now matches the 1.3.51 release that the live site serves, so a deploy no longer rolls the download links back.
+- On phones the footer no longer scrolls sideways: the footer glow was wider than the screen.
+
 ## [1.3.51] - 2026-11-25
 
 ### Changed

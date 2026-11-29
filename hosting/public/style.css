@@ -945,3 +945,219 @@ body {
   background: var(--blue);
   color: #fff;
 }
+
+/* ═══════════════════ FEATURE ICONS (drawn once) ═══════════════════ */
+/* The icons are SVG paths. Without JavaScript they show complete. */
+.feature-icon {
+  color: #6cb4ff;
+}
+
+.feature-icon svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+
+.feature-icon svg .draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.feature-icon svg .pop {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.feature-icon svg text {
+  fill: currentColor;
+  stroke: none;
+  font: 700 7.5px var(--font);
+}
+
+.feature-icon svg .dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* site.js adds .anim to the grid, then .is-in to each card once it is in view. */
+.features-grid.anim .feature-card .draw {
+  stroke-dashoffset: 1;
+}
+
+.features-grid.anim .feature-card .pop {
+  opacity: 0;
+  transform: scale(0.4);
+}
+
+.features-grid.anim .feature-card.is-in .draw {
+  animation: fs-draw 1s ease-out forwards;
+}
+
+.features-grid.anim .feature-card.is-in .pop {
+  animation: fs-pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.3) 0.8s forwards;
+}
+
+@keyframes fs-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fs-pop {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ═══════════════════ FEATURE ICONS: NEON GLOW ═══════════════════ */
+/* The icon colour cycles slowly through neon tones; the stroke and the glow follow it (currentColor). */
+@keyframes fs-neon {
+  0%, 100% { color: #00f0ff; }
+  14% { color: #ff2bd6; }
+  28% { color: #39ff14; }
+  42% { color: #fff200; }
+  56% { color: #ff7a1a; }
+  70% { color: #b26bff; }
+  84% { color: #0096ff; }
+}
+
+/* The glow only while the mouse is over the card (the halo in icons-glow.js follows the same rule). */
+.feature-card:hover .feature-icon {
+  animation: fs-neon 12s linear infinite;
+  box-shadow: 0 0 18px -4px currentColor;
+}
+
+.feature-card:hover .feature-icon svg {
+  filter: drop-shadow(0 0 2px currentColor) drop-shadow(0 0 7px currentColor);
+}
+
+/* The cards do not all change colour at once. */
+.feature-card:nth-child(4n + 2) .feature-icon { animation-delay: -4s; }
+.feature-card:nth-child(4n + 3) .feature-icon { animation-delay: -8s; }
+.feature-card:nth-child(4n + 4) .feature-icon { animation-delay: -2s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-icon {
+    animation: none;
+  }
+}
+
+/* With 19 feature cards the last one sits alone in its row on the desktop grid: centre it. */
+@media (min-width: 769px) {
+  .features-grid .feature-card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}
+
+/* ═══════════════════ NEON STORE BADGES AND PILLS ═══════════════════ */
+/* The colour cycles like the feature icons; the glow follows it (currentColor). */
+.footer-stores {
+  position: relative;
+  isolation: isolate;
+}
+
+/* The WebGL aurora behind the footer badges (stores-glow.js). */
+.stores-glow {
+  position: absolute;
+  left: -48px;
+  top: -34px;
+  width: calc(100% + 96px);
+  height: calc(100% + 68px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.footer-stores .hero-cws {
+  animation: fs-neon 12s linear infinite;
+  box-shadow: 0 0 16px -2px currentColor;
+}
+
+.footer-stores .hero-cws {
+  box-shadow: 0 0 22px 2px currentColor, 0 0 6px currentColor;
+}
+
+
+/* A light sweep across each badge, like light on glass. */
+.footer-stores .hero-cws {
+  position: relative;
+  overflow: hidden;
+  color: #00f0ff;
+}
+
+.footer-stores .hero-cws::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, 0.55) 50%, transparent 60%);
+  transform: translateX(-120%);
+  animation: fs-shine 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.footer-stores .hero-cws:nth-child(2)::after { animation-delay: 1.1s; }
+.footer-stores .hero-cws:nth-child(3)::after { animation-delay: 2.2s; }
+.footer-stores .hero-cws:nth-child(4)::after { animation-delay: 3.3s; }
+
+@keyframes fs-shine {
+  0%, 55% { transform: translateX(-120%); }
+  100% { transform: translateX(120%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-stores .hero-cws {
+    animation: none;
+  }
+
+  .footer-stores .hero-cws::after {
+    display: none;
+  }
+}
+
+/* ═══════════════════ FEATURE ICONS: WEBGL NEON HALO (icons-glow.js) ═══════════════════ */
+/* One WebGL canvas over the features grid draws a soft neon halo, a rim light and a slow light
+   sweep around every icon tile. It sits above the card backgrounds but below the icon tiles and
+   the card text, so the text stays crisp. Without WebGL or with reduced motion there is no canvas
+   and these rules change nothing visible. */
+.features {
+  position: relative;
+  isolation: isolate;
+}
+
+.icons-glow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.feature-card {
+  position: relative;
+  top: 0;
+}
+
+/* Lift on hover with top instead of transform: a transform would make the card its own layer and
+   hide the halo under the card background. Same 4 px lift, same transition. */
+.feature-card:hover {
+  transform: none;
+  top: -4px;
+}
+
+.feature-icon,
+.feature-card h3,
+.feature-card p {
+  position: relative;
+  z-index: 2;
+}
+
+/* The footer aurora canvas (stores-glow.js) reaches 48 px past the badges; on a phone that is past
+   the screen edge and made the page 24 px wider than the screen. Clip it at the footer edges. */
+.footer {
+  overflow-x: clip;
+}
