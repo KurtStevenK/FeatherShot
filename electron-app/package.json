@@ -142,7 +142,8 @@
     "electron-updater": "^6.6.2"
   },
   "overrides": {
-    "minimatch@>=7.0.0 <11.0.1": "^11.0.1"
+    "minimatch@>=7.0.0 <11.0.1": "^11.0.1",
+    "tar": "^8.1.8"
   },
   "author": {
     "name": "Kurt Steven Kainzmayer",
