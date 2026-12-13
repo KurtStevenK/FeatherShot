@@ -10,6 +10,15 @@
     "trailingSlash": false,
     "headers": [
       {
+        "source": "**/@(*.html|!(*.*))",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
         "source": "/releases/latest.json",
         "headers": [
           {
@@ -19,7 +28,34 @@
         ]
       },
       {
-        "source": "**/*.@(png|jpg|jpeg|gif|webp|ico|css|js)",
+        "source": "**/*.@(css|js)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/badges/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      },
+      {
+        "source": "/i18n/*.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(png|jpg|jpeg|gif|webp|ico)",
         "headers": [
           {
             "key": "Cache-Control",

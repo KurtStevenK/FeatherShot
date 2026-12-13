@@ -19,6 +19,10 @@ function openExternalSafely(targetUrl) {
 }
 
 function linuxUpgradeHint() {
+  // Snap Store installs update themselves; snap refresh only forces it now.
+  if (process.env.SNAP) {
+    return 'sudo snap refresh feathershot';
+  }
   if (fs.existsSync('/etc/arch-release')) {
     return 'sudo pacman -Sy feathershot';
   }

@@ -7,6 +7,73 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Website in 44 languages: the home, linktree, press, privacy and support pages, with a language picker (flags, browser language, remembered choice, right-to-left for Arabic, Persian, Pashto and Yiddish). The translations are machine-made and await native review.
+- Store badges in the visitor's language where the stores publish one: the App Store and Mac App Store badges from Apple, and the Snap Store badge. The Chrome Web Store badge stays English.
+- The home page lists every platform: iPhone, iPhone Duo, iPad, Apple Watch, macOS, Windows, Linux, Android and Chrome.
+- Dashed Line in the feature list, next to Line.
+- Black Friday badge from Friday 27 November 2026, switching to Cyber Monday from Monday 30 November 2026, hidden from Tuesday 1 December 2026 (Vienna time).
+- Event badges on the home page and the linktree, one at a time: a public holiday of the visitor's country on its day (27 countries, names in the country's language), otherwise Black Friday and Cyber Monday. Black Friday runs Friday 27 to Sunday 29 November, Cyber Monday only on Monday 30 November.
+- Season badges every year: Krampus (5 Dec, Austria), Nikolo (6 Dec, Central Europe), the four Advent Sundays, Christmas Eve, New Year's Eve and New Year, labelled in all 44 languages. They come after a promo and before a public holiday.
+
+### Changed
+
+- The feature icons on the home page are SVG drawings. Each draws once when its card scrolls into view, and its colour cycles slowly through neon tones. Reduced-motion settings turn the animation off.
+
+- The store badges moved from the hero to the footer, where they sit on one line on wide screens and wrap on phones.
+- The store badges glow in cycling neon colours, and each badge has a light sweep. Behind the footer badges a WebGL neon aurora is drawn. All of it is switched off with reduced-motion settings, and the aurora also when WebGL is not available.
+- Each feature icon has a WebGL neon halo with a slow rim light, drawn on one canvas for the whole grid. It shows only while the mouse is over its card, and it is off with reduced-motion settings and without WebGL.
+
+### Fixed
+
+- Pages are served with `Cache-Control: no-cache`, so visitors get a new deploy at once instead of a page that is up to an hour old.
+- The website's release manifest in the repository (`hosting/public/releases/latest.json`) was the 1.3.46 copy. It now matches the 1.3.51 release that the live site serves, so a deploy no longer rolls the download links back.
+- On phones the footer no longer scrolls sideways: the footer glow was wider than the screen.
+
+## [1.3.51] - 2026-11-25
+
+### Changed
+
+- **Text tool**, on every platform: a click starts an empty text right where you clicked, and while you type it looks exactly like the result (same font, size and color, no input box, only a thin dashed outline), so the text is no longer shown twice. Clicking somewhere else keeps the text and starts the next one in the same click. **Enter** or **Esc** finishes; empty texts are dropped. Click a text to edit it (the cursor goes to the end), drag it to move it from where you grabbed it. In the Windows, Linux, Chrome and Android editors **Shift+Enter** adds a line.
+
+### Fixed
+
+- macOS: a text could get lost. Undo removed the text still being typed, Esc did nothing, and switching tools or clicking beside the screenshot left the field open. Now switching tools, Save & Copy (⌘S, which also works while typing), Undo, Clear and clicks anywhere finish the text first.
+- Windows, Linux, Chrome and Android: clicking an existing text did not open it for editing (the click was taken as a drag).
+- Windows, Linux, Chrome and Android: Undo and Clear now turn on as soon as a text is added; Undo with an empty text box open only closes that box; Enter and Esc no longer end a text while an input method (Chinese, Japanese, …) is still composing.
+
+## [1.3.50] - 2026-11-25
+
+### Added
+
+- **Dashed Line** tool on every platform (macOS, iPhone, Windows, Linux, Chrome extension, Android): a straight line in dashes three times and gaps twice the line width, next to Line in the shapes group. Shortcut `D`.
+- CI: an `ios` job builds the iPhone app (with the Watch app) for the simulator, so changes to the shared drawing code are compiled for iOS too.
+
+## [1.3.49] - 2026-11-25
+
+### Added
+
+- Android app (`.apk`), also for Huawei phones without Google services (Android 10 or later). It uses the same editor as the Chrome extension, with a phone layout. Each release builds a signed APK, attaches it to the GitHub release and the Firebase mirror, and the website has an Android download card.
+- Windows: an `.msi` package next to the `.exe` installer. It installs for all users and works with Group Policy and Intune; newer versions replace older ones. The website links to it below the download cards.
+- Website: every download card, the MSI tile and the Snap Store tile show "Checked by VirusTotal" and link to the file's report. A guide below the cards shows, one command per line with a copy button, how to check a download's SHA-256 fingerprint on Windows, macOS and Linux, and how to verify GitHub's build attestation.
+- Releases: GitHub build attestations for every download file (`gh attestation verify <file> --repo KurtStevenK/FeatherShot`). VirusTotal now also scans the MSI, the APK and the snap (`virustotal-scan.mjs` skipped the MSI and APK before), and the Firebase mirror lists the snap.
+- Website: "Download on the App Store" and "Download on the Mac App Store" badges in the hero, next to the Chrome Web Store and Snap Store badges.
+
+### Changed
+
+- Chrome extension: the editor now looks and works like the desktop editor. Tools sit in four groups with the same icons, there are seven color swatches plus a custom color, a zoom bar (zoom out/in, Fit, 1:1) and the same keyboard shortcuts (1–0, T, M, Ctrl+Z, Ctrl+S, Ctrl +/−/0/9). Save & Copy downloads the PNG and also copies it to the clipboard. The text box now opens where you click.
+
+### Fixed
+
+- Chrome extension: removed the unused `downloads` permission. The editor saves through a normal download link and never called the downloads API; the Chrome Web Store rejected the listing for requesting it. `npm run verify:chrome` now fails if the manifest asks for a permission the scripts don't use.
+
+## [1.3.48] - 2026-11-21
+
+### Added
+
+- Linux: FeatherShot is built as a snap and published to the Snap Store (`snap install feathershot` once Canonical has reviewed the store name). Snap installs update through the store; the update check suggests `sudo snap refresh feathershot`. The `.snap` file is also attached to each GitHub release.
+
 ## [1.3.47] - 2026-11-07
 
 ### Fixed
