@@ -1,5 +1,6 @@
 package xyz.kainzmayer.feathershot
 
+import android.content.ContentResolver
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -162,7 +163,30 @@ class MainActivity : AppCompatActivity() {
             Intent.ACTION_VIEW -> intent.data
             else -> null
         }
-        if (uri != null) importImage(uri)
+        if (uri == null) return
+        if (!isForeignContentUri(uri)) {
+            Toast.makeText(this, R.string.open_failed, Toast.LENGTH_LONG).show()
+            return
+        }
+        importImage(uri)
+    }
+
+    /**
+     * Whether an image address handed over by another app (Share or Open with) may be read.
+     *
+     * Only content:// addresses served by another app are accepted. A file:// address, or one
+     * served by FeatherShot itself, could make the app copy its own private files into the
+     * editor, from where they could be shared on (CodeQL java/android/unsafe-content-uri-resolution).
+     * Galleries and file managers always share content:// addresses.
+     */
+    private fun isForeignContentUri(uri: Uri): Boolean {
+        if (uri.scheme != ContentResolver.SCHEME_CONTENT) return false
+        val authority = uri.authority ?: return false
+        if (authority == packageName || authority.startsWith("$packageName.")) return false
+        // Our own providers are always visible to us; another app's may not be (package
+        // visibility), in which case null means it is not ours.
+        val owner = packageManager.resolveContentProvider(authority, 0)?.packageName
+        return owner != packageName
     }
 
     private fun openPicker() {
