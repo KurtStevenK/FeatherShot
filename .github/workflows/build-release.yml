@@ -279,6 +279,15 @@ jobs:
           name: firefox-extension
           path: FeatherShot-Firefox-Extension.zip
 
+      - name: Package Edge Extension
+        run: npm run build:edge
+
+      - name: Upload Edge Extension
+        uses: actions/upload-artifact@v4
+        with:
+          name: edge-extension
+          path: FeatherShot-Edge-Extension.zip
+
   # ─── Android APK (also for Huawei phones without Google services) ───
   build-android:
     runs-on: ubuntu-latest

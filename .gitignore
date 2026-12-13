@@ -45,6 +45,7 @@ electron-app/out/
 *.crx
 FeatherShot-Chrome-Extension.zip
 FeatherShot-Firefox-Extension.zip
+FeatherShot-Edge-Extension.zip
 
 # Firebase local cache
 .firebase/

@@ -1,17 +1,19 @@
 #!/usr/bin/env node
-// Builds FeatherShot-Firefox-Extension.zip for addons.mozilla.org from
-// firefox-addon/ (run npm run sync:firefox first, or let npm run build:firefox do it).
-import { existsSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+// Zips a store folder for upload (npm run build:firefox / build:edge sync it first).
+//   node scripts/build-browser-extension.mjs firefox
+import { readFileSync, readdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { getAddon } from './browser-addons.mjs';
 
+const addon = getAddon(process.argv.slice(2));
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const srcDir = join(root, 'firefox-addon');
-const zipPath = join(root, 'FeatherShot-Firefox-Extension.zip');
+const srcDir = join(root, addon.dir);
+const zipPath = join(root, addon.zip);
 const manifest = JSON.parse(readFileSync(join(srcDir, 'manifest.json'), 'utf8'));
 
-// Zip with forward-slash paths and the manifest at the archive root, which AMO requires.
+// Forward-slash paths and the manifest at the archive root, which the stores require.
 rmSync(zipPath, { force: true });
 const files = listFiles(srcDir);
 if (hasZip()) {
@@ -24,7 +26,7 @@ if (hasZip()) {
   throw new Error('no zip tool found (install zip)');
 }
 
-console.log(`Firefox extension built: ${zipPath} (v${manifest.version}, id ${manifest.browser_specific_settings.gecko.id})`);
+console.log(`${addon.store} package built: ${zipPath} (v${manifest.version})`);
 
 function listFiles(dir, prefix = '') {
   return readdirSync(dir, { withFileTypes: true })
