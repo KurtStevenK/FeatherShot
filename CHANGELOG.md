@@ -7,8 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.52] - 2026-12-13
+
 ### Added
 
+- **Firefox and Microsoft Edge:** the browser extension is built for both stores from the Chrome extension, as `FeatherShot-Firefox-Extension.zip` (Firefox 142 and later, desktop) and `FeatherShot-Edge-Extension.zip` in every release. The Firefox add-on is in review on addons.mozilla.org.
+- In the browser extension editor, the disabled **Undo** and **Clear** buttons say why in their tooltip ("Nothing to undo", "No annotations to clear").
 - Website in 44 languages: the home, linktree, press, privacy and support pages, with a language picker (flags, browser language, remembered choice, right-to-left for Arabic, Persian, Pashto and Yiddish). The translations are machine-made and await native review.
 - Store badges in the visitor's language where the stores publish one: the App Store and Mac App Store badges from Apple, and the Snap Store badge. The Chrome Web Store badge stays English.
 - The home page lists every platform: iPhone, iPhone Duo, iPad, Apple Watch, macOS, Windows, Linux, Android and Chrome.
@@ -25,8 +29,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The store badges glow in cycling neon colours, and each badge has a light sweep. Behind the footer badges a WebGL neon aurora is drawn. All of it is switched off with reduced-motion settings, and the aurora also when WebGL is not available.
 - Each feature icon has a WebGL neon halo with a slow rim light, drawn on one canvas for the whole grid. It shows only while the mouse is over its card, and it is off with reduced-motion settings and without WebGL.
 
+### Security
+
+- **Android:** Share and Open with only accept images that another app really shares (`content://` addresses from another app). Before, a malicious app could hand FeatherShot a `file://` address into its own private storage and have that file copied into the editor.
+- **Windows and Linux:** the update check only opens `http` and `https` links in the browser.
+- Code scanning (CodeQL) now also covers the Android app.
+
 ### Fixed
 
+- The VirusTotal release scan no longer fails when a file's analysis is not ready yet (HTTP 404).
 - Pages are served with `Cache-Control: no-cache`, so visitors get a new deploy at once instead of a page that is up to an hour old.
 - The website's release manifest in the repository (`hosting/public/releases/latest.json`) was the 1.3.46 copy. It now matches the 1.3.51 release that the live site serves, so a deploy no longer rolls the download links back.
 - On phones the footer no longer scrolls sideways: the footer glow was wider than the screen.
