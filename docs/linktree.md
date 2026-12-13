@@ -29,4 +29,6 @@ One link for Instagram, TikTok and YouTube bios that leads to every store and ch
 
 Product Hunt, Reddit, Edge Add-ons, Firefox Add-ons, Opera add-ons, Android store.
 
-To add a channel: copy one `<a class="btn">…</a>` block in the right section (Download / Follow / More), change `href`, title, subtitle and the 24×24 SVG icon. Keep at most ~10 buttons.
+To add a channel: copy one `<a class="btn rise">…</a>` block in the right section (Download / Follow / More), change `href`, title, subtitle and the 24×24 SVG icon. Give the `.ic` chip a brand class (`i-ig`, `i-yt`, … or add a new `.i-x{--c:<background>;--s:<glow color>}` rule) and set `style="--i:N"` for the entrance order. Follow links sit in a 2-column `.grid`; an odd one out can take the full row with `class="btn rise wide"`. Keep at most ~10 buttons.
+
+Design: animated aurora background, glass cards with a gradient border on hover, App Store as the shimmering primary card. All CSS, no extra JS; animations switch off under `prefers-reduced-motion`.
