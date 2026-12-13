@@ -829,8 +829,13 @@ function clearAll() {
 
 function updateActionStates() {
   const hasDrawings = drawings.length > 0;
-  document.getElementById('btn-undo').disabled = !hasDrawings;
-  document.getElementById('btn-clear').disabled = !hasDrawings;
+  const undoBtn = document.getElementById('btn-undo');
+  const clearBtn = document.getElementById('btn-clear');
+  undoBtn.disabled = !hasDrawings;
+  clearBtn.disabled = !hasDrawings;
+  // A disabled button says why it can't be used.
+  undoBtn.title = hasDrawings ? 'Undo (Ctrl+Z)' : 'Nothing to undo';
+  clearBtn.title = hasDrawings ? 'Clear All' : 'No annotations to clear';
 }
 
 function saveAndCopy() {
