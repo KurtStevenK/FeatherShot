@@ -1,0 +1,77 @@
+name: CodeQL
+
+# Code scanning for every language in the repo. Replaces GitHub's CodeQL "default setup", which
+# can't scan the Android app: Kotlin can only be scanned while it is being compiled, so the
+# java-kotlin job builds the debug APK. Swift is compiled the same way CI does it.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '27 4 * * 1' # weekly, Monday 04:27 UTC, to catch new queries on unchanged code
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    permissions:
+      security-events: write # upload the results
+      actions: read
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { language: actions, build-mode: none, runner: ubuntu-latest }
+          - { language: javascript-typescript, build-mode: none, runner: ubuntu-latest }
+          - { language: python, build-mode: none, runner: ubuntu-latest }
+          - { language: ruby, build-mode: none, runner: ubuntu-latest }
+          - { language: java-kotlin, build-mode: manual, runner: ubuntu-latest }
+          - { language: swift, build-mode: manual, runner: macos-15 }
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Java (Android)
+        if: matrix.language == 'java-kotlin'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        if: matrix.language == 'java-kotlin'
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+
+      - name: Build Android app (debug, unsigned)
+        if: matrix.language == 'java-kotlin'
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon --no-build-cache :app:assembleDebug
+
+      - name: Build macOS and iPhone apps
+        if: matrix.language == 'swift'
+        run: |
+          set -o pipefail
+          swift build -c release
+          xcodebuild -project ios/FeatherShot.xcodeproj -scheme FeatherShot -destination 'generic/platform=iOS Simulator' -configuration Debug CODE_SIGNING_ALLOWED=NO build | tail -50
+
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}
