@@ -8,6 +8,8 @@ const source = join(root, 'shared', 'letterLabel.js');
 
 const targets = [
   join(root, 'chrome-extension', 'letterLabel.js'),
+  join(root, 'firefox-addon', 'letterLabel.js'),
+  join(root, 'edge-addon', 'letterLabel.js'),
   join(root, 'electron-app', 'shared', 'letterLabel.js'),
 ];
 
