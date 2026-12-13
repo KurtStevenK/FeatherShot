@@ -270,6 +270,15 @@ jobs:
           name: chrome-extension
           path: FeatherShot-Chrome-Extension.zip
 
+      - name: Package Firefox Extension
+        run: npm run build:firefox
+
+      - name: Upload Firefox Extension
+        uses: actions/upload-artifact@v4
+        with:
+          name: firefox-extension
+          path: FeatherShot-Firefox-Extension.zip
+
   # ─── Android APK (also for Huawei phones without Google services) ───
   build-android:
     runs-on: ubuntu-latest
