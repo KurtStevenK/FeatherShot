@@ -1,14 +1,26 @@
 {
-  "updated": "2026-12-19T11:48:45.694Z",
+  "updated": "2026-12-19T12:02:08.396Z",
   "counts": {
+    "youtube": 43,
     "facebook": 49,
-    "youtube": 42,
     "instagram": 11,
     "github": 54,
     "pinterest": 22,
     "tiktok": 11
   },
   "posts": [
+    {
+      "id": "youtube-community:UgkxO-Tji-686ZO4kD5RgK6uYQDOHpZZY05S",
+      "platform": "youtube",
+      "kind": "image",
+      "community": true,
+      "date": "2026-12-19T12:00:04.301Z",
+      "title": "Folded or open: FeatherShot has a layout for the foldable iPhone Duo. Same tools, and…",
+      "text": "Folded or open: FeatherShot has a layout for the foldable iPhone Duo. Same tools, and step markers still count up on their own: 1, 2, 3 or a, b, c.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nfeathershot.xyz",
+      "url": "https://www.youtube.com/post/UgkxO-Tji-686ZO4kD5RgK6uYQDOHpZZY05S",
+      "page": "/feed/youtube/community/UgkxO-Tji-686ZO4kD5RgK6uYQDOHpZZY05S",
+      "image": "/feed/media/youtube-community-ugkxo-tji-686zo4kd5rgk6uyqdohpzzy05s.webp"
+    },
     {
       "platform": "facebook",
       "id": "facebook:122103798339567004",
