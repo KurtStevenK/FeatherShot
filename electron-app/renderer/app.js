@@ -793,19 +793,25 @@ function setTool(t) {
     lineWidthSlider.max = '5';
     lineWidthSlider.step = '0.5';
     lineWidthSlider.value = zoomLevel.toString();
-    lineWidthSlider.title = 'Zoom Level';
-    lineWidthSlider.setAttribute('aria-label', 'Zoom Level');
     widthLabel.textContent = zoomLevel.toFixed(1) + '×';
   } else {
     lineWidthSlider.min = '2';
     lineWidthSlider.max = '15';
     lineWidthSlider.step = '1';
     lineWidthSlider.value = lineWidth.toString();
-    lineWidthSlider.title = 'Line Width';
-    lineWidthSlider.setAttribute('aria-label', 'Line Width');
     widthLabel.textContent = lineWidth + 'px';
   }
+  updateSliderLabel();
 }
+
+// The slider sets the line width, or the zoom of the magnifier; its name follows the language.
+function updateSliderLabel() {
+  const name = FeatherShotI18n.t(tool === 'magnifier' ? 'zoomLevel' : 'lineWidth');
+  lineWidthSlider.title = name;
+  lineWidthSlider.setAttribute('aria-label', name);
+}
+document.addEventListener('fs:i18n', updateSliderLabel);
+updateSliderLabel();
 
 function undo() {
   // With a text box open, Undo first ends it; an empty one being dropped is the whole undo.
@@ -823,7 +829,7 @@ function undo() {
 
 function clearAll() {
   if (drawings.length === 0) return;
-  if (!confirm('Are you sure you want to clear all annotations?')) return;
+  if (!confirm(FeatherShotI18n.t('clearConfirm'))) return;
 
   drawings = [];
   stepArrowCount = 0;
@@ -849,7 +855,7 @@ function saveAndCopy() {
   render();
 
   btn.disabled = true;
-  label.textContent = 'Saving…';
+  label.textContent = FeatherShotI18n.t('saving');
 
   canvas.toBlob(async (blob) => {
     try {
@@ -861,7 +867,7 @@ function saveAndCopy() {
       const { ok, error } = await ipcRenderer.invoke('save-and-copy', arrayBuffer);
       if (!ok) throw new Error(error || 'Save & Copy did not complete');
       showSaveStatus('', false);
-      label.textContent = '✓ Saved & Copied';
+      label.textContent = '✓ ' + FeatherShotI18n.t('saved');
       btn.classList.add('saved');
       setTimeout(() => {
         window.close();
@@ -884,6 +890,20 @@ function showSaveStatus(message, isError) {
   status.classList.toggle('error', Boolean(isError));
   status.hidden = !message;
 }
+
+// Longer languages and narrow windows: when the action bar does not fit, first drop the Ctrl S hint
+// and the language code, then show Undo and Clear as icons (their tooltips keep the words).
+function fitActionBar() {
+  const bar = document.getElementById('actionbar');
+  bar.classList.remove('compact', 'tight');
+  for (const step of ['compact', 'tight']) {
+    if (bar.scrollWidth <= bar.clientWidth) return;
+    bar.classList.add(step);
+  }
+}
+window.addEventListener('resize', fitActionBar);
+document.addEventListener('fs:i18n', fitActionBar);
+fitActionBar();
 
 // Initial state
 updateActionStates();

@@ -6,73 +6,74 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FeatherShot Editor</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div id="editor">
     <div id="toolbar" class="bar">
       <div class="group">
-        <button id="tool-step-arrow" class="tool-btn active" title="Step Arrow (1)" aria-label="Step Arrow (Shortcut: 1)" aria-pressed="true">
+        <button id="tool-step-arrow" class="tool-btn active" title="Step Arrow (1)" aria-label="Step Arrow (Shortcut: 1)" data-i18n-title="stepArrow" data-i18n-label="stepArrow" data-key="1" aria-pressed="true">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M11 13L19 5M19 5H13.5M19 5V10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="7" cy="17" r="5.5" fill="currentColor"/><text x="7" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">1</text></svg>
         </button>
-        <button id="tool-step-rect" class="tool-btn" title="Step Rectangle (2)" aria-label="Step Rectangle (Shortcut: 2)" aria-pressed="false">
+        <button id="tool-step-rect" class="tool-btn" title="Step Rectangle (2)" aria-label="Step Rectangle (Shortcut: 2)" data-i18n-title="stepRect" data-i18n-label="stepRect" data-key="2" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="6.5" r="5.5" fill="currentColor"/><text x="6.5" y="9.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">1</text></svg>
         </button>
-        <button id="tool-abc-arrow" class="tool-btn" title="ABC Arrow (9)" aria-label="ABC Arrow (Shortcut: 9)" aria-pressed="false">
+        <button id="tool-abc-arrow" class="tool-btn" title="ABC Arrow (9)" aria-label="ABC Arrow (Shortcut: 9)" data-i18n-title="abcArrow" data-i18n-label="abcArrow" data-key="9" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M11 13L19 5M19 5H13.5M19 5V10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="7" cy="17" r="5.5" fill="currentColor"/><text x="7" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">a</text></svg>
         </button>
-        <button id="tool-abc-rect" class="tool-btn" title="ABC Rectangle (0)" aria-label="ABC Rectangle (Shortcut: 0)" aria-pressed="false">
+        <button id="tool-abc-rect" class="tool-btn" title="ABC Rectangle (0)" aria-label="ABC Rectangle (Shortcut: 0)" data-i18n-title="abcRect" data-i18n-label="abcRect" data-key="0" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="6.5" r="5.5" fill="currentColor"/><text x="6.5" y="9.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">a</text></svg>
         </button>
       </div>
       <div class="group">
-        <button id="tool-arrow" class="tool-btn" title="Arrow (3)" aria-label="Arrow (Shortcut: 3)" aria-pressed="false">
+        <button id="tool-arrow" class="tool-btn" title="Arrow (3)" aria-label="Arrow (Shortcut: 3)" data-i18n-title="arrow" data-i18n-label="arrow" data-key="3" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
         </button>
-        <button id="tool-rect" class="tool-btn" title="Rectangle (4)" aria-label="Rectangle (Shortcut: 4)" aria-pressed="false">
+        <button id="tool-rect" class="tool-btn" title="Rectangle (4)" aria-label="Rectangle (Shortcut: 4)" data-i18n-title="rect" data-i18n-label="rect" data-key="4" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
         </button>
-        <button id="tool-circle" class="tool-btn" title="Circle / Ellipse (5)" aria-label="Circle or Ellipse (Shortcut: 5)" aria-pressed="false">
+        <button id="tool-circle" class="tool-btn" title="Circle / Ellipse (5)" aria-label="Circle or Ellipse (Shortcut: 5)" data-i18n-title="circle" data-i18n-label="circle" data-key="5" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><ellipse cx="12" cy="12" rx="10" ry="8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
         </button>
-        <button id="tool-line" class="tool-btn" title="Line (6)" aria-label="Line (Shortcut: 6)" aria-pressed="false">
+        <button id="tool-line" class="tool-btn" title="Line (6)" aria-label="Line (Shortcut: 6)" data-i18n-title="line" data-i18n-label="line" data-key="6" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><line x1="5" y1="19" x2="19" y2="5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
-        <button id="tool-dashed-line" class="tool-btn" title="Dashed Line (D)" aria-label="Dashed Line (Shortcut: D)" aria-pressed="false">
+        <button id="tool-dashed-line" class="tool-btn" title="Dashed Line (D)" aria-label="Dashed Line (Shortcut: D)" data-i18n-title="dashedLine" data-i18n-label="dashedLine" data-key="D" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><line x1="5" y1="19" x2="19" y2="5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3.5"/></svg>
         </button>
       </div>
       <div class="group">
-        <button id="tool-question-arrow" class="tool-btn" title="Question Arrow (7)" aria-label="Question Arrow (Shortcut: 7)" aria-pressed="false">
+        <button id="tool-question-arrow" class="tool-btn" title="Question Arrow (7)" aria-label="Question Arrow (Shortcut: 7)" data-i18n-title="questionArrow" data-i18n-label="questionArrow" data-key="7" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M11 13L19 5M19 5H13.5M19 5V10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="7" cy="17" r="5.5" fill="currentColor"/><text x="7" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">?</text></svg>
         </button>
-        <button id="tool-question-rect" class="tool-btn" title="Question Rectangle (8)" aria-label="Question Rectangle (Shortcut: 8)" aria-pressed="false">
+        <button id="tool-question-rect" class="tool-btn" title="Question Rectangle (8)" aria-label="Question Rectangle (Shortcut: 8)" data-i18n-title="questionRect" data-i18n-label="questionRect" data-key="8" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="6.5" r="5.5" fill="currentColor"/><text x="6.5" y="9.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">?</text></svg>
         </button>
-        <button id="tool-exclamation-arrow" class="tool-btn" title="Exclamation Arrow (-)" aria-label="Exclamation Arrow (Shortcut: -)" aria-pressed="false">
+        <button id="tool-exclamation-arrow" class="tool-btn" title="Exclamation Arrow (-)" aria-label="Exclamation Arrow (Shortcut: -)" data-i18n-title="exclamationArrow" data-i18n-label="exclamationArrow" data-key="-" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M11 13L19 5M19 5H13.5M19 5V10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="7" cy="17" r="5.5" fill="currentColor"/><text x="7" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">!</text></svg>
         </button>
-        <button id="tool-exclamation-rect" class="tool-btn" title="Exclamation Rectangle (=)" aria-label="Exclamation Rectangle (Shortcut: =)" aria-pressed="false">
+        <button id="tool-exclamation-rect" class="tool-btn" title="Exclamation Rectangle (=)" aria-label="Exclamation Rectangle (Shortcut: =)" data-i18n-title="exclamationRect" data-i18n-label="exclamationRect" data-key="=" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="6.5" r="5.5" fill="currentColor"/><text x="6.5" y="9.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#12122a">!</text></svg>
         </button>
       </div>
       <div class="group">
-        <button id="tool-text" class="tool-btn" title="Text (T)" aria-label="Text annotation (Shortcut: T)" aria-pressed="false">
+        <button id="tool-text" class="tool-btn" title="Text (T)" aria-label="Text annotation (Shortcut: T)" data-i18n-title="text" data-i18n-label="text" data-key="T" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 5h12M12 5v14M8 19h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
-        <button id="tool-magnifier" class="tool-btn" title="Magnifier (M)" aria-label="Magnifier (Shortcut: M)" aria-pressed="false">
+        <button id="tool-magnifier" class="tool-btn" title="Magnifier (M)" aria-label="Magnifier (Shortcut: M)" data-i18n-title="magnifier" data-i18n-label="magnifier" data-key="M" aria-pressed="false">
           <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="2" fill="none"/><line x1="14.5" y1="14.5" x2="20" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="8" y1="10" x2="12" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="8" x2="10" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
       </div>
       <div class="group colors">
-        <button class="swatch active" data-color="#FF3B30" style="--swatch: #FF3B30" title="Red" aria-label="Red" aria-pressed="true"></button>
-        <button class="swatch" data-color="#FF9500" style="--swatch: #FF9500" title="Orange" aria-label="Orange" aria-pressed="false"></button>
-        <button class="swatch" data-color="#FFCC00" style="--swatch: #FFCC00" title="Yellow" aria-label="Yellow" aria-pressed="false"></button>
-        <button class="swatch" data-color="#34C759" style="--swatch: #34C759" title="Green" aria-label="Green" aria-pressed="false"></button>
-        <button class="swatch" data-color="#0A84FF" style="--swatch: #0A84FF" title="Blue" aria-label="Blue" aria-pressed="false"></button>
-        <button class="swatch" data-color="#AF52DE" style="--swatch: #AF52DE" title="Purple" aria-label="Purple" aria-pressed="false"></button>
-        <button class="swatch" data-color="#FFFFFF" style="--swatch: #FFFFFF" title="White" aria-label="White" aria-pressed="false"></button>
-        <label class="swatch custom" title="Custom color">
-          <input type="color" id="color-picker" value="#FF3B30" aria-label="Custom color">
+        <button class="swatch active" data-color="#FF3B30" style="--swatch: #FF3B30" title="Red" aria-label="Red" data-i18n-title="red" data-i18n-label="red" aria-pressed="true"></button>
+        <button class="swatch" data-color="#FF9500" style="--swatch: #FF9500" title="Orange" aria-label="Orange" data-i18n-title="orange" data-i18n-label="orange" aria-pressed="false"></button>
+        <button class="swatch" data-color="#FFCC00" style="--swatch: #FFCC00" title="Yellow" aria-label="Yellow" data-i18n-title="yellow" data-i18n-label="yellow" aria-pressed="false"></button>
+        <button class="swatch" data-color="#34C759" style="--swatch: #34C759" title="Green" aria-label="Green" data-i18n-title="green" data-i18n-label="green" aria-pressed="false"></button>
+        <button class="swatch" data-color="#0A84FF" style="--swatch: #0A84FF" title="Blue" aria-label="Blue" data-i18n-title="blue" data-i18n-label="blue" aria-pressed="false"></button>
+        <button class="swatch" data-color="#AF52DE" style="--swatch: #AF52DE" title="Purple" aria-label="Purple" data-i18n-title="purple" data-i18n-label="purple" aria-pressed="false"></button>
+        <button class="swatch" data-color="#FFFFFF" style="--swatch: #FFFFFF" title="White" aria-label="White" data-i18n-title="white" data-i18n-label="white" aria-pressed="false"></button>
+        <label class="swatch custom" title="Custom color" data-i18n-title="customColor">
+          <input type="color" id="color-picker" value="#FF3B30" aria-label="Custom color" data-i18n-label="customColor">
         </label>
       </div>
     </div>
@@ -81,23 +82,23 @@
       <div id="stage">
         <div id="canvas-wrap">
           <canvas id="canvas"></canvas>
-          <textarea id="text-editor" class="text-editor-hidden" rows="1" aria-label="Text annotation input"></textarea>
+          <textarea id="text-editor" class="text-editor-hidden" rows="1" aria-label="Text annotation" data-i18n-label="textInput"></textarea>
         </div>
       </div>
     </div>
 
     <div id="actionbar" class="bar">
       <div class="group zoom">
-        <button id="zoom-out" class="tool-btn small" title="Zoom Out (Ctrl+-)" aria-label="Zoom out">
+        <button id="zoom-out" class="tool-btn small" title="Zoom out (Ctrl+-)" aria-label="Zoom out" data-i18n-title="zoomOut" data-i18n-label="zoomOut" data-key="Ctrl+-">
           <svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 12h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
         <span id="zoom-label" aria-live="polite">100%</span>
-        <button id="zoom-in" class="tool-btn small" title="Zoom In (Ctrl++)" aria-label="Zoom in">
+        <button id="zoom-in" class="tool-btn small" title="Zoom in (Ctrl++)" aria-label="Zoom in" data-i18n-title="zoomIn" data-i18n-label="zoomIn" data-key="Ctrl++">
           <svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 12h12M12 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
         <div class="group-divider"></div>
-        <button id="zoom-fit" class="tool-btn text active" title="Fit in Window (Ctrl+9)" aria-label="Fit in window" aria-pressed="true">Fit</button>
-        <button id="zoom-actual" class="tool-btn text" title="Original Size (Ctrl+0)" aria-label="Original size" aria-pressed="false">1:1</button>
+        <button id="zoom-fit" class="tool-btn text active" title="Fit in window (Ctrl+9)" aria-label="Fit in window" aria-pressed="true" data-i18n="fit" data-i18n-title="fitTitle" data-i18n-label="fitTitle" data-key="Ctrl+9">Fit</button>
+        <button id="zoom-actual" class="tool-btn text" title="Original size (Ctrl+0)" aria-label="Original size" aria-pressed="false" data-i18n-title="actualTitle" data-i18n-label="actualTitle" data-key="Ctrl+0">1:1</button>
       </div>
 
       <div class="group stroke">
@@ -109,23 +110,26 @@
       <div class="spacer"></div>
 
       <span id="save-status" role="status" aria-live="polite" hidden></span>
-      <button id="btn-undo" class="action-btn ghost" title="Undo (Ctrl+Z)" aria-label="Undo last annotation (Shortcut: Ctrl+Z)">
+      <div class="lang-host" data-lang-picker></div>
+      <button id="btn-undo" class="action-btn ghost" title="Undo (Ctrl+Z)" aria-label="Undo last annotation (Shortcut: Ctrl+Z)" data-i18n-title="undo" data-i18n-label="undoLabel" data-key="Ctrl+Z">
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M9 14L4 9l5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
-        <span>Undo</span>
+        <span data-i18n="undo">Undo</span>
       </button>
-      <button id="btn-clear" class="action-btn danger" title="Clear All" aria-label="Clear all annotations">
+      <button id="btn-clear" class="action-btn danger" title="Clear all annotations" aria-label="Clear all annotations" data-i18n-title="clearLabel" data-i18n-label="clearLabel">
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Clear</span>
+        <span data-i18n="clear">Clear</span>
       </button>
-      <button id="btn-save" class="action-btn primary" title="Save & Copy (Ctrl+S)" aria-label="Save screenshot and copy to clipboard (Shortcut: Ctrl+S)">
+      <button id="btn-save" class="action-btn primary" title="Save & Copy (Ctrl+S)" aria-label="Save screenshot and copy to clipboard (Shortcut: Ctrl+S)" data-i18n-title="save" data-i18n-label="saveLabel" data-key="Ctrl+S">
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="label">Save &amp; Copy</span>
+        <span class="label" data-i18n="save">Save &amp; Copy</span>
         <kbd>Ctrl S</kbd>
       </button>
     </div>
   </div>
 
   <script src="../shared/letterLabel.js"></script>
+  <script src="i18n-strings.js"></script>
+  <script src="i18n.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

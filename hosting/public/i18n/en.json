@@ -67,7 +67,7 @@
   "common.copied": "Copied",
   "meta.title": "FeatherShot — Lightweight Screenshot Annotations",
   "meta.description": "Capture, annotate, and share screenshots instantly. Arrows, numbered steps, text labels, and callout badges — all in a fast, native app. Available for macOS, Windows, Linux, and Chrome.",
-  "hero.badge": "✨ v1.3.51 — Dashed Line and a new Text tool",
+  "hero.badge": "✨ v1.3.52 — now for Firefox and Edge",
   "hero.badgeMirror": "✨ v{version} — download from Firebase mirror",
   "hero.news1": "now for Firefox and Edge",
   "hero.news2": "website in 44 languages",
