@@ -3,6 +3,8 @@
   "private": true,
   "scripts": {
     "sync:shared": "node scripts/sync-shared.mjs",
+    "sync:app-i18n": "node scripts/sync-app-i18n.mjs",
+    "verify:app-i18n": "node scripts/sync-app-i18n.mjs --check",
     "verify:letter-label": "node scripts/verify-letter-label.mjs",
     "verify:chrome": "node scripts/validate-chrome-extension.mjs",
     "sync:firefox": "node scripts/sync-browser-addon.mjs firefox",
@@ -17,6 +19,6 @@
     "verify:electron-save": "node scripts/verify-electron-save.mjs",
     "verify:release-assets": "node scripts/verify-release-assets.mjs",
     "scan:virustotal": "node scripts/virustotal-scan.mjs --artifacts-dir electron-app/dist",
-    "verify": "npm run sync:shared && npm run verify:letter-label && npm run verify:chrome && npm run verify:firefox && npm run verify:edge && npm run verify:electron-ipc && npm run verify:electron-save && npm run verify:capture-crop && npm run verify:capture-flow && npm run verify:release-assets"
+    "verify": "npm run sync:shared && npm run verify:letter-label && npm run verify:app-i18n && npm run verify:chrome && npm run verify:firefox && npm run verify:edge && npm run verify:electron-ipc && npm run verify:electron-save && npm run verify:capture-crop && npm run verify:capture-flow && npm run verify:release-assets"
   }
 }

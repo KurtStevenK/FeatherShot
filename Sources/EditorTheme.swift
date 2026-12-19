@@ -66,7 +66,8 @@ private struct EditorIconButtonBody: View {
         configuration.label
             .font(.system(size: 13, weight: .semibold))
             .foregroundStyle(isSelected ? Color.white : (isHovered ? EditorTheme.text : EditorTheme.muted))
-            .frame(width: size, height: size)
+            // At least square; a text label (Fit in a longer language) may make it wider.
+            .frame(minWidth: size, minHeight: size, maxHeight: size)
             .background {
                 RoundedRectangle(cornerRadius: 8, style: .continuous)
                     .fill(isSelected ? AnyShapeStyle(EditorTheme.brand) : AnyShapeStyle(Color.white.opacity(isHovered ? 0.08 : 0)))
