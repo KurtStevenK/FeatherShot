@@ -7,6 +7,7 @@
  *   data-i18n-label="key"       replaces the aria-label attribute
  *   data-i18n-title="key"       replaces the title attribute
  *   data-i18n-content="key"     replaces the content attribute (meta tags)
+ *   data-vars='{"name":"x"}'    fills {name} placeholders in that element's translation
  * The English text in the HTML is what shows before the language file has loaded.
  * Scripts use FeatherShotI18n.t(key, englishFallback, vars) for dynamic text.
  * The language choice is remembered in localStorage; otherwise the browser language is used.
@@ -270,10 +271,24 @@
     node.replaceChildren(template.content);
   }
 
+  // data-vars='{"platform":"YouTube"}' fills {platform} in the element's translation.
+  // The values are plain text: they are escaped before they go into the page.
+  function withVars(text, json) {
+    let vars;
+    try {
+      vars = JSON.parse(json);
+    } catch (e) {
+      return text;
+    }
+    const safe = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    return text.replace(/\{(\w+)\}/g, (m, name) => (vars && name in vars ? safe(vars[name]) : m));
+  }
+
   function applyTexts() {
     const dict = dicts[current] || {};
     document.querySelectorAll('[data-i18n]').forEach((node) => {
-      const text = dict[node.getAttribute('data-i18n')];
+      let text = dict[node.getAttribute('data-i18n')];
+      if (typeof text === 'string' && node.hasAttribute('data-vars')) text = withVars(text, node.getAttribute('data-vars'));
       if (typeof text === 'string') render(node, text);
       else node.innerHTML = originalHtml.get(node) ?? node.innerHTML;
     });

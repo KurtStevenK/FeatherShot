@@ -1,7 +1,7 @@
 {
   "hosting": {
     "public": "hosting/dist",
-    "predeploy": ["node hosting/build-site.mjs"],
+    "predeploy": ["node scripts/sync-feed.mjs", "node hosting/build-site.mjs"],
     "ignore": [
       "firebase.json",
       "**/.*",

@@ -8,7 +8,8 @@
     macos_dmg: 0,
     windows_exe: 1,
     linux_deb: 2,
-    android_apk: 4,
+    android_apk: 5,
+    // The Firefox card (4) links to Firefox Add-ons.
     // The Chrome card links to the Chrome Web Store listing, not the ZIP.
   };
 

@@ -1,0 +1,669 @@
+/* ═══════════════════ FEED (feed.js) ═══════════════════
+   The feed page (/feed) and the "From our channels" teaser on the home page.
+   Every card takes its accent from --brand, the colour of its network. */
+
+/* ---- Page header ---- */
+.feed-hero {
+  position: relative;
+  padding: 140px 0 40px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.feed-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.feed-hero h1 {
+  font-size: clamp(40px, 7vw, 68px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 18px 0 16px;
+}
+
+.feed-hero .section-sub {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.feed-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 204, 204, 0.3);
+  background: rgba(0, 204, 204, 0.08);
+  color: #7ff0f0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* ---- Filters ---- */
+.feed-main {
+  padding: 8px 0 96px;
+}
+
+.feed-container {
+  max-width: 760px;
+}
+
+.feed-filters {
+  position: sticky;
+  top: 64px;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 0;
+  margin-bottom: 4px;
+  background: linear-gradient(180deg, rgba(10, 10, 26, 0.96) 70%, rgba(10, 10, 26, 0));
+  backdrop-filter: blur(6px);
+}
+
+.feed-filter {
+  --brand: #6cb4ff;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  font: 600 14px/1 var(--font);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.feed-filter svg {
+  color: var(--brand);
+  flex: none;
+}
+
+.feed-filter:hover {
+  border-color: color-mix(in srgb, var(--brand) 60%, transparent);
+  transform: translateY(-1px);
+}
+
+.feed-filter:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.feed-filter.is-active {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 16%, transparent);
+  box-shadow: 0 0 18px -6px var(--brand);
+}
+
+.feed-filter[data-filter="all"].is-active {
+  --brand: #3d8bff;
+}
+
+.feed-count {
+  color: var(--text-muted);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.feed-filter.is-active .feed-count {
+  color: var(--text);
+}
+
+.feed-status {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+  min-height: 20px;
+  margin-bottom: 18px;
+}
+
+/* ---- Cards ---- */
+.feed-list {
+  list-style: none;
+  display: grid;
+  gap: 22px;
+}
+
+.feed-card {
+  --brand: #6cb4ff;
+  position: relative;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.015)), var(--card-bg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  animation: feed-in 0.5s cubic-bezier(.2, .8, .2, 1) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+
+/* A thin line in the network's colour along the top of each card. */
+.feed-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--brand), transparent);
+  opacity: 0.7;
+}
+
+.feed-card:hover {
+  border-color: color-mix(in srgb, var(--brand) 35%, transparent);
+  box-shadow: 0 18px 50px -24px color-mix(in srgb, var(--brand) 55%, transparent);
+  transform: translateY(-2px);
+}
+
+@keyframes feed-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+.feed-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+}
+
+.feed-chip {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 12px;
+  color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--brand) 30%, transparent);
+}
+
+.feed-tiktok .feed-chip svg {
+  color: #fff;
+  filter: drop-shadow(-1.2px -1px 0 #25F4EE) drop-shadow(1.2px 1px 0 #FE2C55);
+}
+
+.feed-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.feed-meta strong {
+  font-size: 15px;
+}
+
+.feed-kind {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.feed-card-head time {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Pictures: the picture itself, over a blurred copy of it, so every format fills the frame. */
+.feed-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #05050f;
+  isolation: isolate;
+}
+
+.feed-media::before {
+  content: '';
+  position: absolute;
+  inset: -30px;
+  background: var(--bg) center / cover no-repeat;
+  filter: blur(28px) saturate(1.3) brightness(0.55);
+  z-index: -1;
+}
+
+.feed-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(.2, .8, .2, 1);
+}
+
+.feed-card:hover .feed-media img {
+  transform: scale(1.03);
+}
+
+/* Shorts, reels and TikToks are upright: show them as a 9:16 frame in the middle. YouTube's
+   thumbnail of a Short is 4:3 with black bars; cover crops exactly to the video. */
+.feed-media.is-tall {
+  aspect-ratio: 4 / 3;
+}
+
+/* Absolutely placed with top and bottom, so the height is definite and the width follows the
+   picture's own shape (pins) or 9:16 (videos). */
+.feed-media.is-tall img,
+.feed-media.is-pin img {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  translate: -50% 0;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.feed-media.is-tall img {
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+
+.feed-media.is-pin {
+  aspect-ratio: 4 / 3;
+}
+
+.feed-play {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
+  transition: transform 0.25s, background 0.25s;
+}
+
+.feed-card:hover .feed-play {
+  transform: scale(1.08);
+  background: var(--brand);
+}
+
+.feed-youtube:hover .feed-play { background: #FF0033; }
+
+/* Releases have no picture: a large version number on a soft gradient. */
+.feed-media.is-release {
+  aspect-ratio: 16 / 6;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0, 102, 255, 0.35), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(0, 204, 204, 0.3), transparent 55%),
+    #0d0d22;
+  text-decoration: none;
+}
+
+.feed-media.is-release::before {
+  display: none;
+}
+
+.feed-release-tag {
+  font-size: clamp(34px, 7vw, 56px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #fff, #9fd0ff 50%, #00e0e0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.feed-body {
+  padding: 18px 20px 20px;
+}
+
+.feed-body h3 {
+  font-size: 18px;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.feed-body h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.feed-body h3 a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--brand);
+  text-underline-offset: 3px;
+}
+
+.feed-text {
+  color: #b9bfd3;
+  font-size: 15px;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.feed-text a {
+  color: #6cb4ff;
+}
+
+.feed-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.feed-github .feed-open,
+.feed-x .feed-open {
+  color: #c9d6ff;
+}
+
+.feed-open:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.feed-open:focus-visible,
+.feed-body h3 a:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.feed-empty {
+  list-style: none;
+  text-align: center;
+  color: var(--text-muted);
+  padding: 48px 20px;
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+}
+
+/* ---- Load more ---- */
+.feed-more-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.feed-more {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+.feed-more[hidden],
+.feed-end[hidden] {
+  display: none;
+}
+
+.feed-end {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ═══════════════════ HOME PAGE TEASER ═══════════════════ */
+.feed-teaser {
+  padding: 96px 0;
+  border-top: 1px solid var(--border);
+}
+
+.feed-teaser .feed-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.feed-teaser .feed-text {
+  -webkit-line-clamp: 3;
+  font-size: 14px;
+}
+
+.feed-teaser .feed-body h3 {
+  font-size: 16px;
+}
+
+.feed-teaser .feed-media.is-release {
+  aspect-ratio: 16 / 9;
+}
+
+.feed-teaser-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+}
+
+@media (max-width: 900px) {
+  .feed-teaser .feed-list {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .feed-hero {
+    padding-top: 112px;
+  }
+
+  .feed-filters {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 -24px 4px;
+    padding: 12px 24px;
+  }
+
+  .feed-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .feed-filter {
+    flex: none;
+  }
+
+  .feed-card-head,
+  .feed-body {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feed-card,
+  .feed-live-dot {
+    animation: none;
+  }
+
+  .feed-card:hover,
+  .feed-card:hover .feed-media img {
+    transform: none;
+  }
+}
+
+/* ═══════════════════ PLAYER, POLLS, CAROUSELS ═══════════════════ */
+.feed-media[data-video-id] {
+  cursor: pointer;
+}
+
+.feed-media[data-video-id]:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: -3px;
+}
+
+/* The YouTube player replaces the picture in the same frame: 16:9 for videos, an upright 9:16
+   frame in the middle for Shorts. */
+.feed-player {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #000;
+}
+
+.feed-media.is-tall.is-playing {
+  aspect-ratio: 4 / 3;
+}
+
+.feed-media.is-tall .feed-player {
+  left: 50%;
+  translate: -50% 0;
+  width: auto;
+  aspect-ratio: 9 / 16;
+}
+
+/* Taller frame for Shorts while one plays, so the video is big enough to watch. */
+@media (min-width: 700px) {
+  .feed-page .feed-media.is-tall.is-playing,
+  .post-page .feed-media.is-tall {
+    aspect-ratio: auto;
+    height: min(78vh, 720px);
+  }
+}
+
+.feed-more-count {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.feed-poll {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.feed-poll a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--brand) 30%, transparent);
+  background: color-mix(in srgb, var(--brand) 7%, transparent);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.feed-poll a:hover {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 16%, transparent);
+}
+
+.feed-poll-note {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.feed-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 14px;
+}
+
+.feed-links .feed-open {
+  margin-top: 0;
+}
+
+.feed-details {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.feed-details:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ═══════════════════ POST PAGES (/feed/<platform>/<id>, feed-pages.mjs) ═══════════════════ */
+.post-main {
+  padding: 104px 0 96px;
+}
+
+.post-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.post-back:hover {
+  color: var(--text);
+}
+
+.post-card {
+  animation: none;
+}
+
+.post-card h1 {
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.post-card .feed-media + .feed-media {
+  margin-top: 2px;
+}
+
+.post-text {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+  font-size: 16px;
+}
+
+.post-open {
+  padding: 12px 22px;
+  font-size: 15px;
+}
+
+.post-open svg {
+  flex: none;
+}
+
+.post-more {
+  margin-top: 64px;
+}
+
+.post-more h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
