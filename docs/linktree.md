@@ -27,7 +27,7 @@ One link for Instagram, TikTok and YouTube bios that leads to every store and ch
 
 ## Not created yet (add a button once live)
 
-Product Hunt, Reddit, Edge Add-ons, Opera add-ons, Android store. Firefox Add-ons is live (https://addons.mozilla.org/firefox/addon/feathershot/) and still needs a button here.
+Product Hunt, Reddit, Edge Add-ons, Opera add-ons, Android store. (Firefox Add-ons has its button, after Chrome Web Store.)
 
 To add a channel: copy one `<a class="btn rise">…</a>` block in the right section (Download / Follow / More), change `href`, title, subtitle and the 24×24 SVG icon. Give the `.ic` chip a brand class (`i-ig`, `i-yt`, … or add a new `.i-x{--c:<background>;--s:<glow color>}` rule) and set `style="--i:N"` for the entrance order. Follow links sit in a 2-column `.grid`; an odd one out can take the full row with `class="btn rise wide"`. Keep at most ~10 buttons.
 
