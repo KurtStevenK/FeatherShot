@@ -17,7 +17,8 @@
  *
  * Writes hosting/public/feed/posts.json and saves every picture to hosting/public/feed/media/,
  * so visitors load nothing from the social networks. Every post gets a "page" path
- * (/feed/<platform>/<id>); hosting/build-site.mjs writes a page there for each post.
+ * (/feed/<platform>/<id>, GitHub releases /feed/github/v1-3-52); hosting/build-site.mjs writes a
+ * page there for each post.
  * The sources only show the newest posts, so posts already in posts.json are kept: the feed
  * grows with every run. A source that cannot be reached keeps its old posts.
  *
@@ -100,7 +101,8 @@ function markdownToText(md) {
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/^#{1,6}\s*/gm, '')
     .replace(/^\s*[-*+]\s+/gm, '• ')
-    .replace(/[*_`>]/g, '')
+    .replace(/(^|[^\w])_{1,2}([^_\n]+?)_{1,2}(?=[^\w]|$)/g, '$1$2')
+    .replace(/[*`>]/g, '')
     .replace(/\n{2,}/g, '\n')
     .trim();
 }
@@ -271,7 +273,21 @@ async function pinterest() {
   });
 }
 
+// CHANGELOG.md has a written entry for every version ("## [1.3.52] - 2026-12-13"); many GitHub
+// releases have no notes of their own, so the feed and each release's page use this entry first.
+function changelogEntries() {
+  const file = path.join(ROOT, 'CHANGELOG.md');
+  if (!fs.existsSync(file)) return new Map();
+  const entries = new Map();
+  for (const part of fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n').split(/^## /m).slice(1)) {
+    const m = part.match(/^\[([^\]]+)\]/);
+    if (m) entries.set(m[1], part.slice(part.indexOf('\n') + 1));
+  }
+  return entries;
+}
+
 async function github() {
+  const changelog = changelogEntries();
   const releases = await get(`https://api.github.com/repos/${SOURCES.githubRepo}/releases?per_page=100`, 'json');
   return releases
     .filter((r) => !r.draft && !r.prerelease && r.published_at)
@@ -281,9 +297,11 @@ async function github() {
       kind: 'release',
       date: r.published_at,
       title: r.name || r.tag_name,
-      text: clip(markdownToText(r.body), 360),
+      // The feed card shows the first lines; the release's own page (/feed/github/v1-3-52) all of it.
+      text: clip(markdownToText(changelog.get(r.tag_name.replace(/^v/, ''))) || markdownToText(r.body), 1500),
       url: r.html_url,
       tag: r.tag_name,
+      page: `/feed/github/${safeName(r.tag_name)}`,
     }));
 }
 
