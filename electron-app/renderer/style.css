@@ -163,7 +163,9 @@ body {
 }
 
 .tool-btn.text {
-  width: 34px;
+  width: auto;
+  min-width: 34px;
+  padding: 0 7px;
   height: 28px;
 }
 
@@ -386,4 +388,24 @@ body {
 
 #canvas-container::-webkit-scrollbar-corner {
   background: transparent;
+}
+
+/* Set by fitActionBar() in app.js when the action bar would not fit. */
+#actionbar.compact #btn-save kbd,
+#actionbar.compact .lang-code {
+  display: none;
+}
+
+#actionbar.compact .lang-btn {
+  padding: 0 9px;
+}
+
+#actionbar.tight #btn-undo span,
+#actionbar.tight #btn-clear span {
+  display: none;
+}
+
+#actionbar.tight #btn-undo,
+#actionbar.tight #btn-clear {
+  padding: 0 9px;
 }

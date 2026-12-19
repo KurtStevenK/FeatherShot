@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Editor in 44 languages** on macOS, Windows and Linux, with the website's language picker: a flag and language code in the bottom bar open the list of all languages (the 24 official EU languages, then 20 more). It starts in the system language and remembers the choice. Buttons, tooltips with their shortcut keys, color names and messages are translated; tool names come from the website's translations. When the bottom bar does not fit, it first drops the ⌘S / Ctrl S hint and the language code, then shows Undo and Clear as icons.
+- Website: the version badge at the top of the home page shows what is new in the release, one line after another with a slow fade.
+
 ## [1.3.52] - 2026-12-13
 
 ### Added

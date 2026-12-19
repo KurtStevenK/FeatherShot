@@ -32,7 +32,10 @@ struct AnnotationView: View {
     /// The canvas area minus its margins, where `.fit` has to fit the screenshot.
     @State private var viewport: CGSize = .zero
     @State private var pinchBaseScale: CGFloat?
+    @State private var showsLanguages = false
     @FocusState private var focus: EditorFocus?
+    /// The language of the buttons and tooltips; the picker in the action bar changes it.
+    @ObservedObject private var language = EditorLanguage.shared
 
     /// Keyboard focus: the canvas receives the shortcuts, a text field receives typing.
     /// Each text annotation is its own value, so focusing the next one is never a no-op.
@@ -230,6 +233,7 @@ struct AnnotationView: View {
     private struct ToolItem {
         let tool: Tool
         let icon: String
+        /// Text key of the tool's name (`EditorLanguage.t`).
         let name: String
         let key: String
     }
@@ -237,27 +241,27 @@ struct AnnotationView: View {
     /// The tool palette, in groups: counters, shapes, markers, then text and magnifier.
     private static let toolGroups: [[ToolItem]] = [
         [
-            ToolItem(tool: .stepArrow, icon: "list.number", name: "Step Arrow", key: "1"),
-            ToolItem(tool: .stepRectangle, icon: "number.square", name: "Step Rectangle", key: "2"),
-            ToolItem(tool: .abcArrow, icon: "textformat.abc", name: "ABC Arrow", key: "9"),
-            ToolItem(tool: .abcRectangle, icon: "character.textbox", name: "ABC Rectangle", key: "0"),
+            ToolItem(tool: .stepArrow, icon: "list.number", name: "stepArrow", key: "1"),
+            ToolItem(tool: .stepRectangle, icon: "number.square", name: "stepRect", key: "2"),
+            ToolItem(tool: .abcArrow, icon: "textformat.abc", name: "abcArrow", key: "9"),
+            ToolItem(tool: .abcRectangle, icon: "character.textbox", name: "abcRect", key: "0"),
         ],
         [
-            ToolItem(tool: .arrow, icon: "arrow.up.right", name: "Arrow", key: "3"),
-            ToolItem(tool: .rectangle, icon: "square", name: "Rectangle", key: "4"),
-            ToolItem(tool: .circle, icon: "circle", name: "Circle", key: "5"),
-            ToolItem(tool: .line, icon: "line.diagonal", name: "Line", key: "6"),
-            ToolItem(tool: .dashedLine, icon: "ellipsis", name: "Dashed Line", key: "D"),
+            ToolItem(tool: .arrow, icon: "arrow.up.right", name: "arrow", key: "3"),
+            ToolItem(tool: .rectangle, icon: "square", name: "rect", key: "4"),
+            ToolItem(tool: .circle, icon: "circle", name: "circle", key: "5"),
+            ToolItem(tool: .line, icon: "line.diagonal", name: "line", key: "6"),
+            ToolItem(tool: .dashedLine, icon: "ellipsis", name: "dashedLine", key: "D"),
         ],
         [
-            ToolItem(tool: .questionArrow, icon: "questionmark.circle", name: "Question Arrow", key: "7"),
-            ToolItem(tool: .questionRectangle, icon: "questionmark.square", name: "Question Rectangle", key: "8"),
-            ToolItem(tool: .exclamationArrow, icon: "exclamationmark.circle", name: "Exclamation Arrow", key: "-"),
-            ToolItem(tool: .exclamationRectangle, icon: "exclamationmark.square", name: "Exclamation Rectangle", key: "="),
+            ToolItem(tool: .questionArrow, icon: "questionmark.circle", name: "questionArrow", key: "7"),
+            ToolItem(tool: .questionRectangle, icon: "questionmark.square", name: "questionRect", key: "8"),
+            ToolItem(tool: .exclamationArrow, icon: "exclamationmark.circle", name: "exclamationArrow", key: "-"),
+            ToolItem(tool: .exclamationRectangle, icon: "exclamationmark.square", name: "exclamationRect", key: "="),
         ],
         [
-            ToolItem(tool: .text, icon: "character.cursor.ibeam", name: "Text", key: "T"),
-            ToolItem(tool: .magnifier, icon: "plus.magnifyingglass", name: "Magnifier", key: "M"),
+            ToolItem(tool: .text, icon: "character.cursor.ibeam", name: "text", key: "T"),
+            ToolItem(tool: .magnifier, icon: "plus.magnifyingglass", name: "magnifier", key: "M"),
         ],
     ]
 
@@ -272,7 +276,7 @@ struct AnnotationView: View {
                             Image(systemName: item.icon)
                         }
                         .buttonStyle(EditorIconButtonStyle(isSelected: selectedTool == item.tool))
-                        .help("\(item.name) (\(item.key))")
+                        .help("\(language.t(item.name)) (\(item.key))")
                     }
                 }
             }
@@ -285,6 +289,9 @@ struct AnnotationView: View {
         .overlay(alignment: .bottom) { EditorTheme.border.frame(height: 1) }
         .fixedSize(horizontal: false, vertical: true)
     }
+
+    /// Text keys of the swatches' names, in the order of `EditorTheme.swatches`.
+    private static let swatchNames = ["red", "orange", "yellow", "green", "blue", "purple", "white"]
 
     private var colorPicker: some View {
         EditorGroup {
@@ -302,11 +309,12 @@ struct AnnotationView: View {
                             .contentShape(Circle())
                     }
                     .buttonStyle(.plain)
+                    .help(index < Self.swatchNames.count ? language.t(Self.swatchNames[index]) : "")
                 }
                 // The system color well, hidden under a rainbow swatch that still passes its clicks.
                 let isCustom = !EditorTheme.swatches.contains(selectedColor)
                 ZStack {
-                    ColorPicker("Custom color", selection: $selectedColor, supportsOpacity: false)
+                    ColorPicker(language.t("customColor"), selection: $selectedColor, supportsOpacity: false)
                         .labelsHidden()
                         .frame(width: 22, height: 22)
                         .opacity(0.02)
@@ -318,42 +326,80 @@ struct AnnotationView: View {
                         .overlay(Circle().strokeBorder(isCustom ? Color.white : .clear, lineWidth: 1.5))
                         .allowsHitTesting(false)
                 }
-                .help("Custom color")
+                .help(language.t("customColor"))
             }
             .padding(.horizontal, 4)
             .frame(height: 30)
         }
     }
 
-    /// Bottom bar: zoom and stroke on the left, the actions on the right.
+    /// Bottom bar: zoom and stroke on the left, the language and the actions on the right.
     private var actionBar: some View {
         HStack(spacing: 10) {
             zoomControl
             strokeControl
+            // Longer languages and narrow windows: drop the ⌘S hint and the language code first,
+            // then show Undo and Clear as icons (their tooltips keep the words).
+            ViewThatFits(in: .horizontal) {
+                actions(.full)
+                actions(.compact)
+                actions(.tight)
+            }
+        }
+        .labelStyle(.titleAndIcon)
+        .padding(.horizontal, 16)
+        .frame(height: Self.actionBarHeight)
+        .background(EditorTheme.bar)
+        .overlay(alignment: .top) { EditorTheme.border.frame(height: 1) }
+        .fixedSize(horizontal: false, vertical: true)
+        .sheet(isPresented: $showsLanguages) {
+            EditorLanguagePicker(language: language) { showsLanguages = false }
+        }
+    }
+
+    private enum ActionBarFit { case full, compact, tight }
+
+    private func actions(_ fit: ActionBarFit) -> some View {
+        HStack(spacing: 10) {
             Spacer(minLength: 12)
 
+            EditorLanguageButton(language: language, showsCode: fit == .full) {
+                commitTextEdit()
+                showsLanguages = true
+            }
+
             Button(action: undo) {
-                Label("Undo", systemImage: "arrow.uturn.backward")
+                if fit == .tight {
+                    Image(systemName: "arrow.uturn.backward")
+                } else {
+                    Label(language.t("undo"), systemImage: "arrow.uturn.backward")
+                }
             }
             .buttonStyle(EditorPillButtonStyle(kind: .ghost))
             .disabled(drawings.isEmpty)
-            .help("Undo (⌘Z)")
+            .help("\(language.t("undo")) (⌘Z)")
+            .accessibilityLabel(language.t("undoLabel"))
 
             Button {
                 editingTextId = nil
                 drawings.removeAll()
             } label: {
-                Label("Clear", systemImage: "trash")
+                if fit == .tight {
+                    Image(systemName: "trash")
+                } else {
+                    Label(language.t("clear"), systemImage: "trash")
+                }
             }
             .buttonStyle(EditorPillButtonStyle(kind: .danger))
             .disabled(drawings.isEmpty)
-            .help("Remove all annotations")
+            .help(language.t("clearLabel"))
+            .accessibilityLabel(language.t("clearLabel"))
 
             Button(action: finish) {
                 HStack(spacing: 7) {
                     Image(systemName: isSaved ? "checkmark" : "square.and.arrow.down.on.square")
-                    Text(isSaved ? "Saved & Copied" : "Save & Copy")
-                    if !isSaved {
+                    Text(isSaved ? language.t("saved") : language.t("save"))
+                    if !isSaved && fit == .full {
                         Text("⌘S")
                             .font(.system(size: 10.5, weight: .semibold, design: .rounded))
                             .padding(.horizontal, 5)
@@ -363,14 +409,8 @@ struct AnnotationView: View {
                 }
             }
             .buttonStyle(EditorPillButtonStyle(kind: isSaved ? .success : .primary))
-            .help("Save to Downloads and copy to the clipboard (⌘S)")
+            .help("\(language.t("saveLabel")) (⌘S)")
         }
-        .labelStyle(.titleAndIcon)
-        .padding(.horizontal, 16)
-        .frame(height: Self.actionBarHeight)
-        .background(EditorTheme.bar)
-        .overlay(alignment: .top) { EditorTheme.border.frame(height: 1) }
-        .fixedSize(horizontal: false, vertical: true)
     }
 
     private var zoomControl: some View {
@@ -379,7 +419,7 @@ struct AnnotationView: View {
             Button { zoomOut() } label: { Image(systemName: "minus") }
                 .buttonStyle(EditorIconButtonStyle(size: 28))
                 .disabled(EditorZoom.zoomedOut(from: scale) == nil)
-                .help("Zoom Out (⌘-)")
+                .help("\(language.t("zoomOut")) (⌘-)")
 
             Menu {
                 ForEach(EditorZoom.levels.reversed(), id: \.self) { level in
@@ -395,22 +435,24 @@ struct AnnotationView: View {
             .menuStyle(.borderlessButton)
             .menuIndicator(.hidden)
             .fixedSize()
-            .help("Zoom level")
+            .help(language.t("zoomLevel"))
 
             Button { zoomIn() } label: { Image(systemName: "plus") }
                 .buttonStyle(EditorIconButtonStyle(size: 28))
                 .disabled(EditorZoom.zoomedIn(from: scale) == nil)
-                .help("Zoom In (⌘+)")
+                .help("\(language.t("zoomIn")) (⌘+)")
 
             EditorTheme.border.frame(width: 1, height: 18).padding(.horizontal, 3)
 
-            Button { zoom = .fit } label: { Text("Fit").font(.system(size: 11.5, weight: .semibold)) }
+            Button { zoom = .fit } label: {
+                Text(language.t("fit")).font(.system(size: 11.5, weight: .semibold)).lineLimit(1).padding(.horizontal, 7)
+            }
                 .buttonStyle(EditorIconButtonStyle(isSelected: zoom == .fit, size: 34))
-                .help("Fit in Window (⌘9)")
+                .help("\(language.t("fitTitle")) (⌘9)")
 
             Button { zoom = .scale(1) } label: { Text("1:1").font(.system(size: 11.5, weight: .semibold)) }
                 .buttonStyle(EditorIconButtonStyle(isSelected: zoom == .scale(1), size: 34))
-                .help("Original Size (⌘0)")
+                .help("\(language.t("actualTitle")) (⌘0)")
         }
     }
 
@@ -439,7 +481,7 @@ struct AnnotationView: View {
             .tint(EditorTheme.blue)
             .padding(.horizontal, 8)
             .frame(height: 28)
-            .help(selectedTool == .magnifier ? "Magnifier zoom" : "Line width")
+            .help(language.t(selectedTool == .magnifier ? "zoomLevel" : "lineWidth"))
         }
     }
 

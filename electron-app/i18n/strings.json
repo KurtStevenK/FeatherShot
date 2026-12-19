@@ -1,0 +1,311 @@
+{
+  "_comment": "Editor texts only the app needs. Tool names, Line Width, Save & Copy and the language picker's own texts come from the website (hosting/public/i18n/<code>.json). Run `npm run sync:app-i18n` after changing either.",
+  "en": {
+    "arrow": "Arrow", "shortcut": "Shortcut",
+    "red": "Red", "orange": "Orange", "yellow": "Yellow", "green": "Green", "blue": "Blue", "purple": "Purple", "white": "White", "customColor": "Custom color",
+    "zoomIn": "Zoom in", "zoomOut": "Zoom out", "zoomLevel": "Zoom level", "fit": "Fit", "fitTitle": "Fit in window", "actualTitle": "Original size",
+    "undo": "Undo", "undoLabel": "Undo last annotation", "clear": "Clear", "clearLabel": "Clear all annotations", "clearConfirm": "Are you sure you want to clear all annotations?",
+    "saving": "Saving…", "saved": "Saved & copied", "saveLabel": "Save screenshot and copy to clipboard", "textInput": "Text annotation"
+  },
+  "de": {
+    "arrow": "Pfeil", "shortcut": "Tastenkürzel",
+    "red": "Rot", "orange": "Orange", "yellow": "Gelb", "green": "Grün", "blue": "Blau", "purple": "Lila", "white": "Weiß", "customColor": "Eigene Farbe",
+    "zoomIn": "Vergrößern", "zoomOut": "Verkleinern", "zoomLevel": "Zoomstufe", "fit": "Einpassen", "fitTitle": "An Fenster anpassen", "actualTitle": "Originalgröße",
+    "undo": "Rückgängig", "undoLabel": "Letzte Markierung rückgängig machen", "clear": "Leeren", "clearLabel": "Alle Markierungen entfernen", "clearConfirm": "Wirklich alle Markierungen entfernen?",
+    "saving": "Speichern…", "saved": "Gespeichert & kopiert", "saveLabel": "Screenshot speichern und in die Zwischenablage kopieren", "textInput": "Textmarkierung"
+  },
+  "bg": {
+    "arrow": "Стрелка", "shortcut": "Клавишна комбинация",
+    "red": "Червено", "orange": "Оранжево", "yellow": "Жълто", "green": "Зелено", "blue": "Синьо", "purple": "Лилаво", "white": "Бяло", "customColor": "Друг цвят",
+    "zoomIn": "Увеличаване", "zoomOut": "Намаляване", "zoomLevel": "Степен на увеличение", "fit": "Побиране", "fitTitle": "Побиране в прозореца", "actualTitle": "Оригинален размер",
+    "undo": "Отмяна", "undoLabel": "Отмяна на последната анотация", "clear": "Изчистване", "clearLabel": "Изчистване на всички анотации", "clearConfirm": "Наистина ли искате да изчистите всички анотации?",
+    "saving": "Запазване…", "saved": "Запазено и копирано", "saveLabel": "Запазване на екранната снимка и копиране в клипборда", "textInput": "Текстова анотация"
+  },
+  "cs": {
+    "arrow": "Šipka", "shortcut": "Zkratka",
+    "red": "Červená", "orange": "Oranžová", "yellow": "Žlutá", "green": "Zelená", "blue": "Modrá", "purple": "Fialová", "white": "Bílá", "customColor": "Vlastní barva",
+    "zoomIn": "Přiblížit", "zoomOut": "Oddálit", "zoomLevel": "Úroveň přiblížení", "fit": "Přizpůsobit", "fitTitle": "Přizpůsobit oknu", "actualTitle": "Původní velikost",
+    "undo": "Zpět", "undoLabel": "Vrátit poslední poznámku", "clear": "Vymazat", "clearLabel": "Vymazat všechny poznámky", "clearConfirm": "Opravdu chcete vymazat všechny poznámky?",
+    "saving": "Ukládání…", "saved": "Uloženo a zkopírováno", "saveLabel": "Uložit snímek obrazovky a zkopírovat do schránky", "textInput": "Textová poznámka"
+  },
+  "da": {
+    "arrow": "Pil", "shortcut": "Genvej",
+    "red": "Rød", "orange": "Orange", "yellow": "Gul", "green": "Grøn", "blue": "Blå", "purple": "Lilla", "white": "Hvid", "customColor": "Egen farve",
+    "zoomIn": "Zoom ind", "zoomOut": "Zoom ud", "zoomLevel": "Zoomniveau", "fit": "Tilpas", "fitTitle": "Tilpas til vinduet", "actualTitle": "Original størrelse",
+    "undo": "Fortryd", "undoLabel": "Fortryd seneste markering", "clear": "Ryd", "clearLabel": "Ryd alle markeringer", "clearConfirm": "Er du sikker på, at du vil rydde alle markeringer?",
+    "saving": "Gemmer…", "saved": "Gemt og kopieret", "saveLabel": "Gem skærmbilledet og kopiér det til udklipsholderen", "textInput": "Tekstmarkering"
+  },
+  "el": {
+    "arrow": "Βέλος", "shortcut": "Συντόμευση",
+    "red": "Κόκκινο", "orange": "Πορτοκαλί", "yellow": "Κίτρινο", "green": "Πράσινο", "blue": "Μπλε", "purple": "Μωβ", "white": "Λευκό", "customColor": "Προσαρμοσμένο χρώμα",
+    "zoomIn": "Μεγέθυνση", "zoomOut": "Σμίκρυνση", "zoomLevel": "Επίπεδο μεγέθυνσης", "fit": "Προσαρμογή", "fitTitle": "Προσαρμογή στο παράθυρο", "actualTitle": "Αρχικό μέγεθος",
+    "undo": "Αναίρεση", "undoLabel": "Αναίρεση της τελευταίας σήμανσης", "clear": "Διαγραφή", "clearLabel": "Διαγραφή όλων των σημάνσεων", "clearConfirm": "Θέλετε σίγουρα να διαγράψετε όλες τις σημάνσεις;",
+    "saving": "Αποθήκευση…", "saved": "Αποθηκεύτηκε και αντιγράφηκε", "saveLabel": "Αποθήκευση στιγμιότυπου και αντιγραφή στο πρόχειρο", "textInput": "Σήμανση κειμένου"
+  },
+  "es": {
+    "arrow": "Flecha", "shortcut": "Atajo",
+    "red": "Rojo", "orange": "Naranja", "yellow": "Amarillo", "green": "Verde", "blue": "Azul", "purple": "Morado", "white": "Blanco", "customColor": "Color personalizado",
+    "zoomIn": "Acercar", "zoomOut": "Alejar", "zoomLevel": "Nivel de zoom", "fit": "Ajustar", "fitTitle": "Ajustar a la ventana", "actualTitle": "Tamaño original",
+    "undo": "Deshacer", "undoLabel": "Deshacer la última anotación", "clear": "Borrar", "clearLabel": "Borrar todas las anotaciones", "clearConfirm": "¿Seguro que quieres borrar todas las anotaciones?",
+    "saving": "Guardando…", "saved": "Guardado y copiado", "saveLabel": "Guardar la captura y copiarla al portapapeles", "textInput": "Anotación de texto"
+  },
+  "et": {
+    "arrow": "Nool", "shortcut": "Kiirklahv",
+    "red": "Punane", "orange": "Oranž", "yellow": "Kollane", "green": "Roheline", "blue": "Sinine", "purple": "Lilla", "white": "Valge", "customColor": "Oma värv",
+    "zoomIn": "Suurenda", "zoomOut": "Vähenda", "zoomLevel": "Suurendusaste", "fit": "Mahuta", "fitTitle": "Mahuta aknasse", "actualTitle": "Algsuurus",
+    "undo": "Võta tagasi", "undoLabel": "Võta viimane märge tagasi", "clear": "Tühjenda", "clearLabel": "Eemalda kõik märked", "clearConfirm": "Kas soovid kindlasti kõik märked eemaldada?",
+    "saving": "Salvestamine…", "saved": "Salvestatud ja kopeeritud", "saveLabel": "Salvesta kuvatõmmis ja kopeeri lõikelauale", "textInput": "Tekstimärge"
+  },
+  "fi": {
+    "arrow": "Nuoli", "shortcut": "Pikanäppäin",
+    "red": "Punainen", "orange": "Oranssi", "yellow": "Keltainen", "green": "Vihreä", "blue": "Sininen", "purple": "Violetti", "white": "Valkoinen", "customColor": "Oma väri",
+    "zoomIn": "Lähennä", "zoomOut": "Loitonna", "zoomLevel": "Zoomaustaso", "fit": "Sovita", "fitTitle": "Sovita ikkunaan", "actualTitle": "Alkuperäinen koko",
+    "undo": "Kumoa", "undoLabel": "Kumoa viimeisin merkintä", "clear": "Tyhjennä", "clearLabel": "Poista kaikki merkinnät", "clearConfirm": "Haluatko varmasti poistaa kaikki merkinnät?",
+    "saving": "Tallennetaan…", "saved": "Tallennettu ja kopioitu", "saveLabel": "Tallenna kuvakaappaus ja kopioi leikepöydälle", "textInput": "Tekstimerkintä"
+  },
+  "fr": {
+    "arrow": "Flèche", "shortcut": "Raccourci",
+    "red": "Rouge", "orange": "Orange", "yellow": "Jaune", "green": "Vert", "blue": "Bleu", "purple": "Violet", "white": "Blanc", "customColor": "Couleur personnalisée",
+    "zoomIn": "Zoom avant", "zoomOut": "Zoom arrière", "zoomLevel": "Niveau de zoom", "fit": "Ajuster", "fitTitle": "Ajuster à la fenêtre", "actualTitle": "Taille réelle",
+    "undo": "Annuler", "undoLabel": "Annuler la dernière annotation", "clear": "Effacer", "clearLabel": "Effacer toutes les annotations", "clearConfirm": "Voulez-vous vraiment effacer toutes les annotations ?",
+    "saving": "Enregistrement…", "saved": "Enregistré et copié", "saveLabel": "Enregistrer la capture et la copier dans le presse-papiers", "textInput": "Annotation de texte"
+  },
+  "ga": {
+    "arrow": "Saighead", "shortcut": "Aicearra",
+    "red": "Dearg", "orange": "Oráiste", "yellow": "Buí", "green": "Glas", "blue": "Gorm", "purple": "Corcra", "white": "Bán", "customColor": "Dath saincheaptha",
+    "zoomIn": "Zúmáil isteach", "zoomOut": "Zúmáil amach", "zoomLevel": "Leibhéal zúmála", "fit": "Oiriúnaigh", "fitTitle": "Oiriúnaigh don fhuinneog", "actualTitle": "Méid bunaidh",
+    "undo": "Cealaigh", "undoLabel": "Cealaigh an nóta deireanach", "clear": "Glan", "clearLabel": "Glan na nótaí go léir", "clearConfirm": "An bhfuil tú cinnte gur mian leat na nótaí go léir a ghlanadh?",
+    "saving": "Á shábháil…", "saved": "Sábháilte agus cóipeáilte", "saveLabel": "Sábháil an gabháil scáileáin agus cóipeáil chuig an ghearrthaisce é", "textInput": "Nóta téacs"
+  },
+  "hr": {
+    "arrow": "Strelica", "shortcut": "Prečac",
+    "red": "Crvena", "orange": "Narančasta", "yellow": "Žuta", "green": "Zelena", "blue": "Plava", "purple": "Ljubičasta", "white": "Bijela", "customColor": "Prilagođena boja",
+    "zoomIn": "Povećaj", "zoomOut": "Smanji", "zoomLevel": "Razina zumiranja", "fit": "Prilagodi", "fitTitle": "Prilagodi prozoru", "actualTitle": "Izvorna veličina",
+    "undo": "Poništi", "undoLabel": "Poništi posljednju oznaku", "clear": "Očisti", "clearLabel": "Ukloni sve oznake", "clearConfirm": "Želite li zaista ukloniti sve oznake?",
+    "saving": "Spremanje…", "saved": "Spremljeno i kopirano", "saveLabel": "Spremi snimku zaslona i kopiraj u međuspremnik", "textInput": "Tekstna oznaka"
+  },
+  "hu": {
+    "arrow": "Nyíl", "shortcut": "Billentyűparancs",
+    "red": "Piros", "orange": "Narancs", "yellow": "Sárga", "green": "Zöld", "blue": "Kék", "purple": "Lila", "white": "Fehér", "customColor": "Egyéni szín",
+    "zoomIn": "Nagyítás", "zoomOut": "Kicsinyítés", "zoomLevel": "Nagyítás mértéke", "fit": "Igazítás", "fitTitle": "Ablakhoz igazítás", "actualTitle": "Eredeti méret",
+    "undo": "Visszavonás", "undoLabel": "Utolsó jelölés visszavonása", "clear": "Törlés", "clearLabel": "Minden jelölés törlése", "clearConfirm": "Biztosan törli az összes jelölést?",
+    "saving": "Mentés…", "saved": "Mentve és másolva", "saveLabel": "Képernyőkép mentése és vágólapra másolása", "textInput": "Szöveges jelölés"
+  },
+  "it": {
+    "arrow": "Freccia", "shortcut": "Scorciatoia",
+    "red": "Rosso", "orange": "Arancione", "yellow": "Giallo", "green": "Verde", "blue": "Blu", "purple": "Viola", "white": "Bianco", "customColor": "Colore personalizzato",
+    "zoomIn": "Ingrandisci", "zoomOut": "Riduci", "zoomLevel": "Livello di zoom", "fit": "Adatta", "fitTitle": "Adatta alla finestra", "actualTitle": "Dimensioni originali",
+    "undo": "Annulla", "undoLabel": "Annulla l'ultima annotazione", "clear": "Cancella", "clearLabel": "Cancella tutte le annotazioni", "clearConfirm": "Vuoi davvero cancellare tutte le annotazioni?",
+    "saving": "Salvataggio…", "saved": "Salvato e copiato", "saveLabel": "Salva lo screenshot e copialo negli appunti", "textInput": "Annotazione di testo"
+  },
+  "lt": {
+    "arrow": "Rodyklė", "shortcut": "Spartusis klavišas",
+    "red": "Raudona", "orange": "Oranžinė", "yellow": "Geltona", "green": "Žalia", "blue": "Mėlyna", "purple": "Violetinė", "white": "Balta", "customColor": "Pasirinkta spalva",
+    "zoomIn": "Priartinti", "zoomOut": "Nutolinti", "zoomLevel": "Mastelis", "fit": "Pritaikyti", "fitTitle": "Pritaikyti langui", "actualTitle": "Originalus dydis",
+    "undo": "Anuliuoti", "undoLabel": "Anuliuoti paskutinę žymą", "clear": "Išvalyti", "clearLabel": "Išvalyti visas žymas", "clearConfirm": "Ar tikrai norite išvalyti visas žymas?",
+    "saving": "Įrašoma…", "saved": "Įrašyta ir nukopijuota", "saveLabel": "Įrašyti ekrano kopiją ir nukopijuoti į iškarpinę", "textInput": "Teksto žyma"
+  },
+  "lv": {
+    "arrow": "Bulta", "shortcut": "Īsinājumtaustiņš",
+    "red": "Sarkana", "orange": "Oranža", "yellow": "Dzeltena", "green": "Zaļa", "blue": "Zila", "purple": "Violeta", "white": "Balta", "customColor": "Pielāgota krāsa",
+    "zoomIn": "Tuvināt", "zoomOut": "Tālināt", "zoomLevel": "Tālummaiņas līmenis", "fit": "Ietilpināt", "fitTitle": "Ietilpināt logā", "actualTitle": "Sākotnējais izmērs",
+    "undo": "Atsaukt", "undoLabel": "Atsaukt pēdējo atzīmi", "clear": "Notīrīt", "clearLabel": "Notīrīt visas atzīmes", "clearConfirm": "Vai tiešām notīrīt visas atzīmes?",
+    "saving": "Saglabā…", "saved": "Saglabāts un nokopēts", "saveLabel": "Saglabāt ekrānuzņēmumu un kopēt starpliktuvē", "textInput": "Teksta atzīme"
+  },
+  "mt": {
+    "arrow": "Vleġġa", "shortcut": "Shortcut",
+    "red": "Aħmar", "orange": "Oranġjo", "yellow": "Isfar", "green": "Aħdar", "blue": "Blu", "purple": "Vjola", "white": "Abjad", "customColor": "Kulur personalizzat",
+    "zoomIn": "Kabbar", "zoomOut": "Ċekken", "zoomLevel": "Livell taż-żoom", "fit": "Daħħal", "fitTitle": "Daħħal fit-tieqa", "actualTitle": "Daqs oriġinali",
+    "undo": "Ħassar", "undoLabel": "Ħassar l-aħħar annotazzjoni", "clear": "Naddaf", "clearLabel": "Naddaf l-annotazzjonijiet kollha", "clearConfirm": "Żgur li trid tnaddaf l-annotazzjonijiet kollha?",
+    "saving": "Qed jissejvja…", "saved": "Issejvjat u kkupjat", "saveLabel": "Issejvja l-screenshot u kkopjah fil-clipboard", "textInput": "Annotazzjoni tat-test"
+  },
+  "nl": {
+    "arrow": "Pijl", "shortcut": "Sneltoets",
+    "red": "Rood", "orange": "Oranje", "yellow": "Geel", "green": "Groen", "blue": "Blauw", "purple": "Paars", "white": "Wit", "customColor": "Eigen kleur",
+    "zoomIn": "Inzoomen", "zoomOut": "Uitzoomen", "zoomLevel": "Zoomniveau", "fit": "Passend", "fitTitle": "Passend in venster", "actualTitle": "Werkelijke grootte",
+    "undo": "Ongedaan maken", "undoLabel": "Laatste markering ongedaan maken", "clear": "Wissen", "clearLabel": "Alle markeringen wissen", "clearConfirm": "Weet je zeker dat je alle markeringen wilt wissen?",
+    "saving": "Opslaan…", "saved": "Opgeslagen en gekopieerd", "saveLabel": "Schermafbeelding opslaan en naar het klembord kopiëren", "textInput": "Tekstmarkering"
+  },
+  "pl": {
+    "arrow": "Strzałka", "shortcut": "Skrót",
+    "red": "Czerwony", "orange": "Pomarańczowy", "yellow": "Żółty", "green": "Zielony", "blue": "Niebieski", "purple": "Fioletowy", "white": "Biały", "customColor": "Własny kolor",
+    "zoomIn": "Powiększ", "zoomOut": "Pomniejsz", "zoomLevel": "Poziom powiększenia", "fit": "Dopasuj", "fitTitle": "Dopasuj do okna", "actualTitle": "Rozmiar oryginalny",
+    "undo": "Cofnij", "undoLabel": "Cofnij ostatnią adnotację", "clear": "Wyczyść", "clearLabel": "Wyczyść wszystkie adnotacje", "clearConfirm": "Czy na pewno wyczyścić wszystkie adnotacje?",
+    "saving": "Zapisywanie…", "saved": "Zapisano i skopiowano", "saveLabel": "Zapisz zrzut ekranu i skopiuj do schowka", "textInput": "Adnotacja tekstowa"
+  },
+  "pt": {
+    "arrow": "Seta", "shortcut": "Atalho",
+    "red": "Vermelho", "orange": "Laranja", "yellow": "Amarelo", "green": "Verde", "blue": "Azul", "purple": "Roxo", "white": "Branco", "customColor": "Cor personalizada",
+    "zoomIn": "Ampliar", "zoomOut": "Reduzir", "zoomLevel": "Nível de zoom", "fit": "Ajustar", "fitTitle": "Ajustar à janela", "actualTitle": "Tamanho original",
+    "undo": "Anular", "undoLabel": "Anular a última anotação", "clear": "Limpar", "clearLabel": "Limpar todas as anotações", "clearConfirm": "Tem a certeza de que quer limpar todas as anotações?",
+    "saving": "A guardar…", "saved": "Guardado e copiado", "saveLabel": "Guardar a captura de ecrã e copiar para a área de transferência", "textInput": "Anotação de texto"
+  },
+  "ro": {
+    "arrow": "Săgeată", "shortcut": "Comandă rapidă",
+    "red": "Roșu", "orange": "Portocaliu", "yellow": "Galben", "green": "Verde", "blue": "Albastru", "purple": "Mov", "white": "Alb", "customColor": "Culoare personalizată",
+    "zoomIn": "Mărește", "zoomOut": "Micșorează", "zoomLevel": "Nivel de zoom", "fit": "Potrivește", "fitTitle": "Potrivește în fereastră", "actualTitle": "Dimensiune originală",
+    "undo": "Anulează", "undoLabel": "Anulează ultima adnotare", "clear": "Șterge", "clearLabel": "Șterge toate adnotările", "clearConfirm": "Sigur vrei să ștergi toate adnotările?",
+    "saving": "Se salvează…", "saved": "Salvat și copiat", "saveLabel": "Salvează captura de ecran și copiaz-o în clipboard", "textInput": "Adnotare text"
+  },
+  "sk": {
+    "arrow": "Šípka", "shortcut": "Skratka",
+    "red": "Červená", "orange": "Oranžová", "yellow": "Žltá", "green": "Zelená", "blue": "Modrá", "purple": "Fialová", "white": "Biela", "customColor": "Vlastná farba",
+    "zoomIn": "Priblížiť", "zoomOut": "Oddialiť", "zoomLevel": "Úroveň priblíženia", "fit": "Prispôsobiť", "fitTitle": "Prispôsobiť oknu", "actualTitle": "Pôvodná veľkosť",
+    "undo": "Späť", "undoLabel": "Vrátiť poslednú poznámku", "clear": "Vymazať", "clearLabel": "Vymazať všetky poznámky", "clearConfirm": "Naozaj chcete vymazať všetky poznámky?",
+    "saving": "Ukladá sa…", "saved": "Uložené a skopírované", "saveLabel": "Uložiť snímku obrazovky a skopírovať do schránky", "textInput": "Textová poznámka"
+  },
+  "sl": {
+    "arrow": "Puščica", "shortcut": "Bližnjica",
+    "red": "Rdeča", "orange": "Oranžna", "yellow": "Rumena", "green": "Zelena", "blue": "Modra", "purple": "Vijolična", "white": "Bela", "customColor": "Barva po meri",
+    "zoomIn": "Povečaj", "zoomOut": "Pomanjšaj", "zoomLevel": "Raven povečave", "fit": "Prilagodi", "fitTitle": "Prilagodi oknu", "actualTitle": "Izvirna velikost",
+    "undo": "Razveljavi", "undoLabel": "Razveljavi zadnjo oznako", "clear": "Počisti", "clearLabel": "Počisti vse oznake", "clearConfirm": "Ali res želite počistiti vse oznake?",
+    "saving": "Shranjevanje…", "saved": "Shranjeno in kopirano", "saveLabel": "Shrani posnetek zaslona in ga kopiraj v odložišče", "textInput": "Besedilna oznaka"
+  },
+  "sv": {
+    "arrow": "Pil", "shortcut": "Kortkommando",
+    "red": "Röd", "orange": "Orange", "yellow": "Gul", "green": "Grön", "blue": "Blå", "purple": "Lila", "white": "Vit", "customColor": "Egen färg",
+    "zoomIn": "Zooma in", "zoomOut": "Zooma ut", "zoomLevel": "Zoomnivå", "fit": "Anpassa", "fitTitle": "Anpassa till fönstret", "actualTitle": "Originalstorlek",
+    "undo": "Ångra", "undoLabel": "Ångra senaste markeringen", "clear": "Rensa", "clearLabel": "Rensa alla markeringar", "clearConfirm": "Vill du verkligen rensa alla markeringar?",
+    "saving": "Sparar…", "saved": "Sparad och kopierad", "saveLabel": "Spara skärmbilden och kopiera den till urklipp", "textInput": "Textmarkering"
+  },
+  "ca": {
+    "arrow": "Fletxa", "shortcut": "Drecera",
+    "red": "Vermell", "orange": "Taronja", "yellow": "Groc", "green": "Verd", "blue": "Blau", "purple": "Lila", "white": "Blanc", "customColor": "Color personalitzat",
+    "zoomIn": "Amplia", "zoomOut": "Redueix", "zoomLevel": "Nivell de zoom", "fit": "Ajusta", "fitTitle": "Ajusta a la finestra", "actualTitle": "Mida original",
+    "undo": "Desfés", "undoLabel": "Desfés l'última anotació", "clear": "Esborra", "clearLabel": "Esborra totes les anotacions", "clearConfirm": "Segur que vols esborrar totes les anotacions?",
+    "saving": "S'està desant…", "saved": "Desat i copiat", "saveLabel": "Desa la captura i copia-la al porta-retalls", "textInput": "Anotació de text"
+  },
+  "eu": {
+    "arrow": "Gezia", "shortcut": "Lasterbidea",
+    "red": "Gorria", "orange": "Laranja", "yellow": "Horia", "green": "Berdea", "blue": "Urdina", "purple": "Morea", "white": "Zuria", "customColor": "Kolore pertsonalizatua",
+    "zoomIn": "Handiagotu", "zoomOut": "Txikiagotu", "zoomLevel": "Zoom maila", "fit": "Doitu", "fitTitle": "Doitu leihora", "actualTitle": "Jatorrizko tamaina",
+    "undo": "Desegin", "undoLabel": "Desegin azken oharra", "clear": "Garbitu", "clearLabel": "Garbitu ohar guztiak", "clearConfirm": "Ziur ohar guztiak garbitu nahi dituzula?",
+    "saving": "Gordetzen…", "saved": "Gordeta eta kopiatuta", "saveLabel": "Gorde pantaila-argazkia eta kopiatu arbelera", "textInput": "Testu-oharra"
+  },
+  "gl": {
+    "arrow": "Frecha", "shortcut": "Atallo",
+    "red": "Vermello", "orange": "Laranxa", "yellow": "Amarelo", "green": "Verde", "blue": "Azul", "purple": "Morado", "white": "Branco", "customColor": "Cor personalizada",
+    "zoomIn": "Achegar", "zoomOut": "Afastar", "zoomLevel": "Nivel de zoom", "fit": "Axustar", "fitTitle": "Axustar á xanela", "actualTitle": "Tamaño orixinal",
+    "undo": "Desfacer", "undoLabel": "Desfacer a última anotación", "clear": "Borrar", "clearLabel": "Borrar todas as anotacións", "clearConfirm": "Seguro que queres borrar todas as anotacións?",
+    "saving": "Gardando…", "saved": "Gardado e copiado", "saveLabel": "Gardar a captura e copiala no portapapeis", "textInput": "Anotación de texto"
+  },
+  "cy": {
+    "arrow": "Saeth", "shortcut": "Llwybr byr",
+    "red": "Coch", "orange": "Oren", "yellow": "Melyn", "green": "Gwyrdd", "blue": "Glas", "purple": "Porffor", "white": "Gwyn", "customColor": "Lliw personol",
+    "zoomIn": "Chwyddo i mewn", "zoomOut": "Chwyddo allan", "zoomLevel": "Lefel chwyddo", "fit": "Ffitio", "fitTitle": "Ffitio i'r ffenestr", "actualTitle": "Maint gwreiddiol",
+    "undo": "Dadwneud", "undoLabel": "Dadwneud yr anodiad olaf", "clear": "Clirio", "clearLabel": "Clirio pob anodiad", "clearConfirm": "Ydych chi'n siŵr eich bod am glirio pob anodiad?",
+    "saving": "Yn cadw…", "saved": "Wedi'i gadw a'i gopïo", "saveLabel": "Cadw'r sgrinlun a'i gopïo i'r clipfwrdd", "textInput": "Anodiad testun"
+  },
+  "fy": {
+    "arrow": "Pylk", "shortcut": "Fluchtoets",
+    "red": "Read", "orange": "Oranje", "yellow": "Giel", "green": "Grien", "blue": "Blau", "purple": "Pears", "white": "Wyt", "customColor": "Eigen kleur",
+    "zoomIn": "Ynzoome", "zoomOut": "Útzoome", "zoomLevel": "Zoomnivo", "fit": "Passend", "fitTitle": "Passend yn finster", "actualTitle": "Oarspronklike grutte",
+    "undo": "Ungedien meitsje", "undoLabel": "Lêste markearring ungedien meitsje", "clear": "Wiskje", "clearLabel": "Alle markearringen wiskje", "clearConfirm": "Witsto wis datsto alle markearringen wiskje wolst?",
+    "saving": "Bewarje…", "saved": "Bewarre en kopiearre", "saveLabel": "Skermôfbylding bewarje en nei it klamboerd kopiearje", "textInput": "Tekstmarkearring"
+  },
+  "hsb": {
+    "arrow": "Šipk", "shortcut": "Skrótšenka",
+    "red": "Čerwjena", "orange": "Oranžowa", "yellow": "Žołta", "green": "Zelena", "blue": "Módra", "purple": "Fijałkowa", "white": "Běła", "customColor": "Swójska barba",
+    "zoomIn": "Powjetšić", "zoomOut": "Pomjeńšić", "zoomLevel": "Stopjeń powjetšenja", "fit": "Přiměrić", "fitTitle": "Woknu přiměrić", "actualTitle": "Originalna wulkosć",
+    "undo": "Cofnyć", "undoLabel": "Poslednju noticu cofnyć", "clear": "Wuprózdnić", "clearLabel": "Wšě noticy wotstronić", "clearConfirm": "Chceće woprawdźe wšě noticy wotstronić?",
+    "saving": "Składuje so…", "saved": "Składowane a kopěrowane", "saveLabel": "Wobrazowku składować a do mjezyskładu kopěrować", "textInput": "Tekstowa notica"
+  },
+  "rom": {
+    "arrow": "Šigetura", "shortcut": "Sigutno klidin",
+    "red": "Lolo", "orange": "Portokalo", "yellow": "Žuto", "green": "Zeleno", "blue": "Vunetto", "purple": "Ljubičasto", "white": "Parno", "customColor": "Peski boja",
+    "zoomIn": "Bareder", "zoomOut": "Tikneder", "zoomLevel": "Barjaripen", "fit": "Pašar", "fitTitle": "Pašar ko vudar", "actualTitle": "Angluno baripen",
+    "undo": "Palpale", "undoLabel": "Palpale e paluni notica", "clear": "Khos", "clearLabel": "Khos sa le notice", "clearConfirm": "Čačes kames te khos sa le notice?",
+    "saving": "Garavel pe…", "saved": "Garavdo thaj kopirime", "saveLabel": "Garav o screenshot thaj kopir les ando clipboard", "textInput": "Tekstoski notica"
+  },
+  "yi": {
+    "arrow": "פֿײַל", "shortcut": "קיצור",
+    "red": "רויט", "orange": "מאַראַנץ", "yellow": "געל", "green": "גרין", "blue": "בלוי", "purple": "לילאַ", "white": "ווײַס", "customColor": "אייגענע קאָליר",
+    "zoomIn": "פֿאַרגרעסערן", "zoomOut": "פֿאַרקלענערן", "zoomLevel": "פֿאַרגרעסערונג", "fit": "צופּאַסן", "fitTitle": "צופּאַסן צום פֿענצטער", "actualTitle": "אָריגינעלע גרייס",
+    "undo": "אָפּטאָן", "undoLabel": "אָפּטאָן די לעצטע באַמערקונג", "clear": "אויסמעקן", "clearLabel": "אויסמעקן אַלע באַמערקונגען", "clearConfirm": "ביסטו זיכער אַז דו ווילסט אויסמעקן אַלע באַמערקונגען?",
+    "saving": "שפּײַכלט…", "saved": "געשפּײַכלט און קאָפּירט", "saveLabel": "שפּײַכלען דעם עקראַן־בילד און קאָפּירן אין קלעמברעט", "textInput": "טעקסט־באַמערקונג"
+  },
+  "uk": {
+    "arrow": "Стрілка", "shortcut": "Скорочення",
+    "red": "Червоний", "orange": "Помаранчевий", "yellow": "Жовтий", "green": "Зелений", "blue": "Синій", "purple": "Фіолетовий", "white": "Білий", "customColor": "Власний колір",
+    "zoomIn": "Збільшити", "zoomOut": "Зменшити", "zoomLevel": "Масштаб", "fit": "Вмістити", "fitTitle": "Вмістити у вікно", "actualTitle": "Оригінальний розмір",
+    "undo": "Скасувати", "undoLabel": "Скасувати останню позначку", "clear": "Очистити", "clearLabel": "Очистити всі позначки", "clearConfirm": "Ви справді хочете очистити всі позначки?",
+    "saving": "Збереження…", "saved": "Збережено й скопійовано", "saveLabel": "Зберегти знімок екрана й скопіювати в буфер обміну", "textInput": "Текстова позначка"
+  },
+  "ru": {
+    "arrow": "Стрелка", "shortcut": "Сочетание клавиш",
+    "red": "Красный", "orange": "Оранжевый", "yellow": "Жёлтый", "green": "Зелёный", "blue": "Синий", "purple": "Фиолетовый", "white": "Белый", "customColor": "Свой цвет",
+    "zoomIn": "Увеличить", "zoomOut": "Уменьшить", "zoomLevel": "Масштаб", "fit": "Вписать", "fitTitle": "Вписать в окно", "actualTitle": "Исходный размер",
+    "undo": "Отменить", "undoLabel": "Отменить последнюю пометку", "clear": "Очистить", "clearLabel": "Удалить все пометки", "clearConfirm": "Вы действительно хотите удалить все пометки?",
+    "saving": "Сохранение…", "saved": "Сохранено и скопировано", "saveLabel": "Сохранить снимок экрана и скопировать в буфер обмена", "textInput": "Текстовая пометка"
+  },
+  "tr": {
+    "arrow": "Ok", "shortcut": "Kısayol",
+    "red": "Kırmızı", "orange": "Turuncu", "yellow": "Sarı", "green": "Yeşil", "blue": "Mavi", "purple": "Mor", "white": "Beyaz", "customColor": "Özel renk",
+    "zoomIn": "Yakınlaştır", "zoomOut": "Uzaklaştır", "zoomLevel": "Yakınlaştırma düzeyi", "fit": "Sığdır", "fitTitle": "Pencereye sığdır", "actualTitle": "Orijinal boyut",
+    "undo": "Geri al", "undoLabel": "Son işareti geri al", "clear": "Temizle", "clearLabel": "Tüm işaretleri temizle", "clearConfirm": "Tüm işaretleri temizlemek istediğinizden emin misiniz?",
+    "saving": "Kaydediliyor…", "saved": "Kaydedildi ve kopyalandı", "saveLabel": "Ekran görüntüsünü kaydet ve panoya kopyala", "textInput": "Metin işareti"
+  },
+  "ar": {
+    "arrow": "سهم", "shortcut": "اختصار",
+    "red": "أحمر", "orange": "برتقالي", "yellow": "أصفر", "green": "أخضر", "blue": "أزرق", "purple": "بنفسجي", "white": "أبيض", "customColor": "لون مخصص",
+    "zoomIn": "تكبير", "zoomOut": "تصغير", "zoomLevel": "مستوى التكبير", "fit": "ملاءمة", "fitTitle": "ملاءمة للنافذة", "actualTitle": "الحجم الأصلي",
+    "undo": "تراجع", "undoLabel": "التراجع عن آخر تعليق", "clear": "مسح", "clearLabel": "مسح كل التعليقات", "clearConfirm": "هل تريد بالتأكيد مسح كل التعليقات؟",
+    "saving": "جارٍ الحفظ…", "saved": "تم الحفظ والنسخ", "saveLabel": "حفظ لقطة الشاشة ونسخها إلى الحافظة", "textInput": "تعليق نصي"
+  },
+  "fa": {
+    "arrow": "پیکان", "shortcut": "میان‌بر",
+    "red": "قرمز", "orange": "نارنجی", "yellow": "زرد", "green": "سبز", "blue": "آبی", "purple": "بنفش", "white": "سفید", "customColor": "رنگ دلخواه",
+    "zoomIn": "بزرگ‌نمایی", "zoomOut": "کوچک‌نمایی", "zoomLevel": "میزان بزرگ‌نمایی", "fit": "جا دادن", "fitTitle": "جا دادن در پنجره", "actualTitle": "اندازهٔ اصلی",
+    "undo": "واگرد", "undoLabel": "واگرد آخرین یادداشت", "clear": "پاک کردن", "clearLabel": "پاک کردن همهٔ یادداشت‌ها", "clearConfirm": "آیا مطمئنید که می‌خواهید همهٔ یادداشت‌ها را پاک کنید؟",
+    "saving": "در حال ذخیره…", "saved": "ذخیره و کپی شد", "saveLabel": "ذخیرهٔ تصویر صفحه و کپی در کلیپ‌بورد", "textInput": "یادداشت متنی"
+  },
+  "ps": {
+    "arrow": "غشی", "shortcut": "لنډلار",
+    "red": "سور", "orange": "نارنجي", "yellow": "ژیړ", "green": "شین", "blue": "آبي", "purple": "بنفش", "white": "سپین", "customColor": "خپل رنګ",
+    "zoomIn": "لویول", "zoomOut": "کوچنی کول", "zoomLevel": "د لویوالي کچه", "fit": "برابرول", "fitTitle": "له کړکۍ سره برابرول", "actualTitle": "اصلي اندازه",
+    "undo": "بیرته", "undoLabel": "وروستۍ یادښت بیرته اخیستل", "clear": "پاکول", "clearLabel": "ټول یادښتونه پاکول", "clearConfirm": "ایا ډاډه یاست چې ټول یادښتونه پاک کړئ؟",
+    "saving": "خوندي کېږي…", "saved": "خوندي او کاپي شو", "saveLabel": "د پردې انځور خوندي کول او کلیپ بورډ ته کاپي کول", "textInput": "متني یادښت"
+  },
+  "ku": {
+    "arrow": "Tîr", "shortcut": "Kurterê",
+    "red": "Sor", "orange": "Porteqalî", "yellow": "Zer", "green": "Kesk", "blue": "Şîn", "purple": "Mor", "white": "Spî", "customColor": "Rengê taybet",
+    "zoomIn": "Mezin bike", "zoomOut": "Biçûk bike", "zoomLevel": "Asta mezinkirinê", "fit": "Bicîh bike", "fitTitle": "Li pencereyê bicîh bike", "actualTitle": "Mezinahiya resen",
+    "undo": "Vegerîne", "undoLabel": "Nîşana dawî vegerîne", "clear": "Paqij bike", "clearLabel": "Hemû nîşanan paqij bike", "clearConfirm": "Tu bawer î ku tu dixwazî hemû nîşanan paqij bikî?",
+    "saving": "Tê tomarkirin…", "saved": "Hat tomarkirin û kopîkirin", "saveLabel": "Wêneya ekranê tomar bike û li panoyê kopî bike", "textInput": "Nîşana nivîsê"
+  },
+  "so": {
+    "arrow": "Fallaar", "shortcut": "Furaha gaaban",
+    "red": "Casaan", "orange": "Oranji", "yellow": "Jaalle", "green": "Cagaar", "blue": "Buluug", "purple": "Guduud-buluug", "white": "Caddaan", "customColor": "Midab gaar ah",
+    "zoomIn": "Weynee", "zoomOut": "Yaree", "zoomLevel": "Heerka weynaynta", "fit": "Ku habee", "fitTitle": "Ku habee daaqadda", "actualTitle": "Cabbirka asalka ah",
+    "undo": "Dib u celi", "undoLabel": "Dib u celi calaamaddii ugu dambeysay", "clear": "Nadiifi", "clearLabel": "Nadiifi dhammaan calaamadaha", "clearConfirm": "Ma hubtaa inaad nadiifinayso dhammaan calaamadaha?",
+    "saving": "Waa la kaydinayaa…", "saved": "Waa la kaydiyey oo la koobiyeeyey", "saveLabel": "Kaydi sawirka shaashadda oo ku koobiyee kilibboodhka", "textInput": "Calaamad qoraal ah"
+  },
+  "ti": {
+    "arrow": "ምልክት ኣንፈት", "shortcut": "ሓጺር መንገዲ",
+    "red": "ቀይሕ", "orange": "ኣራንሺ", "yellow": "ብጫ", "green": "ቀጠልያ", "blue": "ሰማያዊ", "purple": "ሊላ", "white": "ጻዕዳ", "customColor": "ናይ ገዛእ ርእስኻ ሕብሪ",
+    "zoomIn": "ኣዕቢ", "zoomOut": "ኣንእስ", "zoomLevel": "ደረጃ ምዕባይ", "fit": "ኣሰማምዕ", "fitTitle": "ምስ መስኮት ኣሰማምዕ", "actualTitle": "መበቆላዊ ዓቐን",
+    "undo": "ምለስ", "undoLabel": "ናይ መወዳእታ መግለጺ ምለስ", "clear": "ኣጽሪ", "clearLabel": "ኩሉ መግለጺታት ኣጽሪ", "clearConfirm": "ብርግጽ ኩሉ መግለጺታት ክተጽሪ ትደሊ ዲኻ?",
+    "saving": "ይዕቀብ ኣሎ…", "saved": "ተዓቂቡን ተቐዲሑን", "saveLabel": "ስእሊ ስክሪን ዓቅብን ናብ ክሊፕቦርድ ቅዳሕን", "textInput": "ናይ ጽሑፍ መግለጺ"
+  },
+  "sr": {
+    "arrow": "Strelica", "shortcut": "Prečica",
+    "red": "Crvena", "orange": "Narandžasta", "yellow": "Žuta", "green": "Zelena", "blue": "Plava", "purple": "Ljubičasta", "white": "Bela", "customColor": "Prilagođena boja",
+    "zoomIn": "Uvećaj", "zoomOut": "Umanji", "zoomLevel": "Nivo uvećanja", "fit": "Uklopi", "fitTitle": "Uklopi u prozor", "actualTitle": "Originalna veličina",
+    "undo": "Opozovi", "undoLabel": "Opozovi poslednju oznaku", "clear": "Obriši", "clearLabel": "Obriši sve oznake", "clearConfirm": "Da li zaista želite da obrišete sve oznake?",
+    "saving": "Čuvanje…", "saved": "Sačuvano i kopirano", "saveLabel": "Sačuvaj snimak ekrana i kopiraj u ostavu", "textInput": "Tekstualna oznaka"
+  },
+  "bs": {
+    "arrow": "Strelica", "shortcut": "Prečica",
+    "red": "Crvena", "orange": "Narandžasta", "yellow": "Žuta", "green": "Zelena", "blue": "Plava", "purple": "Ljubičasta", "white": "Bijela", "customColor": "Prilagođena boja",
+    "zoomIn": "Uvećaj", "zoomOut": "Umanji", "zoomLevel": "Nivo uvećanja", "fit": "Uklopi", "fitTitle": "Uklopi u prozor", "actualTitle": "Originalna veličina",
+    "undo": "Poništi", "undoLabel": "Poništi posljednju oznaku", "clear": "Očisti", "clearLabel": "Očisti sve oznake", "clearConfirm": "Da li zaista želite očistiti sve oznake?",
+    "saving": "Spašavanje…", "saved": "Spašeno i kopirano", "saveLabel": "Spasi snimak ekrana i kopiraj u međuspremnik", "textInput": "Tekstualna oznaka"
+  },
+  "sq": {
+    "arrow": "Shigjetë", "shortcut": "Shkurtore",
+    "red": "E kuqe", "orange": "Portokalli", "yellow": "E verdhë", "green": "E gjelbër", "blue": "Blu", "purple": "Vjollcë", "white": "E bardhë", "customColor": "Ngjyrë e zgjedhur",
+    "zoomIn": "Zmadho", "zoomOut": "Zvogëlo", "zoomLevel": "Niveli i zmadhimit", "fit": "Përshtat", "fitTitle": "Përshtat me dritaren", "actualTitle": "Madhësia origjinale",
+    "undo": "Zhbëj", "undoLabel": "Zhbëj shënimin e fundit", "clear": "Pastro", "clearLabel": "Pastro të gjitha shënimet", "clearConfirm": "Je i sigurt që dëshiron të pastrosh të gjitha shënimet?",
+    "saving": "Po ruhet…", "saved": "U ruajt dhe u kopjua", "saveLabel": "Ruaj pamjen e ekranit dhe kopjoje në kujtesë", "textInput": "Shënim teksti"
+  }
+}
