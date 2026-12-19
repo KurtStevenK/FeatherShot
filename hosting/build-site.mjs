@@ -19,6 +19,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildPostPages } from './feed-pages.mjs';
 
 const ORIGIN = 'https://feathershot.xyz';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -32,6 +33,7 @@ const PAGES = [
   { file: 'privacy/index.html', path: '/privacy' },
   { file: 'marketing/index.html', path: '/marketing' },
   { file: 'linktree/index.html', path: '/linktree' },
+  { file: 'feed/index.html', path: '/feed' },
 ];
 const PAGE_PATHS = new Set(PAGES.map((p) => p.path));
 
@@ -253,8 +255,8 @@ function gitDate(file) {
   return gitDates.get(file);
 }
 
-function sitemap(langs) {
-  const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'];
+function sitemap(langs, postPages = []) {
+  const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">'];
   const alternates = (page) =>
     [...langs.map((l) => [hreflang(l), absUrl(l, page.path)]), ['x-default', absUrl(langs[0], page.path)]]
       .map(([code, href]) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${escapeXml(href)}"/>`);
@@ -265,6 +267,25 @@ function sitemap(langs) {
       if (dates.length) lines.push(`    <lastmod>${dates[dates.length - 1]}</lastmod>`);
       lines.push(...alternates(page), '  </url>');
     }
+  }
+  // One page per feed post (feed-pages.mjs), in the language it was written in; videos with
+  // Google's video sitemap entry.
+  for (const entry of postPages) {
+    lines.push('  <url>', `    <loc>${escapeXml(entry.loc)}</loc>`, `    <lastmod>${entry.lastmod}</lastmod>`);
+    if (entry.video) {
+      const v = entry.video;
+      lines.push(
+        '    <video:video>',
+        `      <video:thumbnail_loc>${escapeXml(v.thumbnail)}</video:thumbnail_loc>`,
+        `      <video:title>${escapeXml(v.title.slice(0, 100))}</video:title>`,
+        `      <video:description>${escapeXml(v.description.slice(0, 2048))}</video:description>`,
+        `      <video:player_loc>${escapeXml(v.player)}</video:player_loc>`,
+        `      <video:publication_date>${escapeXml(v.date)}</video:publication_date>`,
+        '      <video:family_friendly>yes</video:family_friendly>',
+        '    </video:video>',
+      );
+    }
+    lines.push('  </url>');
   }
   lines.push('</urlset>', '');
   return lines.join('\n');
@@ -298,8 +319,9 @@ function main() {
     }
   }
 
-  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap(langs));
-  console.log(`Built ${count} pages in ${langs.length} languages and sitemap.xml with ${PAGES.length * langs.length} URLs into ${path.relative(process.cwd(), OUT) || OUT}`);
+  const postPages = buildPostPages({ src: SRC, out: OUT, origin: ORIGIN });
+  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap(langs, postPages));
+  console.log(`Built ${count} pages in ${langs.length} languages, ${postPages.length} feed post pages (${postPages.filter((p) => p.video).length} videos) and sitemap.xml with ${PAGES.length * langs.length + postPages.length} URLs into ${path.relative(process.cwd(), OUT) || OUT}`);
 }
 
 main();

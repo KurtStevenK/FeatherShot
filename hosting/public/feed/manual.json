@@ -1,0 +1,5 @@
+{
+  "_help": "Posts from channels without a public feed (Instagram, TikTok, Facebook, LinkedIn, X, Reddit, Product Hunt). Add one object per post to \"posts\", then run: node scripts/sync-feed.mjs. platform is one of youtube, instagram, tiktok, facebook, linkedin, pinterest, x, reddit, producthunt, github. TikTok needs only platform and url. The others need url and date (YYYY-MM-DD); text, title and image (an https URL of the picture, it is downloaded once) are optional.",
+  "_example": { "platform": "instagram", "url": "https://www.instagram.com/p/XXXXXXXXXXX/", "date": "2026-12-18", "text": "The caption of the post", "image": "https://example.com/picture.jpg" },
+  "posts": []
+}

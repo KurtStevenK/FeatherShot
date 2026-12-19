@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=1.3.51">
+  <link rel="stylesheet" href="/style.css?v=1.3.52-feed">
   <link rel="stylesheet" href="/lang.css?v=1.3.51-i18n">
 </head>
 
@@ -27,6 +27,7 @@
         <div class="nav-links">
           <a href="/#features" data-i18n="nav.features">Features</a>
           <a href="/#download" data-i18n="nav.download">Download</a>
+          <a href="/feed" data-i18n="nav.feed">Feed</a>
           <a href="/marketing" data-i18n="nav.press">Press</a>
           <a href="/support" data-i18n="nav.support">Support</a>
           <a href="/privacy" data-i18n="nav.privacy">Privacy</a>
@@ -92,20 +93,92 @@
     </div>
   </main>
 
-  <footer class="footer">
+  <footer class="footer site-footer">
     <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <img src="/icon_1024.png" alt="FeatherShot" width="28" height="28">
-          <span>FeatherShot</span>
+      <div class="footer-stores">
+        <a class="hero-cws hero-apple" href="https://apps.apple.com/app/feathershot/id6821684358" target="_blank" rel="noopener">
+          <img src="/app-store-badge.svg" width="186" height="62" alt="Download on the App Store" data-i18n-alt="alt.appStore" data-badge="app-store">
+        </a>
+        <a class="hero-cws hero-apple" href="https://apps.apple.com/app/feathershot/id6821684358?platform=mac" target="_blank" rel="noopener">
+          <img src="/mac-app-store-badge.svg" width="242" height="62" alt="Download on the Mac App Store" data-i18n-alt="alt.macAppStore" data-badge="mac-app-store">
+        </a>
+        <a class="hero-cws" href="https://chromewebstore.google.com/detail/feathershot/agchndmchfimblcabbenpaicoopfdmlc" target="_blank" rel="noopener">
+          <img src="/chrome-web-store-badge.png" width="206" height="62" alt="Available in the Chrome Web Store" data-i18n-alt="alt.chromeWebStore">
+        </a>
+        <a class="hero-cws hero-firefox" href="https://addons.mozilla.org/firefox/addon/feathershot/" target="_blank" rel="noopener">
+          <img src="/firefox-addons-badge.svg" width="206" height="62" alt="Get the add-on for Firefox" data-i18n-alt="alt.firefoxAddons">
+        </a>
+        <a class="hero-cws hero-snap" href="https://snapcraft.io/feathershot" target="_blank" rel="noopener">
+          <img src="/snap-store-badge.svg" width="199" height="62" alt="Get it from the Snap Store" data-i18n-alt="alt.snapStore" data-badge="snap-store">
+        </a>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="/" class="footer-brand">
+            <img src="/icon_1024.png" alt="" width="36" height="36">
+            <span>FeatherShot</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">Lightweight screenshot annotations for every device. Free and open source. No account, no ads, no tracking.</p>
+          <div class="footer-social" role="group" aria-label="FeatherShot on social media" data-i18n-label="footer.socialLabel">
+            <a class="social social-instagram" href="https://www.instagram.com/feathershot.app/" target="_blank" rel="noopener me" aria-label="FeatherShot on Instagram" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="17.6" cy="6.4" r="1.35" fill="currentColor"/></svg></a>
+            <a class="social social-tiktok" href="https://www.tiktok.com/@feathershot.app" target="_blank" rel="noopener me" aria-label="FeatherShot on TikTok" title="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+            <a class="social social-youtube" href="https://www.youtube.com/@FeatherShotApp" target="_blank" rel="noopener me" aria-label="FeatherShot on YouTube" title="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a>
+            <a class="social social-facebook" href="https://www.facebook.com/profile.php?id=61597010128777" target="_blank" rel="noopener me" aria-label="FeatherShot on Facebook" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.1 23.69v-7.98H6.63v-3.67H9.1v-1.58c0-4.09 1.85-5.98 5.86-5.98.4 0 .96.04 1.47.1.39.05.77.11 1.14.2v3.32l-.65-.03-.73-.01c-.71 0-1.26.1-1.68.31-.29.14-.52.36-.68.62-.26.42-.37 1-.37 1.75v1.3h3.92l-.39 2.1-.29 1.57h-3.25v8.24C19.4 23.24 24 18.18 24 12.04 24 5.42 18.63.04 12 .04S0 5.42 0 12.04c0 5.63 3.87 10.35 9.1 11.65z"/></svg></a>
+            <a class="social social-pinterest" href="https://www.pinterest.com/FeatherShotApp/" target="_blank" rel="noopener me" aria-label="FeatherShot on Pinterest" title="Pinterest"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.02 0C5.4 0 .03 5.37.03 11.99c0 5.08 3.16 9.42 7.62 11.16-.1-.95-.2-2.4.04-3.44.22-.94 1.41-5.96 1.41-5.96s-.36-.72-.36-1.78c0-1.66.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.65 2.57-.99 3.99-.29 1.19.6 2.17 1.77 2.17 2.13 0 3.77-2.25 3.77-5.49 0-2.86-2.06-4.87-5.01-4.87-3.41 0-5.41 2.56-5.41 5.2 0 1.03.39 2.14.89 2.74.1.12.11.23.08.35l-.33 1.36c-.05.22-.17.27-.4.16-1.5-.69-2.43-2.88-2.43-4.65 0-3.78 2.75-7.25 7.92-7.25 4.16 0 7.39 2.97 7.39 6.92 0 4.14-2.61 7.46-6.23 7.46-1.21 0-2.35-.63-2.76-1.38l-.75 2.85c-.27 1.04-1 2.35-1.5 3.15 1.12.34 2.31.53 3.55.53 6.61 0 11.99-5.36 11.99-11.99C24 5.37 18.62 0 12.02 0z"/></svg></a>
+            <a class="social social-github" href="https://github.com/KurtStevenK/FeatherShot" target="_blank" rel="noopener me" aria-label="FeatherShot on GitHub" title="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </div>
+          <a class="footer-feed-link" href="/feed">
+            <span class="feed-live-dot" aria-hidden="true"></span>
+            <span data-i18n="footer.feedLink">See all our posts in the feed</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </div>
-        <p data-i18n="footer.linksSupport"><a href="/support">Support</a> · <a href="/privacy">Privacy</a> · <a href="/marketing">Press kit</a></p>
+
+        <nav class="footer-col" aria-labelledby="footer-product">
+          <h4 id="footer-product" data-i18n="footer.product">Product</h4>
+          <ul>
+            <li><a href="/#features" data-i18n="nav.features">Features</a></li>
+            <li><a href="/#download" data-i18n="nav.download">Download</a></li>
+            <li><a href="/feed" data-i18n="nav.feed">Feed</a></li>
+            <li><a href="https://github.com/KurtStevenK/FeatherShot/releases" target="_blank" rel="noopener" data-i18n="footer.releases">Release notes</a></li>
+            <li><a href="/#verify" data-i18n="footer.verify">Check your download</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-labelledby="footer-get">
+          <h4 id="footer-get" data-i18n="footer.get">Get FeatherShot</h4>
+          <ul>
+            <li><a href="https://apps.apple.com/app/feathershot/id6821684358" target="_blank" rel="noopener">App Store</a> <span class="footer-hint">iPhone · iPad · Watch</span></li>
+            <li><a href="https://apps.apple.com/app/feathershot/id6821684358?platform=mac" target="_blank" rel="noopener">Mac App Store</a></li>
+            <li><a href="https://chromewebstore.google.com/detail/feathershot/agchndmchfimblcabbenpaicoopfdmlc" target="_blank" rel="noopener">Chrome Web Store</a></li>
+            <li><a href="https://addons.mozilla.org/firefox/addon/feathershot/" target="_blank" rel="noopener">Firefox Add-ons</a> <span class="footer-new" data-i18n="footer.new">New</span></li>
+            <li><a href="https://snapcraft.io/feathershot" target="_blank" rel="noopener">Snap Store</a> <span class="footer-hint">Linux</span></li>
+            <li><a href="/#download">Windows · Android</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h4 id="footer-resources" data-i18n="footer.resources">Resources</h4>
+          <ul>
+            <li><a href="/support" data-i18n="nav.support">Support</a></li>
+            <li><a href="/privacy" data-i18n="nav.privacy">Privacy</a></li>
+            <li><a href="/marketing" data-i18n="footer.pressKit">Press kit</a></li>
+            <li><a href="/linktree" data-i18n="footer.allLinks">All links</a></li>
+            <li><a href="https://github.com/KurtStevenK/FeatherShot" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
         <p data-i18n="footer.copyright">Copyright © 2026 <a href="https://github.com/KurtStevenK">Kurt Steven Kainzmayer</a></p>
+        <p data-i18n="footer.license">Free and open source · MIT License</p>
       </div>
     </div>
   </footer>
 
   <script src="/i18n.js?v=1.3.52-urls" defer></script>
+  <script src="/stores-glow.js?v=1.3.51-glow" defer></script>
 </body>
 
 </html>

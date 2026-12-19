@@ -67,6 +67,8 @@ const walk = (dir) => {
   }
 };
 walk(root);
+// The feed post pages are written by hosting/feed-pages.mjs, outside public.
+pageFiles.push(path.join(root, "..", "feed-pages.mjs"));
 for (const file of pageFiles) {
   const text = fs.readFileSync(file, "utf8");
   const rel = path.relative(root, file);
@@ -74,7 +76,7 @@ for (const file of pageFiles) {
   if (rel !== "i18n.js") {
     for (const m of text.matchAll(/data-i18n(?:-[a-z]+)?="([^"]+)"/g)) {
       used.add(m[1]);
-      if (!(m[1] in en)) errors.push(`${rel}: key "${m[1]}" is not in en.json`);
+      if (!(m[1] in en) && !m[1].includes("${")) errors.push(`${rel}: key "${m[1]}" is not in en.json`);
     }
   }
   for (const m of text.matchAll(/\bt\(\s*["']([a-zA-Z][\w.]*)["']/g)) {

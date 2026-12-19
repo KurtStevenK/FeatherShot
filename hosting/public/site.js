@@ -8,17 +8,72 @@
     macos_dmg: 0,
     windows_exe: 1,
     linux_deb: 2,
-    android_apk: 4,
+    android_apk: 5,
+    // The Firefox card (4) links to Firefox Add-ons.
     // The Chrome card links to the Chrome Web Store listing, not the ZIP.
   };
 
   let manifest = null;
 
-  function applyManifest(data) {
+  // The hero badge: "✨ v1.3.52 — …" followed by what is new in that release, one line after the other.
+  // index.html names the release these lines describe (data-news-version). When the release list
+  // reports a newer version they would be out of date, so the badge says where to download it instead.
+  const NEWS = [
+    ['hero.news1', 'now for Firefox and Edge'],
+    ['hero.news2', 'website in 44 languages'],
+    ['hero.news3', 'safer image sharing on Android'],
+  ];
+  const NEWS_SHOWN_MS = 7000; // each line stays about 5.5 s fully visible: time to read it three times
+  let newsIndex = 0;
+  let newsTimer = null;
+
+  function renderBadge(version) {
     const badge = document.querySelector('.badge');
-    if (badge && data.version) {
-      badge.textContent = t('hero.badgeMirror', '✨ v{version} — download from Firebase mirror', { version: data.version });
+    if (!badge) return;
+    const newsVersion = badge.dataset.newsVersion;
+    version = version || newsVersion;
+    if (!version) return;
+    if (version !== newsVersion) {
+      stopNews();
+      badge.textContent = t('hero.badgeMirror', '✨ v{version} — download from Firebase mirror', { version });
+      return;
     }
+    const lines = NEWS.map(([key, english]) => t(key, english));
+    const prefix = document.createElement('span');
+    prefix.className = 'badge-prefix';
+    prefix.textContent = '✨ v' + version + ' — ';
+    // Every line sits in the same grid cell, so the badge keeps the width of the longest one.
+    const rotator = document.createElement('span');
+    rotator.className = 'badge-rotator';
+    rotator.setAttribute('aria-hidden', 'true');
+    lines.forEach((line, i) => {
+      const item = document.createElement('span');
+      item.className = 'badge-line' + (i === newsIndex ? ' is-shown' : '');
+      item.textContent = line;
+      rotator.append(item);
+    });
+    // Screen readers get all lines at once instead of a changing text.
+    const spoken = document.createElement('span');
+    spoken.className = 'visually-hidden';
+    spoken.textContent = lines.join('; ');
+    badge.replaceChildren(prefix, rotator, spoken);
+    if (!newsTimer && lines.length > 1) newsTimer = setInterval(nextNews, NEWS_SHOWN_MS);
+  }
+
+  function nextNews() {
+    const items = document.querySelectorAll('.badge .badge-line');
+    if (!items.length) return;
+    newsIndex = (newsIndex + 1) % items.length;
+    items.forEach((item, i) => item.classList.toggle('is-shown', i === newsIndex));
+  }
+
+  function stopNews() {
+    clearInterval(newsTimer);
+    newsTimer = null;
+  }
+
+  function applyManifest(data) {
+    renderBadge(data.version);
 
     const cards = document.querySelectorAll('.download-grid .download-card');
     const assets = data.assets || {};
@@ -194,6 +249,7 @@
   // Runs at start, when the release list arrives, and after every language change.
   function renderAll() {
     if (manifest) applyManifest(manifest);
+    else renderBadge(null);
     renderVerify();
   }
   document.addEventListener('fs:i18n', renderAll);
