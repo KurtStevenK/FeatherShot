@@ -15,13 +15,13 @@
 
   let manifest = null;
 
-  // The hero badge: "✨ v1.3.52 — …" followed by what is new in that release, one line after the other.
+  // The hero badge: "✨ v1.3.53 — …" followed by what is new in that release, one line after the other.
   // index.html names the release these lines describe (data-news-version). When the release list
   // reports a newer version they would be out of date, so the badge says where to download it instead.
   const NEWS = [
-    ['hero.news1', 'now for Firefox and Edge'],
+    ['hero.news4', 'app in 44 languages'],
     ['hero.news2', 'website in 44 languages'],
-    ['hero.news3', 'safer image sharing on Android'],
+    ['hero.news1', 'now for Firefox and Edge'],
   ];
   const NEWS_SHOWN_MS = 7000; // each line stays about 5.5 s fully visible: time to read it three times
   let newsIndex = 0;
