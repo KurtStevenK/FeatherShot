@@ -1554,3 +1554,16 @@ body {
     margin-top: 40px;
   }
 }
+
+/* "All links" (/linktree) sits next to the feed pill in the footer's first column. */
+.site-footer .footer-linktree-link {
+  margin-top: 8px;
+  border-color: rgba(0, 102, 255, 0.3);
+  background: rgba(0, 102, 255, 0.08);
+  color: #9cc4ff;
+}
+
+.site-footer .footer-linktree-link:hover {
+  background: rgba(0, 102, 255, 0.16);
+  border-color: rgba(0, 102, 255, 0.55);
+}
