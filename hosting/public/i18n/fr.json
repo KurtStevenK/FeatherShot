@@ -19,7 +19,7 @@
   "common.copied": "Copié",
   "meta.title": "FeatherShot — Annotations de captures d’écran légères",
   "meta.description": "Capturez, annotez et partagez des captures d’écran instantanément. Flèches, étapes numérotées, étiquettes de texte et pastilles d’appel — le tout dans une application native et rapide. Disponible pour macOS, Windows, Linux et Chrome.",
-  "hero.badge": "✨ v1.3.51 — Ligne pointillée et un nouvel outil Texte",
+  "hero.badge": "✨ v1.3.52 — maintenant pour Firefox et Edge",
   "hero.badgeMirror": "✨ v{version} — téléchargement depuis le miroir Firebase",
   "hero.news1": "maintenant pour Firefox et Edge",
   "hero.news2": "site en 44 langues",

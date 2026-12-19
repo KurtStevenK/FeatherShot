@@ -19,7 +19,7 @@
   "common.copied": "Kopirano",
   "meta.title": "FeatherShot — lagane bilješke na snimkama zaslona",
   "meta.description": "Snimi, označi i podijeli snimke zaslona odmah. Strelice, numerirani koraci, tekstualne oznake i oblačići s objašnjenjima — u brzoj, izvornoj aplikaciji. Dostupno za macOS, Windows, Linux i Chrome.",
-  "hero.badge": "✨ v1.3.51 — isprekidana linija i novi alat Tekst",
+  "hero.badge": "✨ v1.3.52 — sada za Firefox i Edge",
   "hero.badgeMirror": "✨ v{version} — preuzimanje s Firebase zrcala",
   "hero.news1": "sada za Firefox i Edge",
   "hero.news2": "web-stranica na 44 jezika",
