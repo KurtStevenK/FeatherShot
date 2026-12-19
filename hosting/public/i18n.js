@@ -10,6 +10,9 @@
  * The English text in the HTML is what shows before the language file has loaded.
  * Scripts use FeatherShotI18n.t(key, englishFallback, vars) for dynamic text.
  * The language choice is remembered in localStorage; otherwise the browser language is used.
+ * On the built site (hosting/build-site.mjs) every language has its own URL (/de, /de/support...)
+ * and <html data-fs-lang> names it: there the URL decides the language, picking another one opens
+ * its URL, and the English pages send visitors on to their saved or browser language.
  * After every change the document fires "fs:i18n" so scripts can refresh their parts.
  */
 (function () {
@@ -67,6 +70,11 @@
   // Other language codes that mean one of ours (browsers and older systems use them).
   const ALIAS = { prs: 'fa', kmr: 'ku', ckb: 'ku', sh: 'sr', cnr: 'sr', rmy: 'rom', ydd: 'yi' };
   const STORAGE_KEY = 'feathershot.lang';
+  // The language of this page's URL, set by the build; null on the plain source pages.
+  const PAGE_LANG = (() => {
+    const code = document.documentElement.getAttribute('data-fs-lang');
+    return code && CODES.has(code) ? code : null;
+  })();
   const CLOSE_ICON =
     '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 
@@ -199,7 +207,17 @@
     return pending[code];
   }
 
+  // The URL of this page in another language: /support -> /de/support, /de -> /.
+  function urlFor(code) {
+    let base = location.pathname.replace(/\/index(?:\.html)?$|\.html$|\/+$/, '');
+    if (PAGE_LANG && PAGE_LANG !== 'en') base = base.slice(PAGE_LANG.length + 1);
+    if (!base.startsWith('/')) base = '/' + base;
+    const page = code === 'en' ? base : '/' + code + (base === '/' ? '' : base);
+    return page + location.search + location.hash;
+  }
+
   function detect() {
+    if (PAGE_LANG && PAGE_LANG !== 'en') return PAGE_LANG;
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved && CODES.has(saved)) return saved;
@@ -328,6 +346,15 @@
 
   async function setLang(code) {
     if (!CODES.has(code)) return;
+    if (PAGE_LANG) {
+      try {
+        localStorage.setItem(STORAGE_KEY, code);
+      } catch (e) {
+        /* private mode */
+      }
+      if (code !== PAGE_LANG) location.assign(urlFor(code));
+      return;
+    }
     try {
       await load(code);
     } catch (e) {
@@ -466,9 +493,13 @@
     },
   };
 
+  const wanted = detect();
+  if (PAGE_LANG === 'en' && wanted !== 'en') {
+    location.replace(urlFor(wanted));
+    return;
+  }
   snapshot();
   mountPickers();
-  const wanted = detect();
   Promise.allSettled([load('en'), load(wanted)]).then(() => {
     setCurrent(dicts[wanted] ? wanted : 'en');
   });

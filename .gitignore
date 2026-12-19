@@ -67,3 +67,6 @@ scripts/integrate-jules-pr.sh
 # Chat history
 .privatehistory/
 .privatefiles/
+
+# Website build output (node hosting/build-site.mjs)
+/hosting/dist/
