@@ -1,10 +1,12 @@
 {
-  "updated": "2026-12-19T11:31:00.481Z",
+  "updated": "2026-12-19T11:48:45.694Z",
   "counts": {
     "facebook": 49,
     "youtube": 42,
+    "instagram": 11,
     "github": 54,
-    "pinterest": 22
+    "pinterest": 22,
+    "tiktok": 11
   },
   "posts": [
     {
@@ -52,7 +54,7 @@
         "Question and exclamation badges",
         "Emoji stickers"
       ],
-      "votes": "0 answered"
+      "votes": "1 answered"
     },
     {
       "id": "youtube-community:UgkxrfI1rSKXBlDwSVHYx2l1XZW4K2GTteew",
@@ -95,6 +97,18 @@
       "title": "\"Where is that setting?\" Answer it with one arrow",
       "kind": "post",
       "text": "\"Where is that setting?\" Answer it with one arrow. Drag from the label to the exact spot and the question is settled before the next chat message. FeatherShot is free, open source and has no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DhFgBCMBZ0w",
+      "url": "https://www.instagram.com/p/DhFgBCMBZ0w/",
+      "page": "/feed/instagram/DhFgBCMBZ0w",
+      "date": "2026-12-18T10:06:44.000Z",
+      "title": "Tip: zoom 1.5x to 5x on tiny text with the magnifier lens",
+      "kind": "image",
+      "text": "Tip: zoom 1.5x to 5x on tiny text with the magnifier lens.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #screenshot #tips #design #opensource",
+      "image": "/feed/media/instagram-dhfgbcmbz0w.jpg",
       "source": "manual"
     },
     {
@@ -215,6 +229,18 @@
       "source": "manual"
     },
     {
+      "platform": "instagram",
+      "id": "instagram:Dg9xmrzPTCz",
+      "url": "https://www.instagram.com/p/Dg9xmrzPTCz/",
+      "page": "/feed/instagram/Dg9xmrzPTCz",
+      "date": "2026-12-15T10:06:29.000Z",
+      "title": "Answer the support question with one picture",
+      "kind": "image",
+      "text": "Answer the support question with one picture. Arrow to the menu, the button and the note that matters.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #screenshot #customersupport #opensource #tutorial",
+      "image": "/feed/media/instagram-dg9xmrzptcz.jpg",
+      "source": "manual"
+    },
+    {
       "platform": "facebook",
       "id": "facebook:122103792999567004",
       "url": "https://www.facebook.com/feathershot.xyz/posts/122103792999567004",
@@ -248,6 +274,18 @@
       "image": "/feed/media/youtube-9zbcf2ygiiu.jpg"
     },
     {
+      "platform": "instagram",
+      "id": "instagram:Dg4oBPdx3Yi",
+      "url": "https://www.instagram.com/p/Dg4oBPdx3Yi/",
+      "page": "/feed/instagram/Dg4oBPdx3Yi",
+      "date": "2026-12-13T10:06:31.000Z",
+      "title": "3rd Sunday of Advent 🕯️🕯️🕯️ Annotate the wishlist before you shop",
+      "kind": "image",
+      "text": "3rd Sunday of Advent 🕯️🕯️🕯️ Annotate the wishlist before you shop.\nArrows, boxes and numbers on any screenshot. Works on iPhone, Mac, Windows, Linux, Android and Chrome.\n\nLink in bio 🔗\n#feathershot #screenshot #annotation #opensource #advent",
+      "image": "/feed/media/instagram-dg4obpdx3yi.jpg",
+      "source": "manual"
+    },
+    {
       "id": "youtube:B4PeaphzknA",
       "platform": "youtube",
       "videoId": "B4PeaphzknA",
@@ -268,6 +306,18 @@
       "title": "Writing a tutorial?",
       "kind": "post",
       "text": "Writing a tutorial? Let the numbers take care of themselves. Each step arrow adds the next number, 1, 2, 3, so you can focus on the explanation. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgzebNPyItZ",
+      "url": "https://www.instagram.com/p/DgzebNPyItZ/",
+      "page": "/feed/instagram/DgzebNPyItZ",
+      "date": "2026-12-11T10:06:28.000Z",
+      "title": "Tip: the ABC arrow adds letters a, b, c, d automatically",
+      "kind": "image",
+      "text": "Tip: the ABC arrow adds letters a, b, c, d automatically. Step arrows count 1, 2, 3.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #screenshot #tips #teachers #opensource",
+      "image": "/feed/media/instagram-dgzebnpyitz.jpg",
       "source": "manual"
     },
     {
@@ -685,6 +735,18 @@
       "image": "/feed/media/pinterest-237142736626614978.jpg"
     },
     {
+      "platform": "tiktok",
+      "id": "tiktok:7714220423109414166",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7714220423109414166",
+      "page": "/feed/tiktok/7714220423109414166",
+      "date": "2026-12-03T15:00:00.000Z",
+      "kind": "video",
+      "title": "Big screen, same speed 🖊️ Start FeatherShot on iPad from Control Center, number the steps, share",
+      "text": "Big screen, same speed 🖊️ Start FeatherShot on iPad from Control Center, number the steps, share. #feathershot  #screenshot  #productivitytips  #opensource  #ipad",
+      "image": "/feed/media/tiktok-7714220423109414166.jpg",
+      "source": "manual"
+    },
+    {
       "platform": "facebook",
       "id": "facebook:122097935133567004",
       "url": "https://www.facebook.com/feathershot.xyz/posts/122097935133567004",
@@ -719,6 +781,18 @@
       "image": "/feed/media/youtube-tcpenlqqnds.jpg"
     },
     {
+      "platform": "tiktok",
+      "id": "tiktok:7714225020628782358",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7714225020628782358",
+      "page": "/feed/tiktok/7714225020628782358",
+      "date": "2026-12-03T09:00:00.000Z",
+      "kind": "video",
+      "title": "FeatherShot on the Mac App Store 💻 Native, menu-bar friendly, done in seconds",
+      "text": "FeatherShot on the Mac App Store 💻 Native, menu-bar friendly, done in seconds. #feathershot  #screenshot  #productivitytips  #opensource  #macapps",
+      "image": "/feed/media/tiktok-7714225020628782358.jpg",
+      "source": "manual"
+    },
+    {
       "id": "youtube:G5mBIk_BNcg",
       "platform": "youtube",
       "videoId": "G5mBIk_BNcg",
@@ -731,6 +805,18 @@
       "image": "/feed/media/youtube-g5mbik_bncg.jpg"
     },
     {
+      "platform": "tiktok",
+      "id": "tiktok:7714223113940126998",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7714223113940126998",
+      "page": "/feed/tiktok/7714223113940126998",
+      "date": "2026-12-02T19:30:00.000Z",
+      "kind": "video",
+      "title": "Ready for the foldable iPhone Duo 📖 Folded or open, every tool stays reachable",
+      "text": "Ready for the foldable iPhone Duo 📖 Folded or open, every tool stays reachable. FeatherShot on the App Store. #feathershot  #screenshot  #productivitytips  #opensource  #iphone",
+      "image": "/feed/media/tiktok-7714223113940126998.jpg",
+      "source": "manual"
+    },
+    {
       "id": "youtube:Jzp0VFaHZTo",
       "platform": "youtube",
       "videoId": "Jzp0VFaHZTo",
@@ -741,6 +827,18 @@
       "text": "iPhone 18 Pro Max tip ⚡ One press on the Action Button: screenshot, pick the area, annotate.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #iphonetips",
       "url": "https://www.youtube.com/shorts/Jzp0VFaHZTo",
       "image": "/feed/media/youtube-jzp0vfahzto.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "tiktok:7714221587326717206",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7714221587326717206",
+      "page": "/feed/tiktok/7714221587326717206",
+      "date": "2026-12-02T15:00:00.000Z",
+      "kind": "video",
+      "title": "Meet FeatherShot 🪶 Screenshot, number the steps, point out what matters, share",
+      "text": "Meet FeatherShot 🪶 Screenshot, number the steps, point out what matters, share. Free and open source on iPhone, Mac, Windows, Linux and Chrome. #feathershot  #screenshot  #productivitytips  #opensource  #techtok",
+      "image": "/feed/media/tiktok-7714221587326717206.jpg",
+      "source": "manual"
     },
     {
       "platform": "facebook",
@@ -777,6 +875,18 @@
       "image": "/feed/media/youtube-2wosmfn5ksc.jpg"
     },
     {
+      "platform": "tiktok",
+      "id": "tiktok:7713695502067436822",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713695502067436822",
+      "page": "/feed/tiktok/7713695502067436822",
+      "date": "2026-12-02T09:00:00.000Z",
+      "kind": "video",
+      "title": "iPhone 18 Pro Max tip ⚡ One press on the Action Button: screenshot, pick the area, annotate",
+      "text": "iPhone 18 Pro Max tip ⚡ One press on the Action Button: screenshot, pick the area, annotate. #feathershot  #screenshot  #productivitytips  #opensource  #iphonetips",
+      "image": "/feed/media/tiktok-7713695502067436822.jpg",
+      "source": "manual"
+    },
+    {
       "id": "youtube:zp5TcG5duIo",
       "platform": "youtube",
       "videoId": "zp5TcG5duIo",
@@ -789,6 +899,18 @@
       "image": "/feed/media/youtube-zp5tcg5duio.jpg"
     },
     {
+      "platform": "tiktok",
+      "id": "tiktok:7713695053952208150",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713695053952208150",
+      "page": "/feed/tiktok/7713695053952208150",
+      "date": "2026-12-01T19:30:00.000Z",
+      "kind": "video",
+      "title": "FeatherShot is in the Chrome Web Store 🧩 Capture a tab and annotate it right in your browser",
+      "text": "FeatherShot is in the Chrome Web Store 🧩 Capture a tab and annotate it right in your browser. Search FeatherShot in the Chrome Web Store. #feathershot  #screenshot  #productivitytips  #opensource  #chromeextension",
+      "image": "/feed/media/tiktok-7713695053952208150.jpg",
+      "source": "manual"
+    },
+    {
       "id": "youtube:UrAjf_oiL4w",
       "platform": "youtube",
       "videoId": "UrAjf_oiL4w",
@@ -799,6 +921,18 @@
       "text": "FeatherShot is in the Chrome Web Store 🧩 Capture a tab and annotate it right in your browser. Search FeatherShot in the Chrome Web Store.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #chromeextension",
       "url": "https://www.youtube.com/shorts/UrAjf_oiL4w",
       "image": "/feed/media/youtube-urajf_oil4w.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "tiktok:7713695970818657558",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713695970818657558",
+      "page": "/feed/tiktok/7713695970818657558",
+      "date": "2026-12-01T15:00:00.000Z",
+      "kind": "video",
+      "title": "Linux friends 🐧 FeatherShot is in the Snap Store, plus apt and AUR",
+      "text": "Linux friends 🐧 FeatherShot is in the Snap Store, plus apt and AUR. Same tools everywhere. #feathershot  #screenshot  #productivitytips  #opensource  #linux",
+      "image": "/feed/media/tiktok-7713695970818657558.jpg",
+      "source": "manual"
     },
     {
       "platform": "facebook",
@@ -845,6 +979,18 @@
       "text": "FeatherShot is on the App Store 📱 iPhone, iPad, Apple Watch: mark it up, Save & Copy in one tap.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #iosapps",
       "url": "https://www.youtube.com/shorts/CGTfLkfS7bM",
       "image": "/feed/media/youtube-cgtflkfs7bm.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "tiktok:7713697782074330371",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713697782074330371",
+      "page": "/feed/tiktok/7713697782074330371",
+      "date": "2026-12-01T09:00:00.000Z",
+      "kind": "video",
+      "title": "FeatherShot is on the App Store 📱 iPhone, iPad, Apple Watch: mark it up, Save & Copy in one tap",
+      "text": "FeatherShot is on the App Store 📱 iPhone, iPad, Apple Watch: mark it up, Save & Copy in one tap. #feathershot  #screenshot  #productivitytips  #opensource  #iosapps",
+      "image": "/feed/media/tiktok-7713697782074330371.jpg",
+      "source": "manual"
     },
     {
       "id": "pinterest:237142736626509928",
@@ -903,6 +1049,18 @@
       "image": "/feed/media/youtube-vrhugz-hnym.jpg"
     },
     {
+      "platform": "tiktok",
+      "id": "tiktok:7713697316212968726",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713697316212968726",
+      "page": "/feed/tiktok/7713697316212968726",
+      "date": "2026-11-30T19:30:00.000Z",
+      "kind": "video",
+      "title": "Your screenshots on your wrist ⌚ FeatherShot on Apple Watch, zoom with the Digital Crown",
+      "text": "Your screenshots on your wrist ⌚ FeatherShot on Apple Watch, zoom with the Digital Crown. #feathershot  #screenshot  #productivitytips  #opensource  #applewatch",
+      "image": "/feed/media/tiktok-7713697316212968726.jpg",
+      "source": "manual"
+    },
+    {
       "platform": "facebook",
       "id": "facebook:122097904023567004",
       "url": "https://www.facebook.com/feathershot.xyz/posts/122097904023567004",
@@ -936,6 +1094,18 @@
       "text": "FeatherShot for Windows 🪟 Numbered steps, callouts, magnifier, Save & Copy. Download at feathershot.xyz\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #windows",
       "url": "https://www.youtube.com/shorts/JmOYjS9UNEQ",
       "image": "/feed/media/youtube-jmoyjs9uneq.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "tiktok:7713696874275851542",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713696874275851542",
+      "page": "/feed/tiktok/7713696874275851542",
+      "date": "2026-11-30T15:00:00.000Z",
+      "kind": "video",
+      "title": "FeatherShot for Windows 🪟 Numbered steps, callouts, magnifier, Save & Copy",
+      "text": "FeatherShot for Windows 🪟 Numbered steps, callouts, magnifier, Save & Copy. Download at feathershot.xyz #feathershot  #screenshot  #productivitytips  #opensource  #windows",
+      "image": "/feed/media/tiktok-7713696874275851542.jpg",
+      "source": "manual"
     },
     {
       "id": "youtube:H0lWSbUJ32M",
@@ -972,6 +1142,18 @@
       "text": "Cyber Monday. No cart, no checkout 💻📱 FeatherShot is free on every platform, today and every day.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #cybermondaydeal",
       "url": "https://www.youtube.com/shorts/tj7kVfq3GcM",
       "image": "/feed/media/youtube-tj7kvfq3gcm.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "tiktok:7713696426101837078",
+      "url": "https://www.tiktok.com/@feathershot.app/video/7713696426101837078",
+      "page": "/feed/tiktok/7713696426101837078",
+      "date": "2026-11-30T09:00:00.000Z",
+      "kind": "video",
+      "title": "Cyber Monday",
+      "text": "Cyber Monday. No cart, no checkout 💻📱 FeatherShot is free on every platform, today and every day. #feathershot  #screenshot  #productivitytips  #opensource  #cybermonday",
+      "image": "/feed/media/tiktok-7713696426101837078.jpg",
+      "source": "manual"
     },
     {
       "platform": "facebook",
@@ -1076,6 +1258,18 @@
       "kind": "image",
       "text": "Gift Sunday: the gift list, explained in one image.\nBox the coupon, flag the deadline with a\n callout and zoom into the price with the magnifier. Whoever goes shopping gets it at a glance.\nFree\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
       "image": "/feed/media/facebook-122096672055567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgUL8QjOB2q",
+      "url": "https://www.instagram.com/p/DgUL8QjOB2q/",
+      "page": "/feed/instagram/DgUL8QjOB2q",
+      "date": "2026-11-29T06:28:31.000Z",
+      "title": "Gift Sunday 🎁 The gift list, explained in one image: box the coupon, flag the deadline,…",
+      "kind": "image",
+      "text": "Gift Sunday 🎁 The gift list, explained in one image: box the coupon, flag the deadline, zoom into the price. Whoever shops gets it at a glance.\nFree and open source, €0 every day.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #giftideas #blackfriday #screenshot #opensource",
+      "image": "/feed/media/instagram-dgul8qjob2q.jpg",
       "source": "manual"
     },
     {
@@ -1197,6 +1391,28 @@
       "source": "manual"
     },
     {
+      "platform": "instagram",
+      "id": "instagram:DgSCxzcjkUf",
+      "url": "https://www.instagram.com/p/DgSCxzcjkUf/",
+      "page": "/feed/instagram/DgSCxzcjkUf",
+      "date": "2026-11-28T10:29:57.000Z",
+      "title": "One app, every screen 🪶 Swipe 👉",
+      "kind": "carousel",
+      "text": "One app, every screen 🪶 Swipe 👉\nFeatherShot runs on iPhone, the foldable iPhone Duo, iPad, Apple Watch, Mac, Windows, Linux and as a Chrome extension. Android too.\nBlack Friday price: €0. Every day. Free and open source, no account, no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #blackfriday #screenshot #opensource #productivitytips",
+      "image": "/feed/media/instagram-dgscxzcjkuf.jpg",
+      "images": [
+        "/feed/media/instagram-dgscxzcjkuf.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-2.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-3.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-4.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-5.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-6.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-7.jpg",
+        "/feed/media/instagram-dgscxzcjkuf-8.jpg"
+      ],
+      "source": "manual"
+    },
+    {
       "platform": "facebook",
       "id": "facebook:122096671533567004",
       "url": "https://www.facebook.com/feathershot.xyz/posts/122096671533567004",
@@ -1206,6 +1422,30 @@
       "kind": "image",
       "text": "Deal weekend: found something good?\nScreenshot the shop, number your top picks, point at the price, and send it to whoever needs to decide. One image, no long message.\nWorks right in your browser: Chrome, Edge, Brave, Arc.\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
       "image": "/feed/media/facebook-122096671533567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgQwGyvh-n7",
+      "url": "https://www.instagram.com/p/DgQwGyvh-n7/",
+      "page": "/feed/instagram/DgQwGyvh-n7",
+      "date": "2026-11-27T22:27:35.000Z",
+      "title": "Black Friday price: €0",
+      "kind": "image",
+      "text": "Black Friday price: €0. Every day. 🖤\nNo coupon, no countdown, no catch: FeatherShot is free and open source. Screenshot, number the steps, point out what matters, share.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #blackfriday #screenshot #opensource #productivitytips #iphoneapps",
+      "image": "/feed/media/instagram-dgqwgyvh-n7.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgQv6GuhF4_",
+      "url": "https://www.instagram.com/reel/DgQv6GuhF4_/",
+      "page": "/feed/instagram/DgQv6GuhF4_",
+      "date": "2026-11-27T22:26:00.000Z",
+      "title": "Black Friday price: €0",
+      "kind": "reel",
+      "text": "Black Friday price: €0. Every day. 🖤 No coupon, no catch: FeatherShot is free and open source.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: link in bio 👆\n#feathershot #screenshot #productivitytips #opensource #blackfriday",
+      "image": "/feed/media/instagram-dgqv6guhf4_.jpg",
       "source": "manual"
     },
     {
@@ -1299,6 +1539,42 @@
       "url": "https://www.pinterest.com/pin/237142736626331372/",
       "page": "/feed/pinterest/237142736626331372",
       "image": "/feed/media/pinterest-237142736626331372.jpg"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgOTRe3uIqP",
+      "url": "https://www.instagram.com/reel/DgOTRe3uIqP/",
+      "page": "/feed/instagram/DgOTRe3uIqP",
+      "date": "2026-11-26T23:37:17.000Z",
+      "title": "It's official: FeatherShot is in the Chrome Web Store 🧩",
+      "kind": "reel",
+      "text": "It's official: FeatherShot is in the Chrome Web Store 🧩\nClick the toolbar icon, capture the tab, annotate it right in your browser. Works in Chrome, Edge, Brave and Arc.\nSearch \"FeatherShot\" in the Chrome Web Store.\n#feathershot #screenshot #opensource #productivity #iphoneapps #chromeextension",
+      "image": "/feed/media/instagram-dgotre3uiqp.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgOS_UMOkDO",
+      "url": "https://www.instagram.com/reel/DgOS_UMOkDO/",
+      "page": "/feed/instagram/DgOS_UMOkDO",
+      "date": "2026-11-26T23:34:55.000Z",
+      "title": "One tool, every screen 📱💻⌚",
+      "kind": "reel",
+      "text": "One tool, every screen 📱💻⌚\nTake a screenshot, number the steps, point out what matters, share. That's FeatherShot.\nFree on the App Store, Chrome Web Store, Snap Store and for Windows.\n👉 link in bio\n#feathershot #screenshot #opensource #productivity #iphoneapps #techtips",
+      "image": "/feed/media/instagram-dgos_umokdo.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "instagram",
+      "id": "instagram:DgOS4jsBwmg",
+      "url": "https://www.instagram.com/p/DgOS4jsBwmg/",
+      "page": "/feed/instagram/DgOS4jsBwmg",
+      "date": "2026-11-26T23:33:45.000Z",
+      "title": "Meet FeatherShot 🪶 Screenshot",
+      "kind": "image",
+      "text": "Meet FeatherShot 🪶 Screenshot. Annotate. Share.\nNumbered step arrows, callouts, a magnifier lens and Save & Copy in one tap.\nFree and open source on iPhone, iPhone Duo, iPad, Apple Watch, Mac, Windows, Linux, Android and Chrome. No account, no ads, no tracking.\n👉 feathershot.xyz (link in bio)\n#feathershot #screenshot #opensource #productivity #iphoneapps",
+      "image": "/feed/media/instagram-dgos4jsbwmg.jpg",
+      "source": "manual"
     },
     {
       "platform": "facebook",
