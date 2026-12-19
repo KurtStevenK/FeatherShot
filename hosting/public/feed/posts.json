@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:02:08.396Z",
+  "updated": "2026-12-19T12:33:13.628Z",
   "counts": {
     "youtube": 43,
     "facebook": 49,
@@ -269,9 +269,10 @@
       "kind": "release",
       "date": "2026-12-13T21:23:06Z",
       "title": "v1.3.52",
-      "text": "• Release workflow: fix the Android SDK setup, add an APK-for-a-tag workflow\n• Handoff for the Mac: test, build and submit iOS and macOS 1.3.51\n• Website: linktree page at feathershot.xyz/linktree\n• Firebase mirror: downloads on feathershot.web.app point at 1.3.51\n• Website: store badges, neon effects, season badges and Firebase deploy fix\n• CI: correct the…",
+      "text": "Added\n• Firefox and Microsoft Edge: the browser extension is built for both stores from the Chrome extension, as FeatherShot-Firefox-Extension.zip (Firefox 142 and later, desktop) and FeatherShot-Edge-Extension.zip in every release. The Firefox add-on is in review on addons.mozilla.org.\n• In the browser extension editor, the disabled Undo and Clear buttons say why in their tooltip (\"Nothing to undo\", \"No annotations to clear\").\n• Website in 44 languages: the home, linktree, press, privacy and support pages, with a language picker (flags, browser language, remembered choice, right-to-left for Arabic, Persian, Pashto and Yiddish). The translations are machine-made and await native review.\n• Store badges in the visitor's language where the stores publish one: the App Store and Mac App Store badges from Apple, and the Snap Store badge. The Chrome Web Store badge stays English.\n• The home page lists every platform: iPhone, iPhone Duo, iPad, Apple Watch, macOS, Windows, Linux, Android and Chrome.\n• Dashed Line in the feature list, next to Line.\n• Black Friday badge from Friday 27 November 2026, switching to Cyber Monday from Monday 30 November 2026, hidden from Tuesday 1 December 2026 (Vienna time).\n• Event badges on the home page and the linktree, one at a time: a public holiday of the visitor's country on its day (27 countries, names in the country's language), otherwise Black Friday and Cyber Monday. Black Friday runs Friday 27 to Sunday 29 November, Cyber Monday only on Monday…",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.52",
-      "tag": "v1.3.52"
+      "tag": "v1.3.52",
+      "page": "/feed/github/v1-3-52"
     },
     {
       "id": "youtube:9ZbCf2yGIIU",
@@ -1665,9 +1666,10 @@
       "kind": "release",
       "date": "2026-11-25T17:21:02Z",
       "title": "v1.3.51",
-      "text": "• Release 1.3.49–1.3.51: Android, MSI, Chrome editor, download safety, Dashed Line, new Text tool\n• Website: Chrome Web Store and Snap Store badges\n• Chrome extension: desktop editor layout, tools and shortcuts (1.3.49)\n• Windows: MSI package\n• Website: VirusTotal on every download, guide to verify downloads, build attestations\n• Chrome extension: drop the…",
+      "text": "Changed\n• Text tool, on every platform: a click starts an empty text right where you clicked, and while you type it looks exactly like the result (same font, size and color, no input box, only a thin dashed outline), so the text is no longer shown twice. Clicking somewhere else keeps the text and starts the next one in the same click. Enter or Esc finishes; empty texts are dropped. Click a text to edit it (the cursor goes to the end), drag it to move it from where you grabbed it. In the Windows, Linux, Chrome and Android editors Shift+Enter adds a line.\nFixed\n• macOS: a text could get lost. Undo removed the text still being typed, Esc did nothing, and switching tools or clicking beside the screenshot left the field open. Now switching tools, Save & Copy (⌘S, which also works while typing), Undo, Clear and clicks anywhere finish the text first.\n• Windows, Linux, Chrome and Android: clicking an existing text did not open it for editing (the click was taken as a drag).\n• Windows, Linux, Chrome and Android: Undo and Clear now turn on as soon as a text is added; Undo with an empty text box open only closes that box; Enter and Esc no longer end a text while an input method (Chinese, Japanese, …) is still composing.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.51",
-      "tag": "v1.3.51"
+      "tag": "v1.3.51",
+      "page": "/feed/github/v1-3-51"
     },
     {
       "id": "github:v1.3.48",
@@ -1675,9 +1677,10 @@
       "kind": "release",
       "date": "2026-11-21T18:21:04Z",
       "title": "v1.3.48",
-      "text": "• Snap Store: build a snap and upload it on release tags",
+      "text": "Added\n• Linux: FeatherShot is built as a snap and published to the Snap Store (snap install feathershot once Canonical has reviewed the store name). Snap installs update through the store; the update check suggests sudo snap refresh feathershot. The .snap file is also attached to each GitHub release.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.48",
-      "tag": "v1.3.48"
+      "tag": "v1.3.48",
+      "page": "/feed/github/v1-3-48"
     },
     {
       "id": "github:v1.3.47",
@@ -1685,8 +1688,10 @@
       "kind": "release",
       "date": "2026-11-07T18:10:57Z",
       "title": "v1.3.47",
+      "text": "Fixed\n• iPhone app on the foldable iPhone Duo: the editor's tool row no longer scrolls under the status bar beside the camera, so no tool sits under the clock. Found with Apple's app resizability skill (Xcode 27.2), whose other checks the app already passes.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.47",
-      "tag": "v1.3.47"
+      "tag": "v1.3.47",
+      "page": "/feed/github/v1-3-47"
     },
     {
       "id": "github:v1.3.46",
@@ -1694,9 +1699,10 @@
       "kind": "release",
       "date": "2026-11-05T13:58:22Z",
       "title": "v1.3.46",
-      "text": "• Override vulnerable minimatch in electron-builder's tooling",
+      "text": "Added\n• FeatherShot for iPhone (iOS 18 or later, in internal TestFlight testing, not yet on the App Store): the \"Annotate Screenshot\" shortcut takes a screenshot, lets you select an area, and opens a touch editor with the Mac tools; Save & Copy adds the result to Photos and the clipboard. A bundled \"FeatherShot Screenshot\" shortcut can be put on the Action Button from the first-launch guide. The iPhone and Mac apps share the same drawing code.\nSecurity\n• Windows and Linux build tooling: electron-builder's copies of minimatch (a moderate denial-of-service advisory, GHSA-g3hv-75wg-m249) are lifted to 11.0.4. The newest electron-builder still requires the affected versions, so an npm override replaces only those copies; the packaged app contains exactly the same files as before.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.46",
-      "tag": "v1.3.46"
+      "tag": "v1.3.46",
+      "page": "/feed/github/v1-3-46"
     },
     {
       "id": "github:v1.3.45",
@@ -1704,9 +1710,10 @@
       "kind": "release",
       "date": "2026-11-05T10:38:28Z",
       "title": "v1.3.45",
-      "text": "• Fix CI dependency audit: update electron and undici\n• ⚡ Bolt: Throttle selection overlay updates via requestAnimationFrame\n• 🎨 Palette: Disable empty Undo/Clear and confirm destructive clear in extension editor\n• 🛡️ Sentinel: Add timeout and body size limit to update check\n• 🛡️ Sentinel: add Content Security Policy to editor renderer",
+      "text": "Security\n• Windows and Linux: Electron updated to 44.10.1 and electron-builder to 26.18.1, which removes the vulnerable undici versions (several high-severity denial-of-service and TLS advisories) from the build. CI's dependency audit passes again.\n• Windows and Linux: the update check gives up after 10 seconds and rejects a response larger than 1 MB, so a slow or oversized answer from the GitHub API can no longer hang the check or use unbounded memory.\n• Windows and Linux editor: the editor page sets a Content Security Policy that only allows the app's own scripts and data: images.\nChanged\n• Chrome extension: the area selector updates the selection box once per animation frame instead of on every mouse event, so dragging stays smooth with high-polling-rate mice.\nFixed\n• Chrome extension editor: Undo and Clear are disabled when there is nothing to undo or clear, including after adding or removing a text label, and Clear asks for confirmation before deleting all annotations.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.45",
-      "tag": "v1.3.45"
+      "tag": "v1.3.45",
+      "page": "/feed/github/v1-3-45"
     },
     {
       "id": "github:v1.3.44",
@@ -1714,8 +1721,10 @@
       "kind": "release",
       "date": "2026-10-23T09:17:17Z",
       "title": "v1.3.44",
+      "text": "Changed\n• macOS, Windows and Linux editor: redesigned in the website's look — deep navy bars, grouped tool palette with the blue → cyan selection, color swatches with a custom color, and Save & Copy as the gradient primary button with its shortcut.\n• The screenshot opens at its original size (1:1, one screenshot pixel per screen pixel) and is shrunk to fit only when it is bigger than the window. The bottom bar has zoom out, zoom level (menu on macOS), zoom in, Fit and 1:1; ⌘/Ctrl + +, -, 0 (original size) and 9 (fit) and trackpad pinch / Ctrl+wheel zoom too. Exports stay 1:1 at any zoom.\nFixed\n• Small screenshots no longer open a window too narrow for the toolbar: the editor window is sized for the screenshot plus its bars and never gets narrower than every control needs, so Save & Copy is always visible without resizing.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.44",
-      "tag": "v1.3.44"
+      "tag": "v1.3.44",
+      "page": "/feed/github/v1-3-44"
     },
     {
       "id": "github:v1.3.43",
@@ -1723,8 +1732,10 @@
       "kind": "release",
       "date": "2026-10-18T23:49:02Z",
       "title": "v1.3.43",
+      "text": "Fixed\n• Windows: the area selection never ended — In v1.3.42 the overlay could be dragged, but releasing the mouse did nothing and the overlay stayed. The release depended on the overlay's canvas receiving pointerup under pointer capture, which Windows does not always deliver, and on the overlay then sending a separate \"done\" message. The main process now finishes the selection itself from the release it already receives from the overlays, exactly once however many displays there are. The overlay reports the release from pointerup, from a document-level mouseup, or from the first pointer move that arrives with no button pressed, so a lost pointer capture no longer leaves the selection open. pointercancel, lostpointercapture, a failed setPointerCapture and a window blur during a drag are written to the log, together with every selection start and end and which path reported the release.\n• Multi-monitor duplicate finishes — Every overlay used to send its own \"done\" message on release, so a selection on a three-monitor setup finished three times: v1.3.41 and earlier then captured and opened the editor repeatedly, and v1.3.42 would have shown error dialogs after the first. One release now ends the selection once.\nChanged\n• Selection smoke test — Drives the overlay with real mouse input events (press, drag, release through the canvas's pointer handlers and pointer capture) instead of injected IPC messages, so CI on Windows and Linux checks the pointer path itself.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.43",
-      "tag": "v1.3.43"
+      "tag": "v1.3.43",
+      "page": "/feed/github/v1-3-43"
     },
     {
       "id": "github:v1.3.42",
@@ -1732,8 +1743,10 @@
       "kind": "release",
       "date": "2026-10-18T14:12:57Z",
       "title": "v1.3.42",
+      "text": "Fixed\n• Windows & Linux: editor not opening after a selection — The screen was captured only after the selection overlay closed, 150 ms later. That raced the overlay windows being destroyed: on Windows the capture could come back empty, include the dimmed overlay, or never resolve, and then nothing happened. Every display is now captured before the overlay opens, and the selection is cropped from those frozen images. No capture runs after the selection, so the editor opens whenever the overlay could. A capture that does not answer within 15 s is reported as an error instead of hanging. One desktopCapturer call is made per distinct physical display size, so same-size monitors share a call and every display stays 1:1.\n• Selection overlay — The overlay shows the frozen capture of its display, dimmed, with the selection undimmed, instead of a transparent window over the live desktop. It is an opaque window now, so it no longer depends on Windows handling transparent, frameless, always-on-top windows; what you see is exactly what is cropped.\n• Save & Copy never fails silently — When the main process reports a failure, the editor's toolbar shows the reason next to the buttons (in addition to the dialog), and the button is usable again. The result of the IPC call now carries the error text.\n• Editor page load failures — If the editor page cannot load, an error dialog says so instead of the window never showing.\nAdded\n• Log file — The app writes feathershot.log to its user data…",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.42",
-      "tag": "v1.3.42"
+      "tag": "v1.3.42",
+      "page": "/feed/github/v1-3-42"
     },
     {
       "id": "github:v1.3.41",
@@ -1741,8 +1754,10 @@
       "kind": "release",
       "date": "2026-10-15T21:56:38Z",
       "title": "v1.3.41",
+      "text": "Fixed\n• Windows selection overlay — The overlay is pinned to the full display bounds and raised above the taskbar, so the taskbar can be part of a selection.\n• Silent capture failures — When the screen capture after a selection fails or comes back empty, an error dialog shows the reason, the selection and the display layout instead of the editor silently not opening.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.41",
-      "tag": "v1.3.41"
+      "tag": "v1.3.41",
+      "page": "/feed/github/v1-3-41"
     },
     {
       "id": "github:v1.3.40",
@@ -1750,8 +1765,10 @@
       "kind": "release",
       "date": "2026-10-15T00:47:31Z",
       "title": "v1.3.40",
+      "text": "Fixed\n• CI workflow permissions — ci.yml now declares contents: read for its GITHUB_TOKEN, so the workflow no longer runs with default token permissions. This clears the five open code-scanning alerts for missing workflow permissions.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.40",
-      "tag": "v1.3.40"
+      "tag": "v1.3.40",
+      "page": "/feed/github/v1-3-40"
     },
     {
       "id": "github:v1.3.39",
@@ -1759,8 +1776,10 @@
       "kind": "release",
       "date": "2026-10-15T00:02:07Z",
       "title": "v1.3.39",
+      "text": "Changed\n• Chrome extension editor accessibility — Toolbar buttons have accessible names and a pressed state that follows the active tool, the width and zoom slider announces what it controls, and keyboard focus shows a visible outline.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.39",
-      "tag": "v1.3.39"
+      "tag": "v1.3.39",
+      "page": "/feed/github/v1-3-39"
     },
     {
       "id": "github:v1.3.38",
@@ -1768,9 +1787,10 @@
       "kind": "release",
       "date": "2026-10-14T23:45:31Z",
       "title": "v1.3.38",
-      "text": "• ⚡ Bolt: cache canvas bounding rect in Chrome extension editor to prevent layout thrashing\n• 🎨 Palette: Improve accessibility and focus indicators in Chrome Extension editor",
+      "text": "Fixed\n• Chrome extension editor — The canvas position is read once on mouse down instead of on every mouse move, which removes forced layout work while drawing.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.38",
-      "tag": "v1.3.38"
+      "tag": "v1.3.38",
+      "page": "/feed/github/v1-3-38"
     },
     {
       "id": "github:v1.3.37",
@@ -1778,8 +1798,10 @@
       "kind": "release",
       "date": "2026-10-14T22:53:32Z",
       "title": "v1.3.37",
+      "text": "Fixed\n• VirusTotal detections on the Windows and Linux downloads — In v1.3.36, 2 of 62 engines flagged the Windows installer, the portable .exe, the .deb and the .pacman: ESET-NOD32 (\"MSIL/CaptureScreen.A potentially unsafe application\") and DrWeb (\"Trojan.ScreenShot.35\"). The flagged code came from screenshot-desktop, a dependency the Electron app never used, since capture goes through Electron's desktopCapturer. electron-builder still packed it into every Windows and Linux build, including its Windows helper screenCapture_1.3.2.bat, a batch file that compiles a C# screen-capture program when run. The dependency is removed, so no package contains the script and app.asar drops from 406 to 321 files. Capture works as before.\nAdded\n• Runtime dependency check — electron-app/test/check-dependencies.js fails CI when no packaged file requires a runtime dependency, or when the production dependency tree contains .bat, .cmd, .ps1, .vbs or .exe files.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.37",
-      "tag": "v1.3.37"
+      "tag": "v1.3.37",
+      "page": "/feed/github/v1-3-37"
     },
     {
       "id": "github:v1.3.36",
@@ -1787,8 +1809,10 @@
       "kind": "release",
       "date": "2026-10-14T19:09:15Z",
       "title": "v1.3.36",
+      "text": "Added\n• VirusTotal scans — After every tagged release, the new VirusTotal workflow downloads the release's installers, the portable .exe and the Chrome extension, uploads them to VirusTotal, and appends a table to the release notes with each file's detection counts and a link to its full report. Files are uploaded first and then polled together, so the scan finishes in one queue wait instead of one per file. Files still queued after 45 minutes are listed as pending with their report link. The scan runs after Build & Release, so it does not hold up Homebrew, APT, Arch, Chocolatey or in-app updates. Run it from the Actions tab to scan an older release, or locally with npm run scan:virustotal (key in .env.local).\n• SECURITY.md — Secrets inventory, VirusTotal, repository protection and how to report vulnerabilities. .env.example is now committed.\nChanged\n• Repository protection — main no longer accepts force pushes or deletion, and pull requests need the CI checks to pass before they merge. Secret scanning with push protection, Dependabot alerts and security updates, and private vulnerability reporting are on.\n• scripts/push-distribution-secrets-to-github.sh also uploads VIRUSTOTAL_API_KEY, falling back to cursor-auto-runner's .env.local.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.36",
-      "tag": "v1.3.36"
+      "tag": "v1.3.36",
+      "page": "/feed/github/v1-3-36"
     },
     {
       "id": "github:v1.3.35",
@@ -1796,8 +1820,10 @@
       "kind": "release",
       "date": "2026-10-14T11:15:00Z",
       "title": "v1.3.35",
+      "text": "Fixed\n• Windows & Linux text annotations — The editor's tool shortcuts also fired inside the text box, so typing a, r, l, m, a digit, -, = or + switched tools and ended the text: typing \"Hallo\" kept \"H\" and picked the Arrow tool. Ctrl+Z removed the annotation being typed while its text box stayed open. While a text annotation is being edited, its keys now go to the text box, and Ctrl+Z is the text box's own undo. Ctrl+S still commits the text and saves, as on macOS.\nAdded\n• Text shortcuts smoke test — electron-app/test/text-shortcuts-smoke.js types tool keys into a text annotation in real Electron, then checks that they stayed text and that the shortcuts work again afterwards. CI runs it on Windows and Linux.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.35",
-      "tag": "v1.3.35"
+      "tag": "v1.3.35",
+      "page": "/feed/github/v1-3-35"
     },
     {
       "id": "github:v1.3.34",
@@ -1805,8 +1831,10 @@
       "kind": "release",
       "date": "2026-10-14T10:57:05Z",
       "title": "v1.3.34",
+      "text": "Added\n• macOS editor keyboard shortcuts — The toolbar tooltips named a key for every tool, but the macOS editor had no key handling. It now uses the Windows/Linux keys: 1–8 for the first eight tools, - and = for the Exclamation Arrow and Rectangle, T for Text, 9 and 0 for the ABC tools, M for the Magnifier, plus the aliases a, r, l, _ and +. ⌘Z undoes the last annotation and ⌘S runs Save & Copy. Keys follow the keyboard layout, so on a German keyboard = is ⇧0. ⌥ and ⌃ combinations are left alone, and a tool key pressed during a drag is ignored. The Undo and Save & Copy tooltips show their shortcuts, and a unit test compares the mapping with the Electron editor's keydown handler.\nChanged\n• Text annotations on macOS — A new or reopened text annotation gets keyboard focus with its text selected, so you can type right away instead of clicking into the field first. While the field is open, typed keys go into the text and never switch tools. Only ⌘S still works there, because it commits the text before saving. Return, Tab or a click on the canvas finishes the text, as on Windows and Linux.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.34",
-      "tag": "v1.3.34"
+      "tag": "v1.3.34",
+      "page": "/feed/github/v1-3-34"
     },
     {
       "id": "github:v1.3.33",
@@ -1814,8 +1842,10 @@
       "kind": "release",
       "date": "2026-10-14T10:45:16Z",
       "title": "v1.3.33",
+      "text": "Fixed\n• Windows in-app updates — Check for Updates… never installed an update. electron-updater first downloads latest.yml from the latest GitHub release, and the release workflow never uploaded it, so the check failed and the app opened the download page instead. Windows installs stayed on old versions, including v1.3.26 and earlier, where Save & Copy does not work on Electron 44. Releases now include latest.yml and the installer's .blockmap, so installs from v1.3.16 on update in the app.\n• Release asset names — GitHub rewrites parentheses in uploaded file names (FeatherShot-Setup-1.3.31-(Windows).exe became FeatherShot-Setup-1.3.31-.Windows.exe), so latest.yml would still have named a file that does not exist. The assets are now FeatherShot-Setup-<version-Windows.exe, FeatherShot-<version-Windows-Portable.exe, FeatherShot-<version-macOS.dmg, FeatherShot-<version-Debian.deb, FeatherShot-<version-Ubuntu.AppImage and FeatherShot-<version-Arch.pacman.\n• Chocolatey — The package downloaded FeatherShot-Setup-<version-%28Windows%29.exe, which GitHub answers with 404. It now uses the installer's asset name, and the Homebrew cask uses the DMG name directly instead of rewriting it.\nChanged\n• Portable Windows build — Check for Updates… opens the download page, because electron-updater updates through the NSIS installer and would install a second copy. A failed update download now shows an error with Open Download Page instead of failing silently.\nAdded\n•…",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.33",
-      "tag": "v1.3.33"
+      "tag": "v1.3.33",
+      "page": "/feed/github/v1-3-33"
     },
     {
       "id": "github:v1.3.32",
@@ -1823,8 +1853,10 @@
       "kind": "release",
       "date": "2026-10-14T10:30:09Z",
       "title": "v1.3.32",
+      "text": "Changed\n• Mac App Store & TestFlight updates — App Store and TestFlight installs no longer show Check for Updates… in the menu bar menu. Apple delivers their updates, App Review guideline 2.4.5 allows no other update mechanism, and the GitHub DMG the item pointed to would have replaced the store install. The menu still shows Version x.y.z, and the Developer ID DMG and Homebrew builds keep the GitHub update check.\nAdded\n• Store build detection — UpdateChecker.isAppStoreBuild looks for a receipt in Contents/_MASReceipt (App Store, TestFlight) and for the App Sandbox, which every Mac App Store build has, so App Review does not see the GitHub check even without a receipt. Unit tests cover the receipt and sandbox cases.\n• --smoke-test lists the menu bar menu items in its output.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.32",
-      "tag": "v1.3.32"
+      "tag": "v1.3.32",
+      "page": "/feed/github/v1-3-32"
     },
     {
       "id": "github:v1.3.31",
@@ -1832,8 +1864,10 @@
       "kind": "release",
       "date": "2026-10-14T09:53:41Z",
       "title": "v1.3.31",
+      "text": "Fixed\n• Windows & Linux Save & Copy — Up to v1.3.26 the editor called clipboard.writeImage in the renderer, which Electron 44 no longer provides there (renderer clipboard is undefined), so the click threw before anything was written. v1.3.27 moved the copy to the main process but still wrote the file only after the clipboard succeeded. The PNG is now saved to Downloads and copied to the clipboard as independent steps. A busy clipboard times out after 5 s instead of blocking the save, a failed save offers Save As…, and the editor stays open on any failure.\n• File names — Local time in the same FeatherShot_YYYY-MM-DD_HH-mm-ss.png pattern as macOS (was UTC), with -2, -3, … instead of overwriting a capture from the same second.\nAdded\n• electron-app/save-and-copy.js with Node checks in npm run verify (scripts/verify-electron-save.mjs), including a guard that every module main.js requires is in electron-builder's files list.\n• Real-Electron smoke test — electron-app/test/save-smoke.js opens the editor, clicks Save & Copy, and checks Downloads and the clipboard. CI runs it on Windows and Linux.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.31",
-      "tag": "v1.3.31"
+      "tag": "v1.3.31",
+      "page": "/feed/github/v1-3-31"
     },
     {
       "id": "github:v1.3.30",
@@ -1841,8 +1875,10 @@
       "kind": "release",
       "date": "2026-10-14T09:49:44Z",
       "title": "v1.3.30",
+      "text": "Fixed\n• macOS Save & Copy — Saving and copying no longer depend on each other: a failed Downloads write still copies the image, and the editor stays open with a Save As… option instead of failing silently. The sandboxed 1.3.25 TestFlight build could not write to Downloads at all because it lacked the Downloads entitlement (added in 1.3.28).\n• Clipboard — The annotated image goes on the clipboard as PNG and TIFF, so browsers, chat apps, and older Cocoa apps all paste it.\n• Export resolution — The render scale comes from the captured image instead of the main screen, so a Retina capture keeps full resolution when the main display is not Retina. Window captures keep their transparent shadow.\n• Several editors — Save & Copy closes its own editor window, not the most recently opened one, and each open editor stays alive.\n• File names — Same-second captures get -2, -3, … instead of overwriting each other; timestamps use fixed digits regardless of locale.\nAdded\n• NSDownloadsFolderUsageDescription in the app's Info.plist for the macOS Downloads privacy prompt.\n• ScreenshotExport unit tests (file naming, save/copy independence, PNG + TIFF clipboard, capture-resolution rendering).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.30",
-      "tag": "v1.3.30"
+      "tag": "v1.3.30",
+      "page": "/feed/github/v1-3-30"
     },
     {
       "id": "github:v1.3.29",
@@ -1850,8 +1886,10 @@
       "kind": "release",
       "date": "2026-10-14T09:37:31Z",
       "title": "v1.3.29",
+      "text": "Fixed\n• macOS launch — v1.3.27 and v1.3.28 started without a menu bar icon. AppKit's default @main entry point only creates the app delegate from a main nib, so applicationDidFinishLaunching never ran. AppDelegate.main() now installs the delegate itself. There is no SwiftUI scene, so no empty \"FeatherShot\" or Settings window opens at launch (the window seen in the 1.3.25 TestFlight build).\nAdded\n• Launch smoke test — FeatherShot --smoke-test exits 0 only when the menu bar item exists and no window is open. CI and the release workflow run it against the release binary.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.29",
-      "tag": "v1.3.29"
+      "tag": "v1.3.29",
+      "page": "/feed/github/v1-3-29"
     },
     {
       "id": "github:v1.3.28",
@@ -1859,8 +1897,10 @@
       "kind": "release",
       "date": "2026-10-12T23:30:29Z",
       "title": "v1.3.28",
+      "text": "Fixed\n• macOS Save & Copy — Write the PNG to Downloads before the editor closes. The previous path encoded ImageRenderer's NSImage after the window closed, when tiffRepresentation was already nil, so the clipboard could update and no file appeared.\n• Mac App Store sandbox — com.apple.security.files.downloads.read-write so a sandboxed build can save into Downloads.\nChanged\n• macOS capture — screencapture waits off the main thread so the menu bar stays responsive while you select an area.\n• Electron editor — Multi-monitor composites skip a second PNG encode, and dragging a text annotation redraws at most once per frame.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.28",
-      "tag": "v1.3.28"
+      "tag": "v1.3.28",
+      "page": "/feed/github/v1-3-28"
     },
     {
       "id": "github:v1.3.27",
@@ -1868,8 +1908,10 @@
       "kind": "release",
       "date": "2026-10-12T23:18:28Z",
       "title": "v1.3.27",
+      "text": "Fixed\n• macOS launch — Drop the SwiftUI WindowGroup / Settings placeholder; @main AppDelegate starts via AppKit only so no empty FeatherShot window appears at launch.\n• Windows & Linux Save & Copy — Export runs in the main process with Electron 44 clipboard.write and app.getPath('downloads'); errors show a dialog instead of failing silently in the renderer.\nChanged\n• Firebase release upload — upload-releases.sh falls back to upload_object.py when gcloud storage cp fails.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.27",
-      "tag": "v1.3.27"
+      "tag": "v1.3.27",
+      "page": "/feed/github/v1-3-27"
     },
     {
       "id": "github:v1.3.26",
@@ -1877,8 +1919,10 @@
       "kind": "release",
       "date": "2026-10-11T18:51:58Z",
       "title": "v1.3.26",
+      "text": "Added\n• Firebase website — Project feathershot on Firebase Hosting with landing page, privacy policy, and press / marketing kit; source in hosting/public.\n• Release mirror — Tag builds upload binaries to Firebase Storage and refresh releases/latest.json via packaging/firebase/upload-releases.sh (GitHub Releases and package managers unchanged).\n• Mac App Store / TestFlight — packaging/mac/build_appstore.sh builds a sandboxed App Store .pkg; FeatherShot-AppStore.entitlements and upload steps in packaging/mac/APP-STORE.md.\nChanged\n• Canonical website — README and GitHub Pages docs/ redirect to https://feathershot.web.app/; legacy kurtstevenk.github.io/FeatherShot/ redirects.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.26",
-      "tag": "v1.3.26"
+      "tag": "v1.3.26",
+      "page": "/feed/github/v1-3-26"
     },
     {
       "id": "github:v1.3.25",
@@ -1886,9 +1930,10 @@
       "kind": "release",
       "date": "2026-10-11T13:55:24Z",
       "title": "v1.3.25",
-      "text": "• 🛡️ Sentinel: [security improvement] Block webview attachment in Electron main process\n• ⚡ Bolt: throttle chrome extension canvas render calls with rAF\n• 🎨 Palette: Improve accessibility for editor controls and dynamic slider context",
+      "text": "Security\n• Electron — Block <webview attachment in the main process (will-attach-webview) to prevent renderer privilege escalation.\nChanged\n• Chrome extension editor — Throttle canvas render() during pointer move with requestAnimationFrame to cut redundant redraws on high-polling mice.\nFixed\n• Editor accessibility — Explicit aria-label on color picker, line-width slider, and text input; aria-hidden on the redundant width readout; slider title / aria-label switch between Line Width and Zoom Level when toggling the magnifier (Electron and shared editor markup).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.25",
-      "tag": "v1.3.25"
+      "tag": "v1.3.25",
+      "page": "/feed/github/v1-3-25"
     },
     {
       "id": "github:v1.3.24",
@@ -1896,8 +1941,10 @@
       "kind": "release",
       "date": "2026-10-11T12:59:21Z",
       "title": "v1.3.24",
+      "text": "Fixed\n• Windows multi-monitor capture — Capture only displays under the selection at each display’s native thumbnail size (no more upscaling smaller monitors to the largest display’s box). Crop uses bitmap size ÷ DIP bounds so selections on a 1920×1200 side monitor are 1:1.\n• Windows overlay coordinates — Selection windows use per-display bounds without setFullScreen on Windows so pointer coordinates match screen bounds.\n• Editor viewport — Canvas fits inside the window (max-width / max-height) while saved PNGs stay full resolution.\nChanged\n• Electron capture flow — Overlays open immediately; screen capture runs after the drag completes (electron-app/capture.js, electron-app/capture-utils.js).\nAdded\n• scripts/verify-capture-crop.mjs — Regression tests for three-monitor crop math (1920×1200 + 2560×1440 + 1080×2560).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.24",
-      "tag": "v1.3.24"
+      "tag": "v1.3.24",
+      "page": "/feed/github/v1-3-24"
     },
     {
       "id": "github:v1.3.23",
@@ -1905,8 +1952,10 @@
       "kind": "release",
       "date": "2026-10-11T12:31:33Z",
       "title": "v1.3.23",
+      "text": "Fixed\n• Windows / Linux Electron selection overlay — Restored require('electron') IPC in the selection renderer (broken since v1.3.9 when window.electronAPI was used without a preload). Area drag, Escape, and tray Quit work again.\n• Windows multiple processes — Second launch no longer starts another tray instance; second-instance focuses the existing app.\n• Selection escape hatch — Global Escape in the main process cancels the overlay if the renderer fails.\nAdded\n• scripts/verify-electron-ipc.mjs — Fails CI when selection overlay expects electronAPI without a wired preload.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.23",
-      "tag": "v1.3.23"
+      "tag": "v1.3.23",
+      "page": "/feed/github/v1-3-23"
     },
     {
       "id": "github:v1.3.22",
@@ -1914,8 +1963,10 @@
       "kind": "release",
       "date": "2026-10-04T22:04:40Z",
       "title": "v1.3.22",
+      "text": "Fixed\n• Arch repo database — Use feathershot.db.tar.zst with repo-add (current pacman format) and sign the .tar.zst indexes.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.22",
-      "tag": "v1.3.22"
+      "tag": "v1.3.22",
+      "page": "/feed/github/v1-3-22"
     },
     {
       "id": "github:v1.3.21",
@@ -1923,8 +1974,10 @@
       "kind": "release",
       "date": "2026-10-04T21:57:23Z",
       "title": "v1.3.21",
+      "text": "Fixed\n• Arch publish CI — Pass PACMAN_PKG into the Arch Docker container so publish.sh receives the package path.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.21",
-      "tag": "v1.3.21"
+      "tag": "v1.3.21",
+      "page": "/feed/github/v1-3-21"
     },
     {
       "id": "github:v1.3.20",
@@ -1932,8 +1985,10 @@
       "kind": "release",
       "date": "2026-10-04T21:49:41Z",
       "title": "v1.3.20",
+      "text": "Fixed\n• Arch publish CI — Quote pacman package paths containing (Arch) when running publish.sh inside Docker.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.20",
-      "tag": "v1.3.20"
+      "tag": "v1.3.20",
+      "page": "/feed/github/v1-3-20"
     },
     {
       "id": "github:v1.3.19",
@@ -1941,8 +1996,10 @@
       "kind": "release",
       "date": "2026-10-04T21:42:28Z",
       "title": "v1.3.19",
+      "text": "Fixed\n• Arch pacman publish — CI uploads and publishes .pacman artifacts from electron-builder (not .pkg.tar.zst), so KurtStevenK/arch gets a signed feathershot.db on release.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.19",
-      "tag": "v1.3.19"
+      "tag": "v1.3.19",
+      "page": "/feed/github/v1-3-19"
     },
     {
       "id": "github:v1.3.18",
@@ -1950,8 +2007,10 @@
       "kind": "release",
       "date": "2026-10-04T21:35:57Z",
       "title": "v1.3.18",
+      "text": "Fixed\n• Linux release CI — Install libarchive-tools and rpm so electron-builder can produce .deb and Arch .pkg.tar.zst packages; APT/Arch publish steps skip with a warning instead of failing the whole release when an artifact is missing.\nChanged\n• Electron (Linux) — “Check for Updates” shows pacman -Sy feathershot on Arch and apt upgrade hints on Debian/Ubuntu.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.18",
-      "tag": "v1.3.18"
+      "tag": "v1.3.18",
+      "page": "/feed/github/v1-3-18"
     },
     {
       "id": "github:v1.3.17",
@@ -1959,8 +2018,10 @@
       "kind": "release",
       "date": "2026-10-04T21:30:46Z",
       "title": "v1.3.17",
+      "text": "Added\n• Arch Linux (pacman) — pacman -S feathershot from KurtStevenK/arch (gh-pages); electron-builder .pkg.tar.zst on release; see packaging/arch/README.md.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.17",
-      "tag": "v1.3.17"
+      "tag": "v1.3.17",
+      "page": "/feed/github/v1-3-17"
     },
     {
       "id": "github:v1.3.16",
@@ -1968,8 +2029,10 @@
       "kind": "release",
       "date": "2026-10-04T20:36:45Z",
       "title": "v1.3.16",
+      "text": "Added\n• Tray / menu-bar updates — Context menu shows Version x.y.z and Check for Updates… on macOS (GitHub Releases) and Windows/Linux Electron (electron-updater on Windows; apt instructions on Linux .deb).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.16",
-      "tag": "v1.3.16"
+      "tag": "v1.3.16",
+      "page": "/feed/github/v1-3-16"
     },
     {
       "id": "github:v1.3.12",
@@ -1977,9 +2040,10 @@
       "kind": "release",
       "date": "2026-10-04T19:55:25Z",
       "title": "v1.3.12",
-      "text": "• Merge Jules PRs #1–#26 (sequential integration)\nNew Contributors\n• @KurtStevenK made their first contribution",
+      "text": "Fixed\n• macOS notarization on GitHub Releases — Correct APPLE_ID email in GitHub Actions; v1.3.12 DMG is notarized (status: Accepted), stapled, and opens without Gatekeeper “unidentified developer” workarounds. Prefer this release over v1.3.9–v1.3.11 for macOS downloads.\nChanged\n• Version strings in manifests, extension, Electron, and docs aligned with 1.3.12.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.12",
-      "tag": "v1.3.12"
+      "tag": "v1.3.12",
+      "page": "/feed/github/v1-3-12"
     },
     {
       "id": "github:v1.3.11",
@@ -1987,9 +2051,10 @@
       "kind": "release",
       "date": "2026-10-04T19:45:23Z",
       "title": "v1.3.11",
-      "text": "• Merge Jules PRs #1–#26 (sequential integration)\nNew Contributors\n• @KurtStevenK made their first contribution",
+      "text": "Changed\n• Release retry — Re-synced APPLE_ID / APPLE_APP_SPECIFIC_PASSWORD via scripts/resync-apple-notarization-secrets.sh while fixing notarization (notarytool 401 / wrong Apple ID).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.11",
-      "tag": "v1.3.11"
+      "tag": "v1.3.11",
+      "page": "/feed/github/v1-3-11"
     },
     {
       "id": "github:v1.3.10",
@@ -1997,9 +2062,10 @@
       "kind": "release",
       "date": "2026-10-04T19:31:45Z",
       "title": "v1.3.10",
-      "text": "• Merge Jules PRs #1–#26 (sequential integration)\nNew Contributors\n• @KurtStevenK made their first contribution",
+      "text": "Changed\n• Release retry — Refreshed CSC_LINK / CSC_KEY_PASSWORD (matching cursor-auto-runner); tagged build still shipped a Developer ID–signed DMG when notarization failed.\nFixed\n• scripts/push-apple-signing-to-github.sh — Write secrets without trailing newlines.\n• build_release.sh — Do not abort the release when notarization fails; signed DMG still uploads.\n• Release workflow — notarytool preflight warns on bad credentials instead of failing the macOS job.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.10",
-      "tag": "v1.3.10"
+      "tag": "v1.3.10",
+      "page": "/feed/github/v1-3-10"
     },
     {
       "id": "github:v1.3.9",
@@ -2007,9 +2073,10 @@
       "kind": "release",
       "date": "2026-10-04T19:25:49Z",
       "title": "v1.3.9",
-      "text": "• Merge Jules PRs #1–#26 (sequential integration)\nNew Contributors\n• @KurtStevenK made their first contribution\n• Merge Jules PRs #1–#26 (sequential integration)\nNew Contributors\n• @KurtStevenK made their first contribution",
+      "text": "Changed\n• Bundle ID — Native macOS and Electron use xyz.kainzmayer.feathershot (reverse-DNS for kainzmayer.xyz), replacing com.kainzmayer.feathershot.v4 / com.kainzmayer.feathershot.\nAdded\n• Signed macOS DMG on GitHub Releases — Tagged builds use Developer ID Application, hardened runtime, notarytool, and stapling. First notarized public DMG: v1.3.12 (earlier tags v1.3.9–v1.3.11 were signed only).\n• packaging/mac/ — Entitlements, signing README, and Mac App Store prep doc (APP-STORE.md).\n• scripts/push-apple-signing-to-github.sh — Upload CSC_ and Apple notarization secrets to GitHub Actions.\nChanged\n• build_release.sh — Resolves Developer ID from the keychain (ad-hoc - fallback for local dev); version from FEATHERSHOT_VERSION; notarizes DMG when Apple env vars are set.\n• Release workflow — Imports signing certificate, preflights notarytool, verifies codesign / stapler / spctl on tag builds.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.9",
-      "tag": "v1.3.9"
+      "tag": "v1.3.9",
+      "page": "/feed/github/v1-3-9"
     },
     {
       "id": "github:v1.3.0",
@@ -2017,8 +2084,10 @@
       "kind": "release",
       "date": "2026-10-04T19:15:35Z",
       "title": "v1.3.0",
+      "text": "Added\n• Swift unit tests — FeatherShotTests target in Package.swift; swift test runs in CI and before macOS release builds.\n• CI workflow (.github/workflows/ci.yml) — macOS swift build / swift test, shared letterLabel verification, Electron dependency audit, Chrome extension validation on push and pull requests.\n• Shared ABC label helper — shared/letterLabel.js and shared/letterLabel.cases.json; synced to Chrome and Electron via npm run sync:shared.\n• Repo verification scripts — scripts/sync-shared.mjs, scripts/verify-letter-label.mjs, scripts/validate-chrome-extension.mjs; root npm run verify runs sync, cross-platform label checks, and extension manifest/file validation.\n• Chrome extension packaging checks — Release workflow runs sync and validation before zipping the extension.\nChanged\n• Electron — Upgraded to 44.5.1 and electron-builder to 26.15.3 (npm audit clean).\n• Electron / Chrome — letterLabel removed from duplicated inline code; Electron loads electron-app/shared/letterLabel.js, Chrome loads letterLabel.js before editor.js.\n• Swift tests — ABC labels validated against shared/letterLabel.cases.json (same vectors as JavaScript).\n• README — Documents swift test, npm run verify, and shared/ layout.\n• Project rules — docs/project-conventions.md documents shared letterLabel workflow.\nFixed\n• macOS screen capture — screencapture no longer blocks a Swift concurrency thread (waitUntilExit replaced with async process completion).\n• macOS polish — Removed debug logging from…",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.3.0",
-      "tag": "v1.3.0"
+      "tag": "v1.3.0",
+      "page": "/feed/github/v1-3-0"
     },
     {
       "id": "github:v1.2.2",
@@ -2026,8 +2095,10 @@
       "kind": "release",
       "date": "2026-04-07T22:06:34Z",
       "title": "v1.2.2",
+      "text": "Fixed\n• Editor reliably opens after selection — Eliminated all async capture timing issues by pre-capturing displays BEFORE showing overlays. Selection crops synchronously from stored captures. Editor uses simple did-finish-load + webContents.send (no handleOnce, no invoke, zero race conditions).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.2.2",
-      "tag": "v1.2.2"
+      "tag": "v1.2.2",
+      "page": "/feed/github/v1-2-2"
     },
     {
       "id": "github:v1.2.1",
@@ -2035,8 +2106,10 @@
       "kind": "release",
       "date": "2026-04-07T21:57:39Z",
       "title": "v1.2.1",
+      "text": "Fixed\n• Editor now opens after selection — Three fixes: (1) removeHandler before handleOnce clears stale handlers from failed previous attempts, (2) closeAndWait exits fullscreen before closing and has a 2-second timeout fallback, (3) did-finish-load backup trigger ensures the editor shows even if ready-to-show doesn't fire.\n• macOS .dmg missing from release — Fixed CI glob pattern to match new FeatherShot--(macOS).dmg filename.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.2.1",
-      "tag": "v1.2.1"
+      "tag": "v1.2.1",
+      "page": "/feed/github/v1-2-1"
     },
     {
       "id": "github:v1.2.0",
@@ -2044,8 +2117,10 @@
       "kind": "release",
       "date": "2026-04-07T21:42:07Z",
       "title": "v1.2.0",
+      "text": "Fixed\n• Multi-monitor selection overhauled — Transparent overlays with setFullScreen(true) for guaranteed full-screen coverage on all monitors (no DPI sizing issues). No pre-capture (instant open, no double taskbar). Capture happens AFTER selection.\n• Cross-monitor selection — When selection spans multiple displays, each display's portion is captured individually and composited in the editor. All content from all covered monitors is visible.\n• Editor opens after selection — Fixed missing show() call.\n• HiDPI rendering — Canvas uses devicePixelRatio for sharp text and selection borders.\nChanged\n• Release filenames include OS — (Windows), (Windows Setup), (Debian), (Ubuntu), (macOS).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.2.0",
-      "tag": "v1.2.0"
+      "tag": "v1.2.0",
+      "page": "/feed/github/v1-2-0"
     },
     {
       "id": "github:v1.1.9",
@@ -2053,8 +2128,10 @@
       "kind": "release",
       "date": "2026-04-07T21:23:48Z",
       "title": "v1.1.9",
+      "text": "Fixed\n• Opaque selection overlays — Replaced transparent: true (caused white/broken rendering on Windows) with opaque windows showing per-display screenshots dimmed. No transparency bugs.\n• Editor opens after selection — Fixed missing show() call.\n• HiDPI canvas — Uses devicePixelRatio for sharp text and lines.\nChanged\n• Release filenames include OS — (Windows), (Debian), (Ubuntu) in artifact names.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.9",
-      "tag": "v1.1.9"
+      "tag": "v1.1.9",
+      "page": "/feed/github/v1-1-9"
     },
     {
       "id": "github:v1.1.8",
@@ -2062,8 +2139,10 @@
       "kind": "release",
       "date": "2026-04-07T21:07:23Z",
       "title": "v1.1.8",
+      "text": "Fixed\n• webContents null error eliminated — Replaced did-finish-load push pattern with ipcMain.handle / ipcRenderer.invoke pull pattern. The renderer requests its init data when ready, so there's no race condition if the window is destroyed before load completes.\n• Overlay sizing on mixed-DPI Windows — Added 500px padding on all sides of each overlay window to guarantee full display coverage regardless of DPI mismatch between monitors. The excess padding is off-screen and invisible.\n• Coordinate math updated — Uses actual window origin (including padding offset) for pixel-perfect global coordinate conversion.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.8",
-      "tag": "v1.1.8"
+      "tag": "v1.1.8",
+      "page": "/feed/github/v1-1-8"
     },
     {
       "id": "github:v1.1.7",
@@ -2071,8 +2150,10 @@
       "kind": "release",
       "date": "2026-04-07T20:49:02Z",
       "title": "v1.1.7",
+      "text": "Fixed\n• Multi-Monitor Selection using Pointer Capture — Per-display transparent overlays (no pre-capture, instant open). Uses setPointerCapture() so cross-monitor dragging works — the window that receives pointerdown keeps receiving all pointer events even when the cursor moves to another monitor. Canvas sized to window.innerWidth/Height for correct DPI handling. Screen captured only after selection completes (fast, no lag).\n• Magnifier centering — Fixed the magnifier zoom not being centered on the exact click position. Now properly accounts for the ratio between screenshot image pixel dimensions and canvas display dimensions when sampling the source region.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.7",
-      "tag": "v1.1.7"
+      "tag": "v1.1.7",
+      "page": "/feed/github/v1-1-7"
     },
     {
       "id": "github:v1.1.6",
@@ -2080,8 +2161,10 @@
       "kind": "release",
       "date": "2026-04-07T20:12:52Z",
       "title": "v1.1.6",
+      "text": "Fixed\n• Multi-Monitor Selection completely rewritten — Replaced per-display overlay windows with a single window spanning the entire virtual desktop. This fixes: cross-monitor selection (can now drag across monitors), stretched overlays, double taskbars, wrong aspect ratios, and the JavaScript webContents error on Windows. The window is non-transparent (uses screenshot as background) for reliable rendering on all Windows DPI configurations.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.6",
-      "tag": "v1.1.6"
+      "tag": "v1.1.6",
+      "page": "/feed/github/v1-1-6"
     },
     {
       "id": "github:v1.1.5",
@@ -2089,8 +2172,10 @@
       "kind": "release",
       "date": "2026-04-07T19:53:51Z",
       "title": "v1.1.5",
+      "text": "Fixed\n• Multi-Monitor Selection completely reworked — Removed kiosk mode which caused stretched overlays, double taskbars, and wrong aspect ratios on Windows. Selection now uses a transparent dim overlay over the live desktop (no pre-capture). Screen is captured only after selection is complete, targeting just the relevant display. Much faster on multi-monitor setups since there's no 3-screen composite step.\nChanged\n• Capture flow redesigned — Selection overlay is now instant (no delay for screen capture). The screenshot is taken after closing the overlay, then cropped to the selected region. This matches how professional tools like ShareX and Snagit work.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.5",
-      "tag": "v1.1.5"
+      "tag": "v1.1.5",
+      "page": "/feed/github/v1-1-5"
     },
     {
       "id": "github:v1.1.4",
@@ -2098,8 +2183,10 @@
       "kind": "release",
       "date": "2026-04-07T19:24:58Z",
       "title": "v1.1.4",
+      "text": "Added\n• Magnifier Tool — New annotation tool that creates a circular zoom lens on the screenshot. Click to set the center, drag to define the radius. Features configurable zoom level (1.5×–5×) via the slider, a colored border ring, and a crosshair at the center. Available on all platforms (macOS, Windows, Linux, Chrome Extension).\nChanged\n• Tool order redesigned — Circle/Ellipse tool moved from the end of the toolbar to after Rectangle and before Line, for a more logical grouping. Consistent across all platforms.\n• Keyboard shortcuts updated — 5 = Circle, 6 = Line, 7 = Question Arrow, 8 = Question Rect, 9 = ABC Arrow, 0 = ABC Rect, M = Magnifier.\n• Save & Copy closes editor — On Windows and Linux, clicking \"Save & Copy\" now closes the annotation editor window after saving (matching macOS behavior).\nFixed\n• Multi-Monitor Selection (Windows) — Fixed overlay windows not covering full display area on Windows with DPI scaling. Overlays now use kiosk mode with screen-saver-level always-on-top to ensure complete coverage across all monitors regardless of scale factor settings.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.4",
-      "tag": "v1.1.4"
+      "tag": "v1.1.4",
+      "page": "/feed/github/v1-1-4"
     },
     {
       "id": "github:v1.1.3",
@@ -2107,8 +2194,10 @@
       "kind": "release",
       "date": "2026-04-07T18:25:44Z",
       "title": "v1.1.3",
+      "text": "Added\n• Circle / Ellipse Tool — New annotation tool that draws stroked ellipses inscribed in a bounding box. No fill, stroke only.\nFixed\n• Multi-Monitor Selection (Electron) — Completely reworked the multi-monitor overlay system. Now creates one overlay window per display with global coordinate synchronization, allowing selections to span across 2 or more monitors seamlessly. Works for any number of displays in any resolution/layout constellation.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.3",
-      "tag": "v1.1.3"
+      "tag": "v1.1.3",
+      "page": "/feed/github/v1-1-3"
     },
     {
       "id": "github:v1.1.2",
@@ -2116,8 +2205,10 @@
       "kind": "release",
       "date": "2026-04-07T16:30:37Z",
       "title": "v1.1.2",
+      "text": "Added\n• Line Tool — New annotation tool that draws simple straight lines without arrowheads.\n• Question Arrow & Rectangle — New annotation tools that draw arrows and rectangles with a \"?\" circle.\n• ABC Arrow & Rectangle — New annotation tools that draw arrows and rectangles with an auto-incrementing letter label (a, b, ..., z, aa, ab).\nFixed\n• Multi-Monitor Support (Electron) — Fixed a bug where taking a screenshot on a mixed-resolution multi-monitor setup would only capture a portion of the primary display. The tool now correctly captures and composites all displays.\n• macOS Editor Overflow — Capturing tall screenshots no longer pushes the toolbar off-screen. Large images now smoothly scroll vertically and horizontally within the editor.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.2",
-      "tag": "v1.1.2"
+      "tag": "v1.1.2",
+      "page": "/feed/github/v1-1-2"
     },
     {
       "id": "github:v1.1.1",
@@ -2125,8 +2216,10 @@
       "kind": "release",
       "date": "2026-04-06T10:05:30Z",
       "title": "v1.1.1",
+      "text": "Added\n• Step Rectangle Tool — New annotation tool that draws rectangles with auto-incrementing numbered circles at the top-left corner. Perfect for highlighting multiple regions with ordered callouts. Available on all platforms (macOS, Windows, Linux, Chrome Extension).\n• Area Selection (Windows & Linux) — Clicking the tray icon now shows a fullscreen overlay where you can drag to select exactly the area you want to capture, matching the macOS behavior. No more mandatory fullscreen captures.\n• Area Selection (Chrome Extension) — Clicking the extension icon now injects a selection overlay into the active tab. Drag to select an area, then only the selected region opens in the annotation editor.\n• Multi-Monitor Support (Electron) — Area selection overlay spans all connected displays for seamless multi-monitor screenshot capture.\n• Landing Page SEO — Added Open Graph meta tags, Twitter Card, keywords, author, canonical URL, and theme color for better social sharing and search engine visibility.\nChanged\n• Tool order redesigned — Counting tools (Step Arrow, Step Rectangle) are now first in the toolbar, followed by plain tools (Arrow, Rectangle). Step Arrow is the new default tool.\n• macOS editor window — Now resizable and miniaturizable. Window size is clamped to the visible screen area so full-screen captures no longer push toolbar buttons behind the system title bar.\n• Version bumped to 1.1.1 across all configuration files (Info.plist, build_release.sh, generate_assets.swift,…",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.1",
-      "tag": "v1.1.1"
+      "tag": "v1.1.1",
+      "page": "/feed/github/v1-1-1"
     },
     {
       "id": "github:v1.1.0",
@@ -2134,8 +2227,10 @@
       "kind": "release",
       "date": "2026-04-05T09:17:52Z",
       "title": "v1.1.0",
+      "text": "Added\n• Windows Support — FeatherShot is now available on Windows as an Electron-based desktop app with NSIS installer and portable .exe.\n• Linux Support — FeatherShot is now available on Linux with .deb (Ubuntu/Debian) and .AppImage packages.\n• Chrome Extension — New browser extension for Chrome, Edge, Brave, and Arc. Capture the visible tab and annotate it directly in the browser.\n• GitHub Actions CI/CD — Automated multi-platform build pipeline triggered on version tags. Builds macOS DMG, Windows installer, Linux packages, and Chrome extension zip — all attached to GitHub Releases.\n• Landing Page — Beautiful product landing page at docs/ with download buttons for all platforms, feature showcase, and responsive design. Deployable via GitHub Pages.\nChanged\n• README redesigned — Professional multi-platform README with platform badges, download table, collapsible build instructions, and updated architecture section.\n• Version bumped to 1.1.0 across all configuration files (Info.plist, build_release.sh).",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.1.0",
-      "tag": "v1.1.0"
+      "tag": "v1.1.0",
+      "page": "/feed/github/v1-1-0"
     },
     {
       "id": "github:v1.0.1",
@@ -2143,9 +2238,10 @@
       "kind": "release",
       "date": "2026-04-04T20:05:06Z",
       "title": "FeatherShot 1.0.1",
-      "text": "Lightweight screenshot annotations for macOS",
+      "text": "Added\n• Step Arrow Tool — New annotation tool that draws arrows with auto-incrementing numbered circles at the start point. Ideal for creating step-by-step guides and numbered instructions on screenshots.\n• Save & Copy — Annotated screenshots are now automatically saved as timestamped PNGs to ~/Downloads in addition to being copied to the clipboard.\n• DMG Installer — Professional DMG with custom background, app icon, and drag-to-install experience via build_release.sh.\n• Programmatic asset generation — generate_assets.swift creates the app icon and DMG background entirely in code.\nChanged\n• Toolbar redesigned with segmented tool selector (Arrow / Step Arrow / Rectangle) and cleaner layout.\n• Arrow rendering improved with sharper, more elegant arrowheads using barb geometry.\n• Annotation window uses titlebarAppearsTransparent and hidden title for a cleaner editor look.\n• Minimum window size enforced (600×300) so the toolbar renders properly even for small captures.\nFixed\n• Screen capture permission flow: app now shows a detailed alert with step-by-step instructions if permission is denied.",
       "url": "https://github.com/KurtStevenK/FeatherShot/releases/tag/v1.0.1",
-      "tag": "v1.0.1"
+      "tag": "v1.0.1",
+      "page": "/feed/github/v1-0-1"
     }
   ]
 }

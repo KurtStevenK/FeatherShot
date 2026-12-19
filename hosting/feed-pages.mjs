@@ -1,8 +1,9 @@
 /*
- * One page for every post in the feed (except GitHub releases, which have their own page on GitHub):
+ * One page for every post in the feed:
  *   /feed/youtube/<videoId>                 every Short and video, with the player
  *   /feed/youtube/community/<postId>        community posts: text, pictures, polls, quizzes
  *   /feed/pinterest/<pinId>, /feed/instagram/<code>, /feed/facebook/<id>, /feed/tiktok/<id>
+ *   /feed/github/<tag>                      every release, with its notes (v1.3.52 as v1-3-52)
  * Used by build-site.mjs. The pages take their nav and footer from feed/index.html. The post's own
  * text stays in the language it was written in, so each post has one URL; i18n.js translates the
  * menus and labels in the browser. Each page carries structured data (VideoObject or
@@ -31,6 +32,7 @@ const KIND = {
   carousel: ['feed.kind.carousel', 'Carousel'],
   image: ['feed.kind.image', 'Image'],
   post: ['feed.kind.post', 'Post'],
+  release: ['feed.kind.release', 'Release'],
 };
 
 function linkify(text) {
@@ -43,6 +45,8 @@ function linkify(text) {
 const englishDate = (iso) => new Intl.DateTimeFormat('en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 
 function postTitle(post, platform) {
+  // A release named only by its version ("v1.3.52") reads "FeatherShot v1.3.52".
+  if (post.kind === 'release' && /^v?\d[\w.-]*$/.test(post.title || '')) return `FeatherShot ${post.title}`;
   return post.title || post.videoTitle || `${platform.name} ${KIND[post.kind]?.[1] || 'post'}`;
 }
 
@@ -68,6 +72,20 @@ function structuredData(post, platform, origin, pageUrl) {
       publisher: author,
     };
   }
+  if (post.kind === 'release') {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: postTitle(post, platform),
+      articleBody: post.text || '',
+      datePublished: post.date,
+      image,
+      url: pageUrl,
+      about: { '@type': 'SoftwareApplication', name: 'FeatherShot', softwareVersion: String(post.tag || post.title).replace(/^v/, ''), applicationCategory: 'MultimediaApplication', url: `${origin}/` },
+      sharedContent: { '@type': 'WebPage', url: post.url },
+      author,
+    };
+  }
   return {
     '@context': 'https://schema.org',
     '@type': 'SocialMediaPosting',
@@ -82,6 +100,11 @@ function structuredData(post, platform, origin, pageUrl) {
 }
 
 function mediaHtml(post, title) {
+  if (post.kind === 'release') {
+    return `<a class="feed-media is-release" href="${esc(post.url)}" target="_blank" rel="noopener" aria-label="${esc(title)} on GitHub">
+          <span class="feed-release-tag">${esc(post.tag || post.title)}</span>
+        </a>`;
+  }
   if (post.videoId && post.image) {
     const tall = post.kind === 'short' || post.community;
     const watch = tall ? `https://www.youtube.com/shorts/${post.videoId}` : `https://www.youtube.com/watch?v=${post.videoId}`;
