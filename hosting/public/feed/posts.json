@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-19T10:31:23.374Z",
+  "updated": "2026-12-19T11:31:00.481Z",
   "counts": {
+    "facebook": 49,
     "youtube": 42,
     "github": 54,
     "pinterest": 22
   },
   "posts": [
+    {
+      "platform": "facebook",
+      "id": "facebook:122103798339567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103798339567004",
+      "page": "/feed/facebook/122103798339567004",
+      "date": "2026-12-19T01:30:00.000Z",
+      "title": "FeatherShot on Linux: get it from the Snap Store, or install it with apt or from the AUR",
+      "kind": "post",
+      "text": "FeatherShot on Linux: get it from the Snap Store, or install it with apt or from the AUR. Same tools as everywhere else, no account, no tracking. Free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
     {
       "id": "youtube-community:Ugkx9JOWIXma_Rk-q4Er178VDoHvZCMaT32P",
       "platform": "youtube",
@@ -75,6 +87,17 @@
       "image": "/feed/media/youtube-community-ugkxw1owqugzx5ptktub-2g4aex5xfxlkbcb.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122103796851567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103796851567004",
+      "page": "/feed/facebook/122103796851567004",
+      "date": "2026-12-18T10:30:00.000Z",
+      "title": "\"Where is that setting?\" Answer it with one arrow",
+      "kind": "post",
+      "text": "\"Where is that setting?\" Answer it with one arrow. Drag from the label to the exact spot and the question is settled before the next chat message. FeatherShot is free, open source and has no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube-community:UgkxUbKyHv-wPV1SCeb4WIEkoLyyCL2saE0V",
       "platform": "youtube",
       "kind": "poll",
@@ -123,6 +146,17 @@
       "image": "/feed/media/youtube-community-ugkx2hbk0l1reqzpk9klzn1ktmdzpiubzluc.webp"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122103796059567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103796059567004",
+      "page": "/feed/facebook/122103796059567004",
+      "date": "2026-12-17T10:30:00.000Z",
+      "title": "Folded or open, the same editor",
+      "kind": "post",
+      "text": "Folded or open, the same editor. FeatherShot has a foldable layout for iPhone Duo, with the same arrows, steps and magnifier as on every other screen. Free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube-community:UgkxS-NOVwOCBAXnIdHs4rbm6jG1U1LfhrnU",
       "platform": "youtube",
       "kind": "image",
@@ -147,6 +181,17 @@
       "image": "/feed/media/youtube-community-ugkxeazl1qv8szflyi0iprkosoei-imvxmbk.webp"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122103795213567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103795213567004",
+      "page": "/feed/facebook/122103795213567004",
+      "date": "2026-12-16T10:30:00.000Z",
+      "title": "Annotate, then paste straight into the ticket",
+      "kind": "post",
+      "text": "Annotate, then paste straight into the ticket. Save & Copy puts the finished image on your clipboard and in your files at the same time. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube-community:UgkxNtfugxBDIVbNbhO0TUNXT7whf89ifI1C",
       "platform": "youtube",
       "kind": "image",
@@ -157,6 +202,28 @@
       "url": "https://www.youtube.com/post/UgkxNtfugxBDIVbNbhO0TUNXT7whf89ifI1C",
       "page": "/feed/youtube/community/UgkxNtfugxBDIVbNbhO0TUNXT7whf89ifI1C",
       "image": "/feed/media/youtube-community-ugkxntfugxbdivbnbho0tunxt7whf89ifi1c.webp"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122103793683567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103793683567004",
+      "page": "/feed/facebook/122103793683567004",
+      "date": "2026-12-15T10:30:00.000Z",
+      "title": "For the IT helper on Windows",
+      "kind": "post",
+      "text": "For the IT helper on Windows. Install FeatherShot, screenshot the settings dialog, number the clicks and send one clear picture instead of a long email. Free and open source (MIT), no tracking.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122103792999567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103792999567004",
+      "page": "/feed/facebook/122103792999567004",
+      "date": "2026-12-14T10:30:00.000Z",
+      "title": "Feedback notes without the long comment thread",
+      "kind": "post",
+      "text": "Feedback notes without the long comment thread. An exclamation badge on the problem, a question badge on what needs checking, and the reader sees both at a glance. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "github:v1.3.52",
@@ -193,6 +260,17 @@
       "image": "/feed/media/youtube-b4peaphzkna.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122103790533567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103790533567004",
+      "page": "/feed/facebook/122103790533567004",
+      "date": "2026-12-11T10:30:00.000Z",
+      "title": "Writing a tutorial?",
+      "kind": "post",
+      "text": "Writing a tutorial? Let the numbers take care of themselves. Each step arrow adds the next number, 1, 2, 3, so you can focus on the explanation. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube:eET5OZMmNKQ",
       "platform": "youtube",
       "videoId": "eET5OZMmNKQ",
@@ -227,6 +305,17 @@
       "text": "Annotate any screenshot in seconds: arrows, shapes, text, numbered steps (1, 2, 3) and a magnifier. One tap from Control Center, then Save & Copy in one tap.\n\nFree and open source. No account, no ads, no tracking.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #opensource #productivity",
       "url": "https://www.youtube.com/shorts/-vwz1rgP4PA",
       "image": "/feed/media/youtube--vwz1rgp4pa.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122103790023567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122103790023567004",
+      "page": "/feed/facebook/122103790023567004",
+      "date": "2026-12-10T10:30:00.000Z",
+      "title": "From screenshot to annotation with one press",
+      "kind": "post",
+      "text": "From screenshot to annotation with one press. Put FeatherShot on the iPhone Action Button: it takes the screenshot and opens the editor, ready for your first arrow. Free and open source (MIT), no account.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "youtube:0ncFdS2eljQ",
@@ -301,6 +390,17 @@
       "image": "/feed/media/youtube-1i-adkdgsig.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097938937567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097938937567004",
+      "page": "/feed/facebook/122097938937567004",
+      "date": "2026-12-08T10:30:00.000Z",
+      "title": "Tip: annotate any page from Chrome",
+      "kind": "post",
+      "text": "Tip: annotate any page from Chrome. The Chrome extension opens the same editor, and Save & Download takes one click. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube:pPQRdvNesn8",
       "platform": "youtube",
       "videoId": "pPQRdvNesn8",
@@ -323,6 +423,28 @@
       "text": "Annotate any screenshot in seconds with arrows, shapes, text and a magnifier. One tap from Control Center, then Save & Copy in one tap.\n\nFree and open source. No account, no subscription.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #opensource #productivity",
       "url": "https://www.youtube.com/shorts/Mn-1LsGuXgw",
       "image": "/feed/media/youtube-mn-1lsguxgw.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097938541567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097938541567004",
+      "page": "/feed/facebook/122097938541567004",
+      "date": "2026-12-07T14:30:00.000Z",
+      "title": "A gift list with the right price in focus",
+      "kind": "post",
+      "text": "A gift list with the right price in focus. Zoom into the price, box the deal and mark the one to gift. FeatherShot is free, open source and has no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097938325567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097938325567004",
+      "page": "/feed/facebook/122097938325567004",
+      "date": "2026-12-07T10:30:00.000Z",
+      "title": "Design feedback pinned to the pixel",
+      "kind": "post",
+      "text": "Design feedback pinned to the pixel. Circle the headline, box the nav and point at the button to change. Clear for the designer. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "youtube:BvqRwJkgOgw",
@@ -349,6 +471,17 @@
       "image": "/feed/media/youtube-w1zrcs0oig8.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097971577567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097971577567004",
+      "page": "/feed/facebook/122097971577567004",
+      "date": "2026-12-06T16:30:00.000Z",
+      "title": "St",
+      "kind": "post",
+      "text": "St. Nicholas Day · 2nd Advent\n Mark the gift list before it goes out.\nScreenshot the wishlist, add arrows and numbers, save and copy in one tap.\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube:0rXPhdEIGCc",
       "platform": "youtube",
       "videoId": "0rXPhdEIGCc",
@@ -359,6 +492,28 @@
       "text": "Make a tutorial, bug report or support answer in seconds. FeatherShot numbers your steps for you (1, 2, 3), and on iPad Control Center is one tap away.\n\nFree and open source. No account, no subscription.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #tutorial #bugreport #opensource",
       "url": "https://www.youtube.com/shorts/0rXPhdEIGCc",
       "image": "/feed/media/youtube-0rxphdeigcc.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097938049567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097938049567004",
+      "page": "/feed/facebook/122097938049567004",
+      "date": "2026-12-06T14:30:00.000Z",
+      "title": "Tip: on iPhone, one press on the Action Button takes the screenshot and opens FeatherShot",
+      "kind": "post",
+      "text": "Tip: on iPhone, one press on the Action Button takes the screenshot and opens FeatherShot. Free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097937833567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097937833567004",
+      "page": "/feed/facebook/122097937833567004",
+      "date": "2026-12-06T10:30:00.000Z",
+      "title": "Mark the worksheet a, b, c, d",
+      "kind": "post",
+      "text": "Mark the worksheet a, b, c, d. Letters are added automatically. Point at each question and send the sheet back with notes. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "youtube:9jfo7d2HBSo",
@@ -385,6 +540,17 @@
       "image": "/feed/media/youtube-bo6jcecmire.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097971061567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097971061567004",
+      "page": "/feed/facebook/122097971061567004",
+      "date": "2026-12-05T16:30:00.000Z",
+      "title": "Krampus Night",
+      "kind": "post",
+      "text": "Krampus Night\n Circle the naughty list on any screenshot.\nNumber the steps, box the names, point at what matters. FeatherShot is free and open source.\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube:Snp0qUjQ9lQ",
       "platform": "youtube",
       "videoId": "Snp0qUjQ9lQ",
@@ -395,6 +561,28 @@
       "text": "Mac · Windows · Linux · Android · Chrome: point out exactly what matters on any screenshot. Arrows, rectangles, circles, text and a magnifier lens (1.5x-5x). Calm, precise, no bloat.\n\nFree and open source (MIT). No account, no ads.\n\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #annotation #opensource",
       "url": "https://www.youtube.com/shorts/Snp0qUjQ9lQ",
       "image": "/feed/media/youtube-snp0qujq9lq.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097937257567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097937257567004",
+      "page": "/feed/facebook/122097937257567004",
+      "date": "2026-12-05T14:30:00.000Z",
+      "title": "Five annotation tools you will use daily: arrows, numbered steps, callouts, the magnifier…",
+      "kind": "post",
+      "text": "Five annotation tools you will use daily: arrows, numbered steps, callouts, the magnifier (1.5x to 5x) and Save & Copy in one tap. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097955899567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097955899567004",
+      "page": "/feed/facebook/122097955899567004",
+      "date": "2026-12-05T10:30:00.000Z",
+      "title": "A QA test note with a question and a warning",
+      "kind": "post",
+      "text": "A QA test note with a question and a warning. Question badge on what looks odd, warning arrow on the error, numbered steps for the repro. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "pinterest:237142736626664132",
@@ -442,6 +630,28 @@
       "image": "/feed/media/pinterest-237142736626664080.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097936039567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097936039567004",
+      "page": "/feed/facebook/122097936039567004",
+      "date": "2026-12-04T14:30:00.000Z",
+      "title": "Tip: zoom 1.5x to 5x on tiny text",
+      "kind": "post",
+      "text": "Tip: zoom 1.5x to 5x on tiny text. Drop the magnifier lens on the number that matters, and the rest of the screenshot stays readable. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097935673567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097935673567004",
+      "page": "/feed/facebook/122097935673567004",
+      "date": "2026-12-04T10:30:00.000Z",
+      "title": "Answer the support question with one picture",
+      "kind": "post",
+      "text": "Answer the support question with one picture. Arrow to the menu, the button and the note that matters. Fewer follow-up questions. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "pinterest:237142736626615003",
       "platform": "pinterest",
       "kind": "pin",
@@ -473,6 +683,28 @@
       "url": "https://www.pinterest.com/pin/237142736626614978/",
       "page": "/feed/pinterest/237142736626614978",
       "image": "/feed/media/pinterest-237142736626614978.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097935133567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097935133567004",
+      "page": "/feed/facebook/122097935133567004",
+      "date": "2026-12-03T14:30:00.000Z",
+      "title": "FeatherShot on every device: iPhone, iPhone Duo, iPad, Apple Watch, Mac, Windows, Linux,…",
+      "kind": "post",
+      "text": "FeatherShot on every device: iPhone, iPhone Duo, iPad, Apple Watch, Mac, Windows, Linux, Android and Chrome. Free and open source (MIT), no account.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097934611567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097934611567004",
+      "page": "/feed/facebook/122097934611567004",
+      "date": "2026-12-03T10:30:00.000Z",
+      "title": "Explain it to your parents with three numbers",
+      "kind": "post",
+      "text": "Explain it to your parents with three numbers. Point at the row to tap, number the order and send one picture instead of a long phone call. FeatherShot is free, open source and has no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "youtube:tCPenLqQnDs",
@@ -511,6 +743,28 @@
       "image": "/feed/media/youtube-jzp0vfahzto.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097934365567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097934365567004",
+      "page": "/feed/facebook/122097934365567004",
+      "date": "2026-12-02T14:30:00.000Z",
+      "title": "Tip: the ABC arrow adds letters a, b, c, d automatically",
+      "kind": "post",
+      "text": "Tip: the ABC arrow adds letters a, b, c, d automatically. Step arrows count 1, 2, 3 on their own. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097934095567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097934095567004",
+      "page": "/feed/facebook/122097934095567004",
+      "date": "2026-12-02T10:30:00.000Z",
+      "title": "Show a colleague the form in four steps",
+      "kind": "post",
+      "text": "Show a colleague the form in four steps. Mark each field once, number the order and send the picture in the team chat. FeatherShot is free and open source (MIT), no account needed.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube:2WoSMFn5KSc",
       "platform": "youtube",
       "videoId": "2WoSMFn5KSc",
@@ -547,6 +801,17 @@
       "image": "/feed/media/youtube-urajf_oil4w.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097933321567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097933321567004",
+      "page": "/feed/facebook/122097933321567004",
+      "date": "2026-12-01T14:30:00.000Z",
+      "title": "How to make a step-by-step guide in 30 seconds: screenshot, number each step, Save & Copy",
+      "kind": "post",
+      "text": "How to make a step-by-step guide in 30 seconds: screenshot, number each step, Save & Copy. Swipe through the seven slides. FeatherShot is free and open source (MIT).\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
+    },
+    {
       "id": "youtube:lnwQjKGfGJQ",
       "platform": "youtube",
       "videoId": "lnwQjKGfGJQ",
@@ -557,6 +822,17 @@
       "text": "Meet FeatherShot 🪶 Screenshot, number the steps, point out what matters, share. Free and open source on iPhone, Mac, Windows, Linux and Chrome.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #techtok",
       "url": "https://www.youtube.com/shorts/lnwQjKGfGJQ",
       "image": "/feed/media/youtube-lnwqjkgfgjq.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097932559567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097932559567004",
+      "page": "/feed/facebook/122097932559567004",
+      "date": "2026-12-01T10:30:00.000Z",
+      "title": "Bug reports people can actually read",
+      "kind": "post",
+      "text": "Bug reports people can actually read. Number the steps, box the error and zoom in on the exact message, then Save & Copy in one tap. FeatherShot is free and open source (MIT), with no account and no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nfeathershot.xyz",
+      "source": "manual"
     },
     {
       "id": "youtube:CGTfLkfS7bM",
@@ -627,6 +903,18 @@
       "image": "/feed/media/youtube-vrhugz-hnym.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097904023567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097904023567004",
+      "page": "/feed/facebook/122097904023567004",
+      "date": "2026-11-30T16:30:00.000Z",
+      "title": "Get FeatherShot where you already are",
+      "kind": "image",
+      "text": "Get FeatherShot where you already are\n Swipe for every store:\nApp Store (iPhone, iPad, Apple Watch), Mac App Store, Snap Store (Linux), Chrome Web Store. Windows and Android: feathershot.xyz\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nDownload: https://feathershot.xyz\n#feathershot #cybermonday #opensource Weniger anzeigen",
+      "image": "/feed/media/facebook-122097904023567004.jpg",
+      "source": "manual"
+    },
+    {
       "id": "pinterest:237142736626483597",
       "platform": "pinterest",
       "kind": "pin",
@@ -662,6 +950,18 @@
       "image": "/feed/media/youtube-h0lwsbuj32m.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122097902079567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097902079567004",
+      "page": "/feed/facebook/122097902079567004",
+      "date": "2026-11-30T10:30:00.000Z",
+      "title": "Cyber Monday",
+      "kind": "image",
+      "text": "Cyber Monday\n No cart, no checkout. FeatherShot costs €0 on every device.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome... Mehr anzeigen",
+      "image": "/feed/media/facebook-122097902079567004.jpg",
+      "source": "manual"
+    },
+    {
       "id": "youtube:tj7kVfq3GcM",
       "platform": "youtube",
       "videoId": "tj7kVfq3GcM",
@@ -672,6 +972,42 @@
       "text": "Cyber Monday. No cart, no checkout 💻📱 FeatherShot is free on every platform, today and every day.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\n\nDownload + all links: feathershot.xyz\n#feathershot #screenshot #productivitytips #opensource #cybermondaydeal",
       "url": "https://www.youtube.com/shorts/tj7kVfq3GcM",
       "image": "/feed/media/youtube-tj7kvfq3gcm.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096672457567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096672457567004",
+      "page": "/feed/facebook/122096672457567004",
+      "date": "2026-11-30T09:00:00.000Z",
+      "title": "Cyber Monday",
+      "kind": "image",
+      "text": "Cyber Monday. No cart. No checkout.\nJust download: FeatherShot is free on every platform, today and every day.\nApp Store (iPhone, iPad, Watch, Mac)\n https://apps.apple.com/app/feathershot/id6821684358\nChrome Web Store\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\nSnap Store\n https://snapcraft.io/feathershot\nWindows & more\n https://feathershot.xyz\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096672457567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096597751567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096597751567004",
+      "page": "/feed/facebook/122096597751567004",
+      "date": "2026-11-29T19:00:00.000Z",
+      "title": "Your screenshots on your wrist",
+      "kind": "image",
+      "text": "Your screenshots on your wrist.\nFeatherShot's Apple Watch app shows your latest annotated screenshots. Turn the Digital Crown to zoom in.\nFree on the App Store\n https://apps.apple.com/app/feathershot/id6821684358\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096597751567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096579295567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096579295567004",
+      "page": "/feed/facebook/122096579295567004",
+      "date": "2026-11-29T16:30:00.000Z",
+      "title": "iPhone tip: one press on the Action Button",
+      "kind": "image",
+      "text": "iPhone tip: one press on the Action Button.\nAdd the FeatherShot shortcut to your Action Button: it takes the screenshot, you pick the area and start marking it up. On iPad, start it from Control Center.\nFree on the App Store\n https://apps.apple.com/app/id6821684358 Weniger anzeigen",
+      "image": "/feed/media/facebook-122096579295567004.jpg",
+      "source": "manual"
     },
     {
       "id": "pinterest:237142736626440983",
@@ -705,6 +1041,85 @@
       "url": "https://www.pinterest.com/pin/237142736626440947/",
       "page": "/feed/pinterest/237142736626440947",
       "image": "/feed/media/pinterest-237142736626440947.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096597361567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096597361567004",
+      "page": "/feed/facebook/122096597361567004",
+      "date": "2026-11-29T11:00:00.000Z",
+      "title": "Big screen",
+      "kind": "image",
+      "text": "Big screen. Same speed.\nOn iPad, start FeatherShot from Control Center or pick any screenshot from Photos, then number the steps and share.\nFree on the App Store\n https://apps.apple.com/app/feathershot/id6821684358\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096597361567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097898743567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097898743567004",
+      "page": "/feed/facebook/122097898743567004",
+      "date": "2026-11-29T10:30:00.000Z",
+      "title": "Gift Sunday",
+      "kind": "image",
+      "text": "Gift Sunday\n The whole gift list in one image: screenshot the wishlist, number the favourites, share.\nFree and open source, €0 every day.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nDownload: https://feathershot.xyz\n#feathershot #giftideas #blackfriday Weniger anzeigen",
+      "image": "/feed/media/facebook-122097898743567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096672055567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096672055567004",
+      "page": "/feed/facebook/122096672055567004",
+      "date": "2026-11-29T09:00:00.000Z",
+      "title": "Gift Sunday: the gift list, explained in one image",
+      "kind": "image",
+      "text": "Gift Sunday: the gift list, explained in one image.\nBox the coupon, flag the deadline with a\n callout and zoom into the price with the magnifier. Whoever goes shopping gets it at a glance.\nFree\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096672055567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096596575567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096596575567004",
+      "page": "/feed/facebook/122096596575567004",
+      "date": "2026-11-28T19:00:00.000Z",
+      "title": "FeatherShot for Windows",
+      "kind": "image",
+      "text": "FeatherShot for Windows.\nFree installer, same tools: numbered steps, callouts, magnifier, Save & Copy. Fast and lightweight, no subscription.\n https://feathershot.xyz/#download\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096596575567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096579025567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096579025567004",
+      "page": "/feed/facebook/122096579025567004",
+      "date": "2026-11-28T16:30:00.000Z",
+      "title": "Point out exactly what matters",
+      "kind": "image",
+      "text": "Point out exactly what matters.\nAdd ! and ? callouts, zoom into tiny details with the magnifier lens and pick any color. Your screenshot says what you mean, without a long explanation.\n https://feathershot.xyz Weniger anzeigen",
+      "image": "/feed/media/facebook-122096579025567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097898047567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097898047567004",
+      "page": "/feed/facebook/122097898047567004",
+      "date": "2026-11-28T16:30:00.000Z",
+      "title": "How FeatherShot works in 5 swipes",
+      "kind": "carousel",
+      "text": "How FeatherShot works in 5 swipes\n1 Annotate any screenshot in seconds\n2 One press on the Action Button\n3 Number every step automatically\n4 Point out exactly what matters\n5 Save & Copy in one tap\nDeal weekend tip: number your top picks in one screenshot\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nDownload: https://feathershot.xyz\n#feathershot #blackfriday #screenshot Weniger anzeigen",
+      "image": "/feed/media/facebook-122097898047567004.jpg",
+      "images": [
+        "/feed/media/facebook-122097898047567004.jpg",
+        "/feed/media/facebook-122097898047567004-2.jpg",
+        "/feed/media/facebook-122097898047567004-3.jpg",
+        "/feed/media/facebook-122097898047567004-4.jpg",
+        "/feed/media/facebook-122097898047567004-5.jpg"
+      ],
+      "source": "manual"
     },
     {
       "id": "pinterest:237142736626394583",
@@ -751,6 +1166,97 @@
       "image": "/feed/media/pinterest-237142736626394489.jpg"
     },
     {
+      "platform": "facebook",
+      "id": "facebook:122096595897567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096595897567004",
+      "page": "/feed/facebook/122096595897567004",
+      "date": "2026-11-28T11:00:00.000Z",
+      "title": "Linux friends: get FeatherShot from the Snap Store",
+      "kind": "image",
+      "text": "Linux friends: get FeatherShot from the Snap Store.\nSame tools as everywhere else: step arrows, callouts, magnifier, Save & Copy. Also available as apt and AUR packages.\n https://snapcraft.io/feathershot\n https://feathershot.xyz/#download\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096595897567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122097896421567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122097896421567004",
+      "page": "/feed/facebook/122097896421567004",
+      "date": "2026-11-28T10:30:00.000Z",
+      "title": "One app, every screen",
+      "kind": "carousel",
+      "text": "One app, every screen\n Swipe\nFeatherShot runs on iPhone, the foldable iPhone Duo, iPad, Apple Watch, Mac, Windows, Linux and as a Chrome extension. Android too.\nBlack Friday price: €0. Every day. Free and open source, no account, no ads.\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome\nDownload: https://feathershot.xyz\n#feathershot #blackfriday #screenshot Weniger anzeigen",
+      "image": "/feed/media/facebook-122097896421567004.jpg",
+      "images": [
+        "/feed/media/facebook-122097896421567004.jpg",
+        "/feed/media/facebook-122097896421567004-2.jpg",
+        "/feed/media/facebook-122097896421567004-3.jpg",
+        "/feed/media/facebook-122097896421567004-4.jpg",
+        "/feed/media/facebook-122097896421567004-5.jpg"
+      ],
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096671533567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096671533567004",
+      "page": "/feed/facebook/122096671533567004",
+      "date": "2026-11-28T09:00:00.000Z",
+      "title": "Deal weekend: found something good?",
+      "kind": "image",
+      "text": "Deal weekend: found something good?\nScreenshot the shop, number your top picks, point at the price, and send it to whoever needs to decide. One image, no long message.\nWorks right in your browser: Chrome, Edge, Brave, Arc.\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096671533567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096595459567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096595459567004",
+      "page": "/feed/facebook/122096595459567004",
+      "date": "2026-11-27T19:00:00.000Z",
+      "title": "Ready for the foldable iPhone Duo",
+      "kind": "image",
+      "text": "Ready for the foldable iPhone Duo.\nFolded or open, FeatherShot's tool row stays clear of the camera and the clock, so every tool is reachable.\nFree on the App Store\n https://apps.apple.com/app/feathershot/id6821684358\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096595459567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096578395567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096578395567004",
+      "page": "/feed/facebook/122096578395567004",
+      "date": "2026-11-27T16:30:00.000Z",
+      "title": "Writing a how-to?",
+      "kind": "image",
+      "text": "Writing a how-to? Let FeatherShot count for you.\nStep arrows and step rectangles number themselves: 1, 2, 3 or a, b, c. Perfect for tutorials, support answers and bug reports.\nFree on the App Store\n https://apps.apple.com/app/id6821684358\nWindows, Linux & Chrome\n https://feathershot.xyz Weniger anzeigen",
+      "image": "/feed/media/facebook-122096578395567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096595045567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096595045567004",
+      "page": "/feed/facebook/122096595045567004",
+      "date": "2026-11-27T11:00:00.000Z",
+      "title": "iPhone 18 Pro Max owners: one press on the Action Button",
+      "kind": "image",
+      "text": "iPhone 18 Pro Max owners: one press on the Action Button.\nAdd the FeatherShot shortcut to your Action Button: it takes the screenshot, you pick the area and annotate. Done in seconds.\nFree on the App Store\n https://apps.apple.com/app/feathershot/id6821684358\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096595045567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096670855567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096670855567004",
+      "page": "/feed/facebook/122096670855567004",
+      "date": "2026-11-27T09:00:00.000Z",
+      "title": "Black Friday price: €0",
+      "kind": "image",
+      "text": "Black Friday price: €0. Every day.\nNo countdown, no coupon, no catch: FeatherShot is free and open source. No account, no ads, no subscription.\nTip for today: screenshot the deals you're eyeing, number them, zoom into the price, and share one clear image.\nChrome extension\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\nAll platforms\n https://feathershot.xyz\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096670855567004.jpg",
+      "source": "manual"
+    },
+    {
       "id": "pinterest:237142736626331395",
       "platform": "pinterest",
       "kind": "pin",
@@ -793,6 +1299,77 @@
       "url": "https://www.pinterest.com/pin/237142736626331372/",
       "page": "/feed/pinterest/237142736626331372",
       "image": "/feed/media/pinterest-237142736626331372.jpg"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096594325567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096594325567004",
+      "page": "/feed/facebook/122096594325567004",
+      "date": "2026-11-26T19:00:00.000Z",
+      "title": "On the Mac App Store",
+      "kind": "image",
+      "text": "On the Mac App Store.\nNative on macOS and menu-bar friendly: capture a region, number the steps, point out what matters, done.\nFree\n https://apps.apple.com/app/feathershot/id6821684358...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096594325567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096593797567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096593797567004",
+      "page": "/feed/facebook/122096593797567004",
+      "date": "2026-11-26T11:00:00.000Z",
+      "title": "FeatherShot is on the App Store",
+      "kind": "image",
+      "text": "FeatherShot is on the App Store.\niPhone, iPad and Apple Watch: take a screenshot, mark it up, Save & Copy in one tap. No account, no ads, no tracking.\nFree\n https://apps.apple.com/app/feathershot/id6821684358\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096593797567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096593143567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096593143567004",
+      "page": "/feed/facebook/122096593143567004",
+      "date": "2026-11-26T06:43:00.000Z",
+      "title": "It's official: FeatherShot is in the Chrome Web Store",
+      "kind": "post",
+      "text": "It's official: FeatherShot is in the Chrome Web Store.\nClick the toolbar icon, capture the tab, annotate it right in your browser: numbered steps, arrows, callouts, magnifier. Works in Chrome, Edge, Brave and Arc.\nFree and open source.\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096592663567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096592663567004",
+      "page": "/feed/facebook/122096592663567004",
+      "date": "2026-11-26T06:42:00.000Z",
+      "title": "It's official: FeatherShot is in the Chrome Web Store",
+      "kind": "image",
+      "text": "It's official: FeatherShot is in the Chrome Web Store.\nClick the toolbar icon, capture the tab, annotate it right in your browser: numbered steps, arrows, callouts, magnifier. Works in Chrome, Edge, Brave and Arc.\nFree and open source.\n https://chromewebstore.google.com/.../agchndmchfimblcabbe...\niPhone · iPhone Duo · iPad · Apple Watch · Mac · Windows · Linux · Android · Chrome Weniger anzeigen",
+      "image": "/feed/media/facebook-122096592663567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096577699567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096577699567004",
+      "page": "/feed/facebook/122096577699567004",
+      "date": "2026-11-26T06:06:00.000Z",
+      "title": "No bloat",
+      "kind": "image",
+      "text": "No bloat. No subscription.\n✓ Free and open source (MIT)\n✓ No account, no ads, no tracking\n✓ Your screenshots stay on your device\nStar it, fork it or report an issue on GitHub\n https://github.com/KurtStevenK/FeatherShot\nDownload\n https://feathershot.xyz Weniger anzeigen",
+      "image": "/feed/media/facebook-122096577699567004.jpg",
+      "source": "manual"
+    },
+    {
+      "platform": "facebook",
+      "id": "facebook:122096575611567004",
+      "url": "https://www.facebook.com/feathershot.xyz/posts/122096575611567004",
+      "page": "/feed/facebook/122096575611567004",
+      "date": "2026-11-26T06:02:00.000Z",
+      "title": "Meet FeatherShot",
+      "kind": "image",
+      "text": "Meet FeatherShot\nScreenshot. Annotate. Share.\nA lightweight screenshot annotation tool that stays out of your way:\n Arrows and shapes\n Step arrows that number themselves (1, 2, 3 or a, b, c)\n Callouts for warnings and questions\n A magnifier lens for tiny details\n Save & Copy in one tap\nFree and open source. No account, no ads, no tracking.\niPhone · iPad · Mac · Windows · Linux · Chrome\n https://feathershot.xyz Weniger anzeigen",
+      "image": "/feed/media/facebook-122096575611567004.jpg",
+      "source": "manual"
     },
     {
       "id": "github:v1.3.51",

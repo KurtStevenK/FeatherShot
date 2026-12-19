@@ -172,7 +172,7 @@
     // The title leads to the post's own page on our site, if it has one.
     const titleLink = post.page ? `href="${esc(post.page)}"` : `href="${esc(post.url)}" target="_blank" rel="noopener"`;
     // Community posts often start with their title; do not say it twice.
-    const body = post.community && title && text.startsWith(title) ? text.slice(title.length).replace(/^[.:!?]?\s*/, '') : text;
+    const body = title && !/…$/.test(title) && text.startsWith(title) ? text.slice(title.length).replace(/^[.:!?]?\s*/, '') : text;
 
     li.innerHTML = `
       <article>

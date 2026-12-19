@@ -111,7 +111,7 @@ function article(post, platform) {
   const title = postTitle(post, platform);
   const [kindKey, kindText] = KIND[post.kind] || KIND.post;
   const kind = `${post.community ? '<span data-i18n="feed.kind.community">Community</span> · ' : ''}<span data-i18n="${kindKey}">${kindText}</span>`;
-  const body = post.community && post.title && post.text?.startsWith(post.title) ? post.text.slice(post.title.length).replace(/^[.:!?]?\s*/, '') : post.text || '';
+  const body = post.title && !/…$/.test(post.title) && post.text?.startsWith(post.title) ? post.text.slice(post.title.length).replace(/^[.:!?]?\s*/, '') : post.text || '';
   return `<article class="feed-card post-card feed-${post.platform}" style="--brand:${platform.color}">
         <header class="feed-card-head">
           <span class="feed-chip" title="${esc(platform.name)}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${platform.icon}</svg></span>
