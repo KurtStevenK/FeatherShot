@@ -1,52 +1,52 @@
 {
-  "version": "1.3.52",
-  "published_at": "2026-12-13T21:23:24Z",
+  "version": "1.3.53",
+  "published_at": "2026-12-19T13:18:02Z",
   "bucket": "feathershot.firebasestorage.app",
   "assets": {
     "macos_dmg": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-macOS.dmg?alt=media",
-      "sha256": "0b977a44c4816bd1d1b507016782c2d6cb436084f6a7d44e6c0e33ff7da3f367",
-      "filename": "FeatherShot-1.3.52-macOS.dmg"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-macOS.dmg?alt=media",
+      "sha256": "560f30625c99b91f0fd226ad111aee50dd9c7b74d0c5cdad44380664dcbafa9a",
+      "filename": "FeatherShot-1.3.53-macOS.dmg"
     },
     "windows_exe": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-Setup-1.3.52-Windows.exe?alt=media",
-      "sha256": "d76d01effe19ec6d9aad2a4840354dcd712d02ae66137210663f0684ada56746",
-      "filename": "FeatherShot-Setup-1.3.52-Windows.exe"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-Setup-1.3.53-Windows.exe?alt=media",
+      "sha256": "98098b46296cda319d7c0b9fe58dc7eb4ab7d881ba9b734ad80603862afd71a6",
+      "filename": "FeatherShot-Setup-1.3.53-Windows.exe"
     },
     "windows_msi": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-Windows.msi?alt=media",
-      "sha256": "52a3a7a896f4acf443558bac69af41d9f2af2bf18e229f40f0104606e94421cf",
-      "filename": "FeatherShot-1.3.52-Windows.msi"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-Windows.msi?alt=media",
+      "sha256": "bcaa95e11bfb59233345fc42fee92903ad1f9846f2c6efeae105e86e48cc9c01",
+      "filename": "FeatherShot-1.3.53-Windows.msi"
     },
     "linux_deb": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-Debian.deb?alt=media",
-      "sha256": "4c4c536139879a3756f78387dbe8630cecd530db2d8e09f47bebf58c9caba68c",
-      "filename": "FeatherShot-1.3.52-Debian.deb"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-Debian.deb?alt=media",
+      "sha256": "4af062ef053ed108a64bfa8a926435a8d2a55491c3ebe59562000077a278e341",
+      "filename": "FeatherShot-1.3.53-Debian.deb"
     },
     "linux_appimage": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-Ubuntu.AppImage?alt=media",
-      "sha256": "9599ed0c224a9a20a1c298011524c32e9e4da6bcb04a1349755c7e1915396e83",
-      "filename": "FeatherShot-1.3.52-Ubuntu.AppImage"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-Ubuntu.AppImage?alt=media",
+      "sha256": "89ea88d9268e16bcdb8546088e9bc06d7be31ab5aafdfbd7d63ff97cf75e8de5",
+      "filename": "FeatherShot-1.3.53-Ubuntu.AppImage"
     },
     "linux_pacman": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-Arch.pacman?alt=media",
-      "sha256": "5b9b4f26732a4240264f496844a30c3b0bfc5ea28b13cd6fe2cbc4ff9e9c208f",
-      "filename": "FeatherShot-1.3.52-Arch.pacman"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-Arch.pacman?alt=media",
+      "sha256": "c6f0e259610930bd95b027613a4bbce5011ca6d22d11eb925e44f6418694f937",
+      "filename": "FeatherShot-1.3.53-Arch.pacman"
     },
     "linux_snap": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-Snap.snap?alt=media",
-      "sha256": "aa36bd2d2dc3f0c93b08d51f5ec0c3632f9b3f842adba48de745dbb724576605",
-      "filename": "FeatherShot-1.3.52-Snap.snap"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-Snap.snap?alt=media",
+      "sha256": "140a10f00d309c8525f70688bf737292596b7667ee53702692e7fb6be7674bc2",
+      "filename": "FeatherShot-1.3.53-Snap.snap"
     },
     "chrome_zip": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-Chrome-Extension.zip?alt=media",
-      "sha256": "ad024f332cac49f83656ee97455b4e71296806a0a9a6603274fec3996c9b9c95",
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-Chrome-Extension.zip?alt=media",
+      "sha256": "73c7f611be7cae6cfd93622e7044e8db4f0be2fc3639c98034d2eb6037dffd92",
       "filename": "FeatherShot-Chrome-Extension.zip"
     },
     "android_apk": {
-      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.52%2FFeatherShot-1.3.52-Android.apk?alt=media",
-      "sha256": "ed6131db11bfd5e5d39bc059e6120447c27825c4ec6028aaad392b3e9fb09e24",
-      "filename": "FeatherShot-1.3.52-Android.apk"
+      "url": "https://firebasestorage.googleapis.com/v0/b/feathershot.firebasestorage.app/o/releases%2Fv1.3.53%2FFeatherShot-1.3.53-Android.apk?alt=media",
+      "sha256": "685737c0bef0a663db053a70f1333c45eca82bcbb8a684ba5029cb7c52060c78",
+      "filename": "FeatherShot-1.3.53-Android.apk"
     }
   }
 }

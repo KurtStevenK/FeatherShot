@@ -192,7 +192,9 @@
   function load(code) {
     if (dicts[code]) return Promise.resolve(dicts[code]);
     if (!pending[code]) {
-      pending[code] = fetch('/i18n/' + code + '.json')
+      // no-cache: the browser asks the server whether the file changed (a quick 304 when it did not).
+      // Otherwise a cached file from the last release can lack new keys for up to an hour.
+      pending[code] = fetch('/i18n/' + code + '.json', { cache: 'no-cache' })
         .then((r) => {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
