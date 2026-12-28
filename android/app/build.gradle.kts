@@ -12,8 +12,8 @@ android {
         applicationId = "xyz.kainzmayer.feathershot"
         minSdk = 29 // Android 10: MediaStore RELATIVE_PATH and IS_PENDING for saving to Pictures
         targetSdk = 36
-        // CI passes -PappVersion=1.3.53 from the release tag; versionCode is 1.3.53 -> 10353.
-        val appVersion = (project.findProperty("appVersion") as String?) ?: "1.3.53"
+        // CI passes -PappVersion=1.3.54 from the release tag; versionCode is 1.3.54 -> 10354.
+        val appVersion = (project.findProperty("appVersion") as String?) ?: "1.3.54"
         val (major, minor, patch) = appVersion.split(".").map { it.toInt() }
         versionCode = major * 10000 + minor * 100 + patch
         versionName = appVersion
