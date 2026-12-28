@@ -58,7 +58,18 @@
           ]
         }
       ],
-      "icon": "assets/icon.ico"
+      "icon": "assets/icon.ico",
+      "signtoolOptions": {
+        "sign": "./build/sign.js",
+        "signingHashAlgorithms": [
+          "sha256"
+        ]
+      },
+      "signExts": [
+        ".dll",
+        ".node"
+      ],
+      "verifyUpdateCodeSignature": false
     },
     "nsis": {
       "artifactName": "FeatherShot-Setup-${version}-Windows.${ext}",
@@ -146,7 +157,7 @@
     "tar": "^8.1.8"
   },
   "author": {
-    "name": "Kurt Steven Kainzmayer",
+    "name": "Kurt Steven Kainzmayer – Kainzmayer Technologies",
     "email": "kurt.steven.kainzmyer@gmail.com"
   },
   "license": "MIT"
