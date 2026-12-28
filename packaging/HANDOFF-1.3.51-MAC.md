@@ -1,5 +1,24 @@
 # Handoff for the Mac: iOS and macOS 1.3.51 to the App Store
 
+## Status from the Mac (2026-12-28): done with 1.3.53 instead of 1.3.51
+
+- **macOS 1.3.53 (1353): submitted for review** on 2026-12-28, 22:04; released automatically after approval.
+- **iOS 1.3.53 (20261228.1921): do not submit.** TODO 3 found a bug in it: the screenshot disappears from the
+  editor as soon as the keyboard opens (Text tool) or the user zooms, and stays gone. The export
+  renders separately and should not be affected (not checked in the unfixed build). Cause: `FittingScrollView.sharpenContent()` redrew the image's own layer, which blanks it.
+  The line is in the code since 1.3.46, so the live 1.3.47 most likely has it too (when zooming).
+  Fixed in `EditorCanvas.swift`, tested in the simulator (iPhone 18 Pro, iOS 27.0); needs a new version and build.
+- TODO 3 done with that fix: the field opens focused with the keyboard, one copy of the text, a text at the
+  bottom stays visible above the keyboard, tap elsewhere, Done, caret, zoom, Dashed Line, export to Photos.
+- The iOS draft still needs What's New in 49 languages (only en-US is filled).
+- TODO 2 done: the Text tool and Dashed Line work on the Mac, also in the saved PNG and the clipboard.
+  Small flaw, not fixed: at 200 % zoom a text moves about 2.5 pt up when it is finished. The export is
+  not affected.
+- What's New is required in **every** language of the listing (50), not only English. "Add for Review"
+  fails until all are filled. On the Mac they are translated, without a native speaker's check.
+- The Mac screenshots were taken again from the real app, because its tool icons differ from the prepared ones.
+- The Mac upload warned that the package has no dSYM, so crash reports for build 1353 are not symbolicated.
+
 ## Status from the Mac (2026-11-25, evening)
 
 - TODO 1 done: `swift build -c release` and `swift test` (29 tests) pass.

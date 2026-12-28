@@ -72,4 +72,40 @@ struct ExportTests {
         #expect(FittingScrollView.fitScale(content: CGSize(width: 100, height: 50), in: CGSize(width: 400, height: 400)) == 4)
         #expect(FittingScrollView.fitScale(content: CGSize(width: 393, height: 852), in: CGSize(width: 393, height: 426)) == 0.5)
     }
+
+    /// Redrawing the layers for a sharp zoom must not blank the screenshot (it did up to 1.3.53).
+    @MainActor
+    @Test func sharpeningKeepsTheScreenshotVisible() async throws {
+        let image = screenshot()
+        let host = UIHostingController(rootView: AnnotationLayer(image: image, drawings: []))
+        host.safeAreaRegions = []
+        let scrollView = FittingScrollView(frame: CGRect(x: 0, y: 0, width: 100, height: 200))
+        scrollView.addSubview(host.view)
+        scrollView.contentView = host.view
+        scrollView.setContent(size: image.size)
+
+        let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene: scene)
+        window.addSubview(scrollView)
+        window.isHidden = false
+        defer { window.isHidden = true }
+
+        try await Task.sleep(for: .milliseconds(500))
+        scrollView.sharpenContent()
+        try await Task.sleep(for: .milliseconds(500))
+
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        let shot = UIGraphicsImageRenderer(bounds: scrollView.bounds, format: format).image { _ in
+            scrollView.drawHierarchy(in: scrollView.bounds, afterScreenUpdates: true)
+        }
+        var pixel = [UInt8](repeating: 0, count: 4)
+        let context = try #require(CGContext(
+            data: &pixel, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4,
+            space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+        ))
+        context.draw(try #require(shot.cgImage), in: CGRect(x: -50, y: -100, width: 100, height: 200))
+        #expect(pixel[3] == 255)
+        #expect(pixel[2] > 150, "the teal screenshot is gone from the canvas")
+    }
 }

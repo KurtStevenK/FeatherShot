@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.54] - 2026-12-28
+
+### Fixed
+
+- **iPhone and iPad:** the screenshot no longer disappears from the editor when the keyboard opens for the Text tool or after zooming. Sharpening the drawing also redrew the image's own layer, which left it blank.
+
 ## [1.3.53] - 2026-12-19
 
 ### Added

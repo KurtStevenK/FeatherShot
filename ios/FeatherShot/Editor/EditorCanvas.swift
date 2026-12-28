@@ -169,13 +169,23 @@ final class FittingScrollView: UIScrollView {
         guard let contentView else { return }
         let scale = min(max(1, zoomScale), 8) * traitCollection.displayScale
         func apply(_ layer: CALayer) {
-            layer.contentsScale = scale
-            layer.rasterizationScale = scale
-            layer.setNeedsDisplay()
+            if Self.canRedraw(layer) {
+                layer.contentsScale = scale
+                layer.rasterizationScale = scale
+                layer.setNeedsDisplay()
+            }
             layer.sublayers?.forEach(apply)
         }
         contentView.contentScaleFactor = scale
         apply(contentView.layer)
+    }
+
+    /// Only content that Core Animation drew itself can be drawn again. The screenshot's layer was
+    /// handed its finished image: a redraw has nothing to draw there and leaves it blank.
+    private static func canRedraw(_ layer: CALayer) -> Bool {
+        guard let contents = layer.contents else { return true }
+        let type = CFCopyTypeIDDescription(CFGetTypeID(contents as CFTypeRef)) as String?
+        return type == "CABackingStore"
     }
 
     /// Shows the whole image; small crops grow to fill the screen, since a phone shows them tiny.
