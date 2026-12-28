@@ -89,8 +89,13 @@ const firstLine = (text, max = 90) => clip(String(text ?? '').split('\n').find((
 
 // Markdown release notes to a short plain text.
 function markdownToText(md) {
-  return String(md ?? '')
-    .replace(/<!--[\s\S]*?-->/g, '')
+  // Repeated, so that removing one comment cannot leave a new "<!--" behind.
+  let src = String(md ?? '');
+  for (let prev; prev !== src; ) {
+    prev = src;
+    src = src.replace(/<!--[\s\S]*?-->/g, '').replace(/<!--/g, '');
+  }
+  return src
     .replace(/```[\s\S]*?```/g, '')
     .split('\n')
     .filter((l) => !/^\s*(\||#{1,6}\s*(what's changed|downloads?|assets|checksums|virustotal|sha-?256)|\**full changelog|release files were submitted to virustotal|results may change on virustotal|sha256|https?:\/\/\S+$)/i.test(l))
