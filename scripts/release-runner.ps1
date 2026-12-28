@@ -7,12 +7,27 @@
 # runner stays online between releases. release-runner-guard.ps1 refuses every job that is not
 # the release workflow on a v* tag. Runs as the current user, who holds the signing key.
 # Needs: gh (signed in as repo admin), Git for Windows, choco, the signing certificate.
-param([string]$RunnerDir = "T:\actions-runner-feathershot")
+# -Cleanup only removes a leftover registration; the script also does that itself.
+param([string]$RunnerDir = "T:\actions-runner-feathershot", [switch]$Cleanup)
 
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 $repo = "KurtStevenK/FeatherShot"
 $subject = "Kurt Steven Kainzmayer $([char]0x2013) Kainzmayer Technologies"
+
+function Remove-Registration {
+    if (-not (Test-Path "$RunnerDir\.runner")) { return }
+    $running = Get-Process Runner.Listener -ErrorAction SilentlyContinue |
+        Where-Object { $_.Path -and $_.Path.StartsWith("$RunnerDir\", [StringComparison]::OrdinalIgnoreCase) }
+    if ($running) { throw "A runner is still active in $RunnerDir (process $($running.Id -join ', '))." }
+    $token = gh api -X POST "repos/$repo/actions/runners/remove-token" -q .token
+    if ($LASTEXITCODE -or -not $token) { throw "gh could not get a removal token." }
+    Push-Location $RunnerDir
+    try { & .\config.cmd remove --token $token | Out-Host } finally { Pop-Location }
+    if (Test-Path "$RunnerDir\.runner") { throw "The runner is still registered. Try again with -Cleanup." }
+}
+
+if ($Cleanup) { Remove-Registration; return }
 
 $cert = Get-ChildItem Cert:\CurrentUser\My, Cert:\LocalMachine\My | Where-Object {
     $_.HasPrivateKey -and $_.NotAfter -gt (Get-Date) -and $_.GetNameInfo("SimpleName", $false) -eq $subject -and
@@ -25,7 +40,8 @@ if (-not (Test-Path "$gitBin\bash.exe")) { throw "Git Bash not found in $gitBin"
 $env:Path = "$gitBin;$env:Path"
 $env:KAINZMAYER_SIGN_THUMBPRINT = $null
 
-if (Test-Path "$RunnerDir\.runner") { throw "$RunnerDir is already registered. Is another release running? If not, remove it with config.cmd remove." }
+# Left over when an earlier run was closed or killed. Stops if a runner is still active.
+Remove-Registration
 
 # The runner program, from GitHub's own releases, checked against the published SHA-256.
 $release = gh api repos/actions/runner/releases/latest | ConvertFrom-Json
@@ -57,12 +73,22 @@ try {
         --name "feathershot-signing-$env:COMPUTERNAME" --labels feathershot-signing --work _work --replace
     if ($LASTEXITCODE) { throw "Registering the runner failed." }
     Write-Host "Waiting for the Windows release job. Ctrl+C stops the runner." -ForegroundColor Green
-    & .\run.cmd
+    # Not run.cmd: Ctrl+C there asks "Terminate batch job?" several times.
+    & .\bin\Runner.Listener.exe run
 } finally {
-    # Ephemeral runners unregister after their job; this covers Ctrl+C and a refused job.
-    if (Test-Path "$RunnerDir\.runner") {
-        $token = gh api -X POST "repos/$repo/actions/runners/remove-token" -q .token
-        & .\config.cmd remove --token $token
-    }
     Pop-Location
+    # Ephemeral runners unregister after their job; this covers Ctrl+C and a refused job.
+    # After Ctrl+C PowerShell no longer captures a program's output (the token), so a separate
+    # process does it, without a console, which also keeps further Ctrl+C presses away from it.
+    if (Test-Path "$RunnerDir\.runner") {
+        [Console]::WriteLine("Removing the runner from GitHub, this takes a few seconds ...")
+        $start = New-Object Diagnostics.ProcessStartInfo "powershell.exe"
+        $start.Arguments = "-NoProfile -NonInteractive -ExecutionPolicy Bypass -File `"$PSCommandPath`" -Cleanup -RunnerDir `"$RunnerDir`""
+        $start.UseShellExecute = $false
+        $start.CreateNoWindow = $true
+        $child = [Diagnostics.Process]::Start($start)
+        $child.WaitForExit()
+        if ($child.ExitCode -eq 0) { [Console]::WriteLine("Runner removed.") }
+        else { [Console]::WriteLine("The runner was NOT removed. Run this script again with -Cleanup.") }
+    }
 }
