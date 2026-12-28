@@ -87,15 +87,20 @@ function clip(text, max = 2000) {
 // A title for posts that have none: the first line of the text.
 const firstLine = (text, max = 90) => clip(String(text ?? '').split('\n').find((l) => l.trim()) || '', max).replace(/[.:]\s*$/, '');
 
+// Removes HTML comments. Repeated until no "<!--" is left, so that removing one
+// comment cannot put a new one together; an opener without an end loses only its marker.
+function stripComments(text) {
+  let s = String(text ?? '');
+  for (let a = s.indexOf('<!--'); a !== -1; a = s.indexOf('<!--')) {
+    const b = s.indexOf('-->', a + 4);
+    s = s.slice(0, a) + s.slice(b === -1 ? a + 4 : b + 3);
+  }
+  return s;
+}
+
 // Markdown release notes to a short plain text.
 function markdownToText(md) {
-  // Repeated, so that removing one comment cannot leave a new "<!--" behind.
-  let src = String(md ?? '');
-  for (let prev; prev !== src; ) {
-    prev = src;
-    src = src.replace(/<!--[\s\S]*?-->/g, '').replace(/<!--/g, '');
-  }
-  return src
+  return stripComments(md)
     .replace(/```[\s\S]*?```/g, '')
     .split('\n')
     .filter((l) => !/^\s*(\||#{1,6}\s*(what's changed|downloads?|assets|checksums|virustotal|sha-?256)|\**full changelog|release files were submitted to virustotal|results may change on virustotal|sha256|https?:\/\/\S+$)/i.test(l))
