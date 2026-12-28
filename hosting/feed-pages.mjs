@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
 // The networks' names, colours and icons come from feed.js, so there is one list.
 function readPlatforms(src) {
@@ -150,10 +150,10 @@ function article(post, platform) {
           ${body ? `<p class="feed-text post-text">${linkify(body)}</p>` : ''}
           ${pollHtml(post)}
           <div class="feed-links">
-            <a class="btn btn-primary post-open" href="${esc(post.url)}" target="_blank" rel="noopener"><span data-i18n="feed.open" data-vars='{"platform":"${esc(platform.name)}"}'>Open on ${esc(platform.name)}</span>
+            <a class="btn btn-primary post-open" href="${esc(post.url)}" target="_blank" rel="noopener"><span data-i18n="feed.open" data-vars="${esc(JSON.stringify({ platform: platform.name }))}">Open on ${esc(platform.name)}</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
             </a>
-            <a class="feed-details" href="/feed#${esc(post.platform)}" data-i18n="feed.allFrom" data-vars='{"platform":"${esc(platform.name)}"}'>All posts from ${esc(platform.name)}</a>
+            <a class="feed-details" href="/feed#${esc(post.platform)}" data-i18n="feed.allFrom" data-vars="${esc(JSON.stringify({ platform: platform.name }))}">All posts from ${esc(platform.name)}</a>
           </div>
         </div>
       </article>`;
